@@ -1,0 +1,191 @@
+[
+  {
+    "id": "revision-enrichment-001",
+    "category": "Bilans",
+    "source": "Bilan primaire enfant · p. 10",
+    "question": "Dans le TEP, que signifie l’apparence « TICRL » ?",
+    "answer": "Tonus, interactivité ou conscience, consolabilité, regard et langage."
+  },
+  {
+    "id": "revision-enrichment-002",
+    "category": "Bilans",
+    "source": "Bilan primaire enfant · p. 10",
+    "question": "Quels signes composent le travail respiratoire du TEP ?",
+    "answer": "Bruits anormaux, position inhabituelle, signes de lutte et battement des ailes du nez."
+  },
+  {
+    "id": "revision-enrichment-003",
+    "category": "Bilans",
+    "source": "Bilan primaire enfant · p. 10",
+    "question": "Quels signes de coloration cutanée surveiller dans le TEP ?",
+    "answer": "Pâleur, moiteur, cyanose et marbrures."
+  },
+  {
+    "id": "revision-enrichment-004",
+    "category": "Bilans",
+    "source": "Bilan primaire enfant · p. 10",
+    "question": "Quelle position de tête privilégier chez le nourrisson de moins d’un an ?",
+    "answer": "Une position neutre du rachis cervical."
+  },
+  {
+    "id": "revision-enrichment-005",
+    "category": "Bilans",
+    "source": "Bilan primaire enfant · p. 10",
+    "question": "Où apprécier préférentiellement le temps de recoloration chez l’enfant ?",
+    "answer": "Au sternum, dans le contexte du bilan circulatoire."
+  },
+  {
+    "id": "revision-enrichment-006",
+    "category": "Bilans",
+    "source": "Bilan primaire enfant · p. 10",
+    "question": "Quel détail peut masquer une hémorragie chez l’enfant ?",
+    "answer": "Le cuir chevelu fait partie des zones à vérifier, en plus de la Blood Box."
+  },
+  {
+    "id": "revision-enrichment-007",
+    "category": "Bilans",
+    "source": "Bilan secondaire enfant · p. 11",
+    "question": "Quel document demander aux parents au bilan secondaire pédiatrique ?",
+    "answer": "Le carnet de santé, notamment pour les dernières vaccinations."
+  },
+  {
+    "id": "revision-enrichment-008",
+    "category": "Bilans",
+    "source": "Bilan secondaire enfant · p. 11",
+    "question": "Quelle information comportementale demander aux parents ?",
+    "answer": "Si le comportement habituel de l’enfant a changé."
+  },
+  {
+    "id": "revision-enrichment-009",
+    "category": "Bilans",
+    "source": "Bilan obstétrical · p. 12",
+    "question": "Quelle position est préconisée pour la parturiente dans le bilan obstétrical ?",
+    "answer": "Le tilt gauche, quelle que soit la situation selon la fiche."
+  },
+  {
+    "id": "revision-enrichment-010",
+    "category": "Bilans",
+    "source": "Bilan obstétrical · p. 12",
+    "question": "Que rechercher à la vulve lors du bilan obstétrical ?",
+    "answer": "Un saignement, la présentation du bébé ou une procidence du cordon."
+  },
+  {
+    "id": "revision-enrichment-011",
+    "category": "Bilans",
+    "source": "Bilan obstétrical · p. 12",
+    "question": "Pourquoi une procidence du cordon est-elle une alerte majeure ?",
+    "answer": "Le cordon apparaît avant le bébé : c’est une urgence vitale ; ne pas le manipuler."
+  },
+  {
+    "id": "revision-enrichment-012",
+    "category": "Bilans",
+    "source": "Bilan obstétrical · p. 13",
+    "question": "Quels documents de suivi demander dans le bilan obstétrical ?",
+    "answer": "Dossier de maternité, carte de groupe et dernière échographie."
+  },
+  {
+    "id": "revision-enrichment-013",
+    "category": "Bilans",
+    "source": "Bilan damage control · p. 14",
+    "question": "Quel est le principe du damage control préhospitalier ?",
+    "answer": "Gestes immédiats de sauvegarde, extraction, stabilisation minimale et évacuation rapide."
+  },
+  {
+    "id": "revision-enrichment-014",
+    "category": "Bilans",
+    "source": "Bilan damage control · p. 14",
+    "question": "Quelles priorités salvatrices retenir lors d’un événement à nombreuses victimes ?",
+    "answer": "Sécurité, tri, libération des voies aériennes et contrôle des hémorragies."
+  },
+  {
+    "id": "revision-enrichment-015",
+    "category": "Bilans",
+    "source": "Bilan damage control · p. 15",
+    "question": "Quand réaliser le bilan secondaire si l’évacuation doit être rapide ?",
+    "answer": "Si possible pendant le transport."
+  },
+  {
+    "id": "revision-enrichment-016",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 24–25",
+    "question": "Quel corticoïde IV est cité dans la détresse respiratoire adulte ?",
+    "answer": "La méthylprednisolone (Solumédrol), dans la branche prévue."
+  },
+  {
+    "id": "revision-enrichment-017",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 68–69",
+    "question": "Quels corticoïdes oraux sont proposés selon le poids en détresse respiratoire enfant ?",
+    "answer": "Bétaméthasone (Célestène) jusqu’à 10 kg ou prednisolone (Solupred) au-delà, selon la fiche."
+  },
+  {
+    "id": "revision-enrichment-018",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 76–77",
+    "question": "Quel antihistaminique oral est cité dans la branche E critique de l’anaphylaxie enfant ?",
+    "answer": "La desloratadine, selon la tranche d’âge."
+  },
+  {
+    "id": "revision-enrichment-019",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 30–31",
+    "question": "Quel antihistaminique injectable figure dans l’anaphylaxie adulte ?",
+    "answer": "La dexchlorphéniramine (Polaramine), dans la branche IV indiquée."
+  },
+  {
+    "id": "revision-enrichment-020",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 52–53",
+    "question": "Quels antiagrégants sont cités dans la douleur thoracique adulte ?",
+    "answer": "L’acétylsalicylate de lysine (Aspégic) et le ticagrélor (Brilique), selon bilan et avis médical."
+  },
+  {
+    "id": "revision-enrichment-021",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 52–53",
+    "question": "Quel anticoagulant est cité après PMU dans la douleur thoracique adulte ?",
+    "answer": "L’héparine, selon la branche de la fiche."
+  },
+  {
+    "id": "revision-enrichment-022",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 56–59",
+    "question": "Quel antifibrinolytique figure dans l’hémorragie du post-partum ?",
+    "answer": "L’acide tranexamique (Exacyl)."
+  },
+  {
+    "id": "revision-enrichment-023",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 36–37",
+    "question": "Quel glucide injectable est cité si la déglutition est impossible en hypoglycémie adulte ?",
+    "answer": "Le glucose à 30 %, associé à la perfusion de G5 % selon la fiche."
+  },
+  {
+    "id": "revision-enrichment-024",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 82–83",
+    "question": "Quels solutés glucosés sont cités dans la branche parentérale de l’hypoglycémie enfant ?",
+    "answer": "G30 % en injection lente et G10 % en perfusion sur une heure."
+  },
+  {
+    "id": "revision-enrichment-025",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 20–21",
+    "question": "Quel antiarythmique est prévu dans l’ACR choquable adulte ?",
+    "answer": "L’amiodarone, aux chocs prévus dans l’algorithme."
+  },
+  {
+    "id": "revision-enrichment-026",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 48–51",
+    "question": "Quel antalgique non opioïde est proposé dans les protocoles douleur adulte ?",
+    "answer": "Le paracétamol, selon la voie et le poids."
+  },
+  {
+    "id": "revision-enrichment-027",
+    "category": "Protocoles · Médicaments",
+    "source": "MULOT niveau 1 · p. 48–49",
+    "question": "Quel antispasmodique est cité pour les douleurs spastiques ou coliques ?",
+    "answer": "Le phloroglucinol (Spasfon), selon la branche du protocole."
+  }
+]

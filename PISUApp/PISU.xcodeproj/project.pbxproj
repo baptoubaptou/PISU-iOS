@@ -1,0 +1,393 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C9F1F0EF42C793149207AD7 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A30B9A202B896C5720BF7987 /* DashboardView.swift */; };
+		1C4288174978DF2EEF8C06FE /* BilansTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB91C293CA87ABAEB32E356 /* BilansTabView.swift */; };
+		2BEA8BA23914792E988CE859 /* InterventionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B611F0A9F6B458FA1A1571C /* InterventionStore.swift */; };
+		2F621510D66AC131D216D51F /* FichesTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8E14879BA1F9CFB29AC8BE4 /* FichesTabView.swift */; };
+		3C405472346589A48C182A90 /* PISU/Resources/Data in Resources */ = {isa = PBXBuildFile; fileRef = A504ADCA62683973006D2BE9 /* PISU/Resources/Data */; };
+		44ADF4ADAA0600D9A0579B6C /* ACRMonitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 321E87DEFC9E581A17844C4D /* ACRMonitorView.swift */; };
+		51D06FBDBCBCF6D6F5AE3331 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 661A22A850FE09639F2BF1C3 /* Models.swift */; };
+		7968FF63178DC0530992E48D /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17AA6B21E845371302BDE5C5 /* DataStore.swift */; };
+		87081B417332980881613C4B /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = EABAC92692625E5B936393F1 /* Components.swift */; };
+		9CAD02D937274064E18E5BB3 /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE83011F03534646021B5FF4 /* ToolsView.swift */; };
+		B8C2CAFC6CBBB16BDE337C4E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE8CD6941CEA028B5FF1D7D8 /* Theme.swift */; };
+		CD94486984875A454AE9A976 /* CalculationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430423D767594CB3CD6D2143 /* CalculationEngine.swift */; };
+		CEEB0EE0995D67879C07B59D /* PlusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 622D07F7E1E680C9C0525871 /* PlusView.swift */; };
+		D08EE295142B15664C221733 /* ProtocolsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67FCE2DC52AF2BC13EC1A547 /* ProtocolsTabView.swift */; };
+		D920114FAD8BE995B0F4066D /* BurnToolView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ECC85F3477141F5AF2B3A42 /* BurnToolView.swift */; };
+		E66A05AD6BAF9EB016E672EE /* PISUApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1718C2CCB610D4DAB696075D /* PISUApp.swift */; };
+		F6CF6F6BBC251047F8EA3024 /* PISU/Resources/PDFs in Resources */ = {isa = PBXBuildFile; fileRef = 3EE332666415E487DBF9F0F7 /* PISU/Resources/PDFs */; };
+		E6B89E1FDAEF931BCAA371E0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CB1386311B62C798D59BC84A /* Assets.xcassets */; };
+		2C7F55E68FCFE5F99A0B48C3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A4D38F696F5B0FDE08758E96 /* PrivacyInfo.xcprivacy */; };
+		B11000000000000000000001 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B11000000000000000000002 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0FB91C293CA87ABAEB32E356 /* BilansTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BilansTabView.swift; sourceTree = "<group>"; };
+		1718C2CCB610D4DAB696075D /* PISUApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PISUApp.swift; sourceTree = "<group>"; };
+		17AA6B21E845371302BDE5C5 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		1B611F0A9F6B458FA1A1571C /* InterventionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterventionStore.swift; sourceTree = "<group>"; };
+		321E87DEFC9E581A17844C4D /* ACRMonitorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACRMonitorView.swift; sourceTree = "<group>"; };
+		3EE332666415E487DBF9F0F7 /* PISU/Resources/PDFs */ = {isa = PBXFileReference; lastKnownFileType = folder; path = PISU/Resources/PDFs; sourceTree = SOURCE_ROOT; };
+		430423D767594CB3CD6D2143 /* CalculationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculationEngine.swift; sourceTree = "<group>"; };
+		622D07F7E1E680C9C0525871 /* PlusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlusView.swift; sourceTree = "<group>"; };
+		661A22A850FE09639F2BF1C3 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		67FCE2DC52AF2BC13EC1A547 /* ProtocolsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolsTabView.swift; sourceTree = "<group>"; };
+		7ECC85F3477141F5AF2B3A42 /* BurnToolView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BurnToolView.swift; sourceTree = "<group>"; };
+		A30B9A202B896C5720BF7987 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		A504ADCA62683973006D2BE9 /* PISU/Resources/Data */ = {isa = PBXFileReference; lastKnownFileType = folder; path = PISU/Resources/Data; sourceTree = SOURCE_ROOT; };
+		AE83011F03534646021B5FF4 /* ToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsView.swift; sourceTree = "<group>"; };
+		D474D5AEB30C7E808C3F412E /* PISU.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PISU.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EABAC92692625E5B936393F1 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		EE8CD6941CEA028B5FF1D7D8 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F8E14879BA1F9CFB29AC8BE4 /* FichesTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FichesTabView.swift; sourceTree = "<group>"; };
+		CB1386311B62C798D59BC84A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = PISU/Resources/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		A4D38F696F5B0FDE08758E96 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PISU/Resources/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
+		B11000000000000000000002 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		01228FD59E2D5DF80EC8729A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		53219A4730B9EC3D0024DFE5 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				A504ADCA62683973006D2BE9 /* PISU/Resources/Data */,
+				3EE332666415E487DBF9F0F7 /* PISU/Resources/PDFs */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		588318A167AFD2A25524E67F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D474D5AEB30C7E808C3F412E /* PISU.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		80045359C5B31CBC89136A20 = {
+			isa = PBXGroup;
+			children = (
+				CCA35EB066066AA48A30BEF8 /* PISU */,
+				588318A167AFD2A25524E67F /* Products */,
+				53219A4730B9EC3D0024DFE5 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		CCA35EB066066AA48A30BEF8 /* PISU */ = {
+			isa = PBXGroup;
+			children = (
+				CB1386311B62C798D59BC84A /* Assets.xcassets */,
+				A4D38F696F5B0FDE08758E96 /* PrivacyInfo.xcprivacy */,
+				B11000000000000000000002 /* LaunchScreen.storyboard */,
+				430423D767594CB3CD6D2143 /* CalculationEngine.swift */,
+				17AA6B21E845371302BDE5C5 /* DataStore.swift */,
+				1B611F0A9F6B458FA1A1571C /* InterventionStore.swift */,
+				661A22A850FE09639F2BF1C3 /* Models.swift */,
+				1718C2CCB610D4DAB696075D /* PISUApp.swift */,
+				EE8CD6941CEA028B5FF1D7D8 /* Theme.swift */,
+				FBCC115D9577448B88DDC33B /* Views */,
+			);
+			path = PISU;
+			sourceTree = "<group>";
+		};
+		FBCC115D9577448B88DDC33B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				321E87DEFC9E581A17844C4D /* ACRMonitorView.swift */,
+				0FB91C293CA87ABAEB32E356 /* BilansTabView.swift */,
+				7ECC85F3477141F5AF2B3A42 /* BurnToolView.swift */,
+				EABAC92692625E5B936393F1 /* Components.swift */,
+				A30B9A202B896C5720BF7987 /* DashboardView.swift */,
+				F8E14879BA1F9CFB29AC8BE4 /* FichesTabView.swift */,
+				622D07F7E1E680C9C0525871 /* PlusView.swift */,
+				67FCE2DC52AF2BC13EC1A547 /* ProtocolsTabView.swift */,
+				AE83011F03534646021B5FF4 /* ToolsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1B960675B084F62F3157DAC5 /* PISU */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 076F8A410681260C12C39C06 /* Build configuration list for PBXNativeTarget "PISU" */;
+			buildPhases = (
+				59E2D59F53F06B1B90BC2F74 /* Sources */,
+				01228FD59E2D5DF80EC8729A /* Frameworks */,
+				865B3793C59AAD5661101BB6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PISU;
+			productName = PISU;
+			productReference = D474D5AEB30C7E808C3F412E /* PISU.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3E994F091B4F604DFE3CA632 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1B960675B084F62F3157DAC5 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1B475CE448E5EF3A93868528 /* Build configuration list for PBXProject "PISU" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				fr,
+				Base,
+			);
+			mainGroup = 80045359C5B31CBC89136A20;
+			productRefGroup = 588318A167AFD2A25524E67F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1B960675B084F62F3157DAC5 /* PISU */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		865B3793C59AAD5661101BB6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C7F55E68FCFE5F99A0B48C3 /* PrivacyInfo.xcprivacy in Resources */,
+				B11000000000000000000001 /* LaunchScreen.storyboard in Resources */,
+				E6B89E1FDAEF931BCAA371E0 /* Assets.xcassets in Resources */,
+				3C405472346589A48C182A90 /* PISU/Resources/Data in Resources */,
+				F6CF6F6BBC251047F8EA3024 /* PISU/Resources/PDFs in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		59E2D59F53F06B1B90BC2F74 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD94486984875A454AE9A976 /* CalculationEngine.swift in Sources */,
+				7968FF63178DC0530992E48D /* DataStore.swift in Sources */,
+				2BEA8BA23914792E988CE859 /* InterventionStore.swift in Sources */,
+				51D06FBDBCBCF6D6F5AE3331 /* Models.swift in Sources */,
+				E66A05AD6BAF9EB016E672EE /* PISUApp.swift in Sources */,
+				B8C2CAFC6CBBB16BDE337C4E /* Theme.swift in Sources */,
+				44ADF4ADAA0600D9A0579B6C /* ACRMonitorView.swift in Sources */,
+				1C4288174978DF2EEF8C06FE /* BilansTabView.swift in Sources */,
+				D920114FAD8BE995B0F4066D /* BurnToolView.swift in Sources */,
+				87081B417332980881613C4B /* Components.swift in Sources */,
+				0C9F1F0EF42C793149207AD7 /* DashboardView.swift in Sources */,
+				2F621510D66AC131D216D51F /* FichesTabView.swift in Sources */,
+				CEEB0EE0995D67879C07B59D /* PlusView.swift in Sources */,
+				D08EE295142B15664C221733 /* ProtocolsTabView.swift in Sources */,
+				9CAD02D937274064E18E5BB3 /* ToolsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		220C6410062F001617CA86C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pisu.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3BD2203F0994F5D2AB526E18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.pisu.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		75F2DB96F3DCDF20BB01510C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 52X6HQ8ZY8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pisu.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8E4F925AFDDF3B115E370A87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 52X6HQ8ZY8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pisu.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		076F8A410681260C12C39C06 /* Build configuration list for PBXNativeTarget "PISU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				75F2DB96F3DCDF20BB01510C /* Debug */,
+				8E4F925AFDDF3B115E370A87 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B475CE448E5EF3A93868528 /* Build configuration list for PBXProject "PISU" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				220C6410062F001617CA86C3 /* Debug */,
+				3BD2203F0994F5D2AB526E18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3E994F091B4F604DFE3CA632 /* Project object */;
+}

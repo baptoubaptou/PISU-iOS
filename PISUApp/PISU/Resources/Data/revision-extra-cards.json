@@ -1,0 +1,114 @@
+[
+  {
+    "id": "revision-extra-001",
+    "category": "Bilans",
+    "question": "Bilan primaire adulte : que signifie le X de XABCDE ?",
+    "answer": "La recherche et la maîtrise d’une hémorragie externe ou extériorisée active.",
+    "source": "Bilan primaire adulte · p. 8"
+  },
+  {
+    "id": "revision-extra-002",
+    "category": "Bilans",
+    "question": "Au B du bilan primaire adulte, quels paramètres respiratoires observer ?",
+    "answer": "Fréquence, amplitude, rythme, symétrie et signes de lutte.",
+    "source": "Bilan primaire adulte · p. 8"
+  },
+  {
+    "id": "revision-extra-003",
+    "category": "Bilans",
+    "question": "Au C du bilan primaire adulte, quels indices de perfusion périphérique examiner ?",
+    "answer": "Pouls radial, temps de recoloration, coloration et chaleur de la peau.",
+    "source": "Bilan primaire adulte · p. 8"
+  },
+  {
+    "id": "revision-extra-004",
+    "category": "Bilans",
+    "question": "Au D du bilan primaire adulte, quels éléments neurologiques vérifier ?",
+    "answer": "Vigilance, pupilles, motricité et sensibilité des quatre membres.",
+    "source": "Bilan primaire adulte · p. 8"
+  },
+  {
+    "id": "revision-extra-005",
+    "category": "Bilans",
+    "question": "Que comprend le E du bilan primaire ?",
+    "answer": "Exposition des lésions cachées et prévention d’un environnement délétère, notamment du froid.",
+    "source": "Bilan primaire adulte · p. 8"
+  },
+  {
+    "id": "revision-extra-006",
+    "category": "Bilans",
+    "question": "Dans l’examen secondaire, comment parcourt-on le corps ?",
+    "answer": "De la tête aux pieds, en examinant aussi le dos et les membres.",
+    "source": "Bilan secondaire adulte · p. 9"
+  },
+  {
+    "id": "revision-extra-007",
+    "category": "Bilans",
+    "question": "Pourquoi relever les traitements lors du SAMPLE ?",
+    "answer": "Pour identifier les traitements habituels ou récents, notamment anticoagulants et antiagrégants.",
+    "source": "Bilan secondaire adulte · p. 9"
+  },
+  {
+    "id": "revision-extra-008",
+    "category": "Bilans",
+    "question": "Quels sont les trois axes du triangle d’évaluation pédiatrique ?",
+    "answer": "Apparence, travail respiratoire et coloration cutanée.",
+    "source": "Bilan primaire enfant · p. 10"
+  },
+  {
+    "id": "revision-extra-009",
+    "category": "Protocoles · Médicaments",
+    "question": "Quel médicament est central dans la branche A ou B critique du choc anaphylactique ?",
+    "answer": "L’adrénaline intramusculaire, selon la fiche.",
+    "source": "MULOT niveau 1 · p. 30–31"
+  },
+  {
+    "id": "revision-extra-010",
+    "category": "Protocoles · Médicaments",
+    "question": "Quel antibiotique est prévu par le protocole purpura fulminans ?",
+    "answer": "La ceftriaxone, avec voie adaptée à la disponibilité d’une VVP.",
+    "source": "MULOT niveau 1 · p. 32–33"
+  },
+  {
+    "id": "revision-extra-011",
+    "category": "Protocoles · Médicaments",
+    "question": "Quel médicament est utilisé dans la branche critique d’intoxication aux fumées ?",
+    "answer": "L’hydroxocobalamine (Cyanokit), si disponible.",
+    "source": "MULOT niveau 1 · p. 42–43"
+  },
+  {
+    "id": "revision-extra-012",
+    "category": "Protocoles · Médicaments",
+    "question": "Quelle benzodiazépine est utilisée dans les convulsions de l’adulte ?",
+    "answer": "Le clonazépam (Rivotril), selon l’algorithme.",
+    "source": "MULOT niveau 1 · p. 46–47"
+  },
+  {
+    "id": "revision-extra-013",
+    "category": "Protocoles · Médicaments",
+    "question": "Quelle benzodiazépine peut être administrée par voie intrarectale dans les convulsions de l’enfant ?",
+    "answer": "Le diazépam, selon la fiche.",
+    "source": "MULOT niveau 1 · p. 84–85"
+  },
+  {
+    "id": "revision-extra-014",
+    "category": "Protocoles · Médicaments",
+    "question": "Quel antagoniste figure dans le surdosage en benzodiazépines lié à un protocole ?",
+    "answer": "Le flumazénil (Anexate).",
+    "source": "MULOT niveau 1 · p. 40–41"
+  },
+  {
+    "id": "revision-extra-015",
+    "category": "Protocoles · Médicaments",
+    "question": "Quel opioïde est proposé dans la branche de douleur traumatique intense ?",
+    "answer": "La morphine, titrée selon le protocole et la surveillance.",
+    "source": "MULOT niveau 1 · p. 50–51"
+  },
+  {
+    "id": "revision-extra-016",
+    "category": "Protocoles · Médicaments",
+    "question": "Quel antiémétique est prévu dans le protocole nausées-vomissements ?",
+    "answer": "L’ondansétron (Zophren).",
+    "source": "MULOT niveau 1 · p. 60–61"
+  }
+]

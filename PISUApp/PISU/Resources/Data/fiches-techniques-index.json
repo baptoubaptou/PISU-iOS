@@ -1,0 +1,198 @@
+[
+  {
+    "id": "ft-01",
+    "title": "Garrot artériel",
+    "code": "FT 01",
+    "pages": [
+      110
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-02",
+    "title": "Exsufflation d’un pneumothorax",
+    "code": "FT 02",
+    "pages": [
+      111
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-03",
+    "title": "Dispositif intra-osseux EZ-IO",
+    "code": "FT 03",
+    "pages": [
+      112,
+      113
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-04",
+    "title": "Dispositif supra-glottique",
+    "code": "FT 04",
+    "pages": [
+      114
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-05",
+    "title": "Intubation · IADE uniquement",
+    "code": "FT 05",
+    "pages": [
+      115
+    ],
+    "restriction": "IADE uniquement"
+  },
+  {
+    "id": "ft-06",
+    "title": "Paramètres et matériels selon l’âge",
+    "code": "FT 06",
+    "pages": [
+      116,
+      117
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-07",
+    "title": "Triangle d’évaluation pédiatrique",
+    "code": "FT 07",
+    "pages": [
+      118
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-08",
+    "title": "Désobstruction rhino-pharyngée",
+    "code": "FT 08",
+    "pages": [
+      119
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-09",
+    "title": "Nouveau-né à la naissance",
+    "code": "FT 09",
+    "pages": [
+      120
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-10",
+    "title": "Vitropression des taches purpuriques",
+    "code": "FT 10",
+    "pages": [
+      121
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-11",
+    "title": "Antalgie par MEOPA",
+    "code": "FT 11",
+    "pages": [
+      122,
+      123,
+      124,
+      125
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-12",
+    "title": "Antidotes · seringues INEUROPE",
+    "code": "FT 12",
+    "pages": [
+      126,
+      127
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-13",
+    "title": "Test du FAST",
+    "code": "FT 13",
+    "pages": [
+      128
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-14",
+    "title": "L’enfant maltraité",
+    "code": "FT 14",
+    "pages": [
+      129
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-15",
+    "title": "Électrocardiogramme",
+    "code": "FT 15",
+    "pages": [
+      130,
+      131
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-16",
+    "title": "MULOT ISP / PSY",
+    "code": "FT 16",
+    "pages": [
+      132,
+      133,
+      134,
+      135
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-17",
+    "title": "Double défibrillation séquentielle",
+    "code": "FT 17",
+    "pages": [
+      136,
+      137
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-18",
+    "title": "Réchauffeur de perfusions MEQU",
+    "code": "FT 18",
+    "pages": [
+      138,
+      139,
+      140,
+      141
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-19",
+    "title": "Plastron chauffant Thermotrauma",
+    "code": "FT 19",
+    "pages": [
+      142,
+      143
+    ],
+    "restriction": ""
+  },
+  {
+    "id": "ft-20",
+    "title": "Otoscope Otoscreen",
+    "code": "FT 20",
+    "pages": [
+      144,
+      145
+    ],
+    "restriction": ""
+  }
+]

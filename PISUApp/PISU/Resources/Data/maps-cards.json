@@ -1,0 +1,730 @@
+[
+  {
+    "id": "maps-extra-001",
+    "category": "MAPS · Bilans",
+    "question": "Pourquoi évaluer la scène avant le bilan ?",
+    "answer": "Pour apprécier la sécurité, la cinématique et les besoins de mobilisation ou de renfort.",
+    "source": "MAPS v1.4 · p. 3"
+  },
+  {
+    "id": "maps-extra-002",
+    "category": "MAPS · Bilans",
+    "question": "Quand transmettre le bilan jaune selon le MAPS ?",
+    "answer": "En cas de mise en œuvre d’un protocole et en complément du bilan secouriste.",
+    "source": "MAPS v1.4 · p. 3"
+  },
+  {
+    "id": "maps-extra-003",
+    "category": "MAPS · Bilans",
+    "question": "Quelle priorité correspond au X du X-ABCDE ?",
+    "answer": "Rechercher et maîtriser une hémorragie externe ou extériorisée active.",
+    "source": "MAPS v1.4 · p. 3"
+  },
+  {
+    "id": "maps-extra-004",
+    "category": "MAPS · Bilans",
+    "question": "Quel est le premier geste devant une hémorragie externe accessible ?",
+    "answer": "Une compression manuelle directe pour arrêter le saignement.",
+    "source": "MAPS v1.4 · p. 3"
+  },
+  {
+    "id": "maps-extra-005",
+    "category": "MAPS · Bilans",
+    "question": "Que vérifie-t-on au A du bilan primaire ?",
+    "answer": "La perméabilité des voies aériennes et la protection du rachis cervical selon le contexte.",
+    "source": "MAPS v1.4 · p. 3"
+  },
+  {
+    "id": "maps-extra-006",
+    "category": "MAPS · Bilans",
+    "question": "Quels indices évoquent une obstruction des voies aériennes ?",
+    "answer": "Sang, vomissures, corps étranger, bruits anormaux ou modification de la voix.",
+    "source": "MAPS v1.4 · p. 3"
+  },
+  {
+    "id": "maps-extra-007",
+    "category": "MAPS · Bilans",
+    "question": "Que recherche-t-on au B du bilan primaire ?",
+    "answer": "La fréquence, l’amplitude, le rythme et la symétrie ventilatoires ainsi que les signes de lutte.",
+    "source": "MAPS v1.4 · p. 4"
+  },
+  {
+    "id": "maps-extra-008",
+    "category": "MAPS · Bilans",
+    "question": "Quels signes de gravité respiratoire sont décrits ?",
+    "answer": "Tirage, balancement thoraco-abdominal, asymétrie thoracique ou respiration paradoxale.",
+    "source": "MAPS v1.4 · p. 4"
+  },
+  {
+    "id": "maps-extra-009",
+    "category": "MAPS · Bilans",
+    "question": "Quel examen simple aide à comparer les deux poumons ?",
+    "answer": "L’auscultation des quatre plages pulmonaires : deux apex et deux bases.",
+    "source": "MAPS v1.4 · p. 5"
+  },
+  {
+    "id": "maps-extra-010",
+    "category": "MAPS · Bilans",
+    "question": "Que recherche-t-on au C du bilan primaire ?",
+    "answer": "La qualité de la circulation : pouls, perfusion périphérique, coloration et sources de saignement.",
+    "source": "MAPS v1.4 · p. 5"
+  },
+  {
+    "id": "maps-extra-011",
+    "category": "MAPS · Bilans",
+    "question": "Quels signes cutanés orientent vers une mauvaise perfusion ?",
+    "answer": "Marbrures, pâleur et modification de la chaleur cutanée.",
+    "source": "MAPS v1.4 · p. 5"
+  },
+  {
+    "id": "maps-extra-012",
+    "category": "MAPS · Bilans",
+    "question": "Quels éléments composent le D du bilan primaire ?",
+    "answer": "Vigilance, pupilles et motricité ou sensibilité des quatre membres.",
+    "source": "MAPS v1.4 · p. 5"
+  },
+  {
+    "id": "maps-extra-013",
+    "category": "MAPS · Bilans",
+    "question": "Que couvre le E du bilan primaire ?",
+    "answer": "Exposer les lésions cachées et protéger le patient des effets de l’environnement, notamment du froid.",
+    "source": "MAPS v1.4 · p. 6"
+  },
+  {
+    "id": "maps-extra-014",
+    "category": "MAPS · Bilans",
+    "question": "Comment s’organise l’examen secondaire traumatique ?",
+    "answer": "Un examen de la tête aux pieds, incluant le dos et les quatre membres.",
+    "source": "MAPS v1.4 · p. 6"
+  },
+  {
+    "id": "maps-extra-015",
+    "category": "MAPS · Bilans",
+    "question": "Quels examens paracliniques le MAPS cite-t-il selon le contexte ?",
+    "answer": "Paramètres vitaux, ECG, glycémie, hémoglobine, Glasgow ou FAST selon la situation.",
+    "source": "MAPS v1.4 · p. 8"
+  },
+  {
+    "id": "maps-extra-016",
+    "category": "MAPS · Bilans",
+    "question": "Quels éléments préciser devant une douleur thoracique ?",
+    "answer": "Type, intensité, localisation, irradiation, évolution et circonstances de survenue.",
+    "source": "MAPS v1.4 · p. 11"
+  },
+  {
+    "id": "maps-extra-017",
+    "category": "MAPS · Bilans",
+    "question": "Quels facteurs de risque cardiovasculaire interroger ?",
+    "answer": "Diabète, hypertension, tabac, dyslipidémie, antécédents, obésité et sédentarité.",
+    "source": "MAPS v1.4 · p. 11"
+  },
+  {
+    "id": "maps-extra-018",
+    "category": "MAPS · Pédiatrie",
+    "question": "Quel outil donne une première impression clinique chez l’enfant ?",
+    "answer": "Le triangle d’évaluation pédiatrique.",
+    "source": "MAPS v1.4 · p. 17"
+  },
+  {
+    "id": "maps-extra-019",
+    "category": "MAPS · Pédiatrie",
+    "question": "Quelle est la première priorité du bilan primaire pédiatrique ?",
+    "answer": "Rechercher et maîtriser une hémorragie externe active avant de poursuivre X-ABCDE.",
+    "source": "MAPS v1.4 · p. 18"
+  },
+  {
+    "id": "maps-extra-020",
+    "category": "MAPS · Pédiatrie",
+    "question": "Que surveiller au B chez l’enfant ?",
+    "answer": "La fréquence, le travail respiratoire, la symétrie et les signes de lutte.",
+    "source": "MAPS v1.4 · p. 19"
+  },
+  {
+    "id": "maps-extra-021",
+    "category": "MAPS · Pédiatrie",
+    "question": "Quel signe de perfusion périphérique est utile chez l’enfant ?",
+    "answer": "Le temps de recoloration cutanée, interprété avec l’ensemble du contexte clinique.",
+    "source": "MAPS v1.4 · p. 20"
+  },
+  {
+    "id": "maps-extra-022",
+    "category": "MAPS · Pédiatrie",
+    "question": "Pourquoi couvrir rapidement un enfant examiné ?",
+    "answer": "Pour prévenir la perte de chaleur tout en permettant la recherche de lésions.",
+    "source": "MAPS v1.4 · p. 21"
+  },
+  {
+    "id": "maps-extra-023",
+    "category": "MAPS · Pédiatrie",
+    "question": "Quelle trame d’anamnèse utilise aussi le bilan pédiatrique ?",
+    "answer": "SAMPLE, adapté à l’enfant et aux informations fournies par l’entourage.",
+    "source": "MAPS v1.4 · p. 23"
+  },
+  {
+    "id": "maps-extra-024",
+    "category": "MAPS · Choc",
+    "question": "Comment le MAPS définit-il le choc ?",
+    "answer": "Une hypoperfusion des organes entraînant un dysfonctionnement cellulaire.",
+    "source": "MAPS v1.4 · p. 29"
+  },
+  {
+    "id": "maps-extra-025",
+    "category": "MAPS · Choc",
+    "question": "Quelles grandes causes physiologiques peuvent mener au choc ?",
+    "answer": "Une baisse de volémie, du débit cardiaque ou une vasodilatation importante.",
+    "source": "MAPS v1.4 · p. 29"
+  },
+  {
+    "id": "maps-extra-026",
+    "category": "MAPS · Choc",
+    "question": "Quels signes cliniques peuvent évoquer un choc ?",
+    "answer": "Confusion, tachycardie, hypotension et diminution de la diurèse.",
+    "source": "MAPS v1.4 · p. 29"
+  },
+  {
+    "id": "maps-extra-027",
+    "category": "MAPS · Choc",
+    "question": "Quel mécanisme caractérise le choc hypovolémique ?",
+    "answer": "La baisse de volémie réduit le retour veineux, le remplissage ventriculaire et le débit cardiaque.",
+    "source": "MAPS v1.4 · p. 29"
+  },
+  {
+    "id": "maps-extra-028",
+    "category": "MAPS · Choc",
+    "question": "Quelle cause fréquente de choc hypovolémique faut-il rechercher ?",
+    "answer": "Une hémorragie, visible ou occulte.",
+    "source": "MAPS v1.4 · p. 29"
+  },
+  {
+    "id": "maps-extra-029",
+    "category": "MAPS · Choc",
+    "question": "Quel mécanisme caractérise le choc distributif ?",
+    "answer": "Une vasodilatation crée une inadéquation entre la capacité vasculaire et le volume circulant.",
+    "source": "MAPS v1.4 · p. 29"
+  },
+  {
+    "id": "maps-extra-030",
+    "category": "MAPS · Choc",
+    "question": "Quelles situations peuvent provoquer un choc distributif ?",
+    "answer": "Notamment l’anaphylaxie et l’infection sévère.",
+    "source": "MAPS v1.4 · p. 30"
+  },
+  {
+    "id": "maps-extra-031",
+    "category": "MAPS · Neurologie",
+    "question": "Comment calcule-t-on la pression de perfusion cérébrale ?",
+    "answer": "PPC = pression artérielle moyenne moins pression intracrânienne.",
+    "source": "MAPS v1.4 · p. 31"
+  },
+  {
+    "id": "maps-extra-032",
+    "category": "MAPS · Neurologie",
+    "question": "Pourquoi un traumatisme craniofacial impose-t-il une vigilance cervicale ?",
+    "answer": "Il peut être associé à une lésion vertébromédullaire cervicale.",
+    "source": "MAPS v1.4 · p. 31"
+  },
+  {
+    "id": "maps-extra-033",
+    "category": "MAPS · Neurologie",
+    "question": "Pourquoi surveiller un traumatisme crânien initialement modéré ?",
+    "answer": "Une dégradation neurologique secondaire reste possible.",
+    "source": "MAPS v1.4 · p. 31"
+  },
+  {
+    "id": "maps-extra-034",
+    "category": "MAPS · Neurologie",
+    "question": "Que signifie ACSOS ?",
+    "answer": "Agression cérébrale secondaire d’origine systémique.",
+    "source": "MAPS v1.4 · p. 33"
+  },
+  {
+    "id": "maps-extra-035",
+    "category": "MAPS · Neurologie",
+    "question": "Quels paramètres systémiques faut-il surveiller après un traumatisme crânien ?",
+    "answer": "Pression artérielle, échanges gazeux, natrémie, hémoglobine, température et glycémie.",
+    "source": "MAPS v1.4 · p. 33"
+  },
+  {
+    "id": "maps-extra-036",
+    "category": "MAPS · Neurologie",
+    "question": "Pourquoi prévenir les ACSOS ?",
+    "answer": "Leur déséquilibre aggrave les lésions cérébrales secondaires et l’ischémie.",
+    "source": "MAPS v1.4 · p. 33"
+  },
+  {
+    "id": "maps-extra-037",
+    "category": "MAPS · Neurologie",
+    "question": "Que peuvent suggérer bradypnée et troubles du rythme après un traumatisme crânien ?",
+    "answer": "Une possible souffrance du tronc cérébral.",
+    "source": "MAPS v1.4 · p. 33"
+  },
+  {
+    "id": "maps-extra-038",
+    "category": "MAPS · Hémostase",
+    "question": "Quelles sont les trois phases majeures de l’hémostase ?",
+    "answer": "Hémostase primaire, coagulation avec formation de fibrine, puis fibrinolyse.",
+    "source": "MAPS v1.4 · p. 38"
+  },
+  {
+    "id": "maps-extra-039",
+    "category": "MAPS · Hémostase",
+    "question": "Que forme l’hémostase primaire ?",
+    "answer": "Un clou plaquettaire qui obture initialement la brèche vasculaire.",
+    "source": "MAPS v1.4 · p. 38"
+  },
+  {
+    "id": "maps-extra-040",
+    "category": "MAPS · Hémostase",
+    "question": "Que forme l’hémostase secondaire ?",
+    "answer": "Un caillot de fibrine plus résistant.",
+    "source": "MAPS v1.4 · p. 38"
+  },
+  {
+    "id": "maps-extra-041",
+    "category": "MAPS · Hémostase",
+    "question": "Quel est le rôle de la fibrinolyse ?",
+    "answer": "Dissoudre le caillot lorsque la réparation vasculaire le permet.",
+    "source": "MAPS v1.4 · p. 38"
+  },
+  {
+    "id": "maps-extra-042",
+    "category": "MAPS · Hémostase",
+    "question": "Quel est le premier mécanisme local après une lésion vasculaire ?",
+    "answer": "Un spasme vasculaire qui diminue le flux sanguin local.",
+    "source": "MAPS v1.4 · p. 39"
+  },
+  {
+    "id": "maps-extra-043",
+    "category": "MAPS · Hémostase",
+    "question": "Quel est le rôle des plaquettes dans une lésion vasculaire ?",
+    "answer": "Elles adhèrent et s’agrègent pour former le clou plaquettaire.",
+    "source": "MAPS v1.4 · p. 39"
+  },
+  {
+    "id": "maps-extra-044",
+    "category": "MAPS · Hémostase",
+    "question": "Quels facteurs de coagulation dépendent de la vitamine K ?",
+    "answer": "Les facteurs II, VII, IX et X.",
+    "source": "MAPS v1.4 · p. 44"
+  },
+  {
+    "id": "maps-extra-045",
+    "category": "MAPS · Hémostase",
+    "question": "Pourquoi la coagulation possède-t-elle des inhibiteurs naturels ?",
+    "answer": "Pour limiter l’extension du caillot et prévenir une thrombose excessive.",
+    "source": "MAPS v1.4 · p. 46"
+  },
+  {
+    "id": "maps-extra-046",
+    "category": "MAPS · Hémostase",
+    "question": "Quel rôle joue le calcium dans la coagulation ?",
+    "answer": "Il intervient à plusieurs étapes de la cascade de coagulation.",
+    "source": "MAPS v1.4 · p. 46"
+  },
+  {
+    "id": "maps-extra-047",
+    "category": "MAPS · Acido-basique",
+    "question": "Quels organes régulent surtout l’équilibre acido-basique ?",
+    "answer": "Les poumons éliminent le CO₂ ; les reins régulent les bicarbonates.",
+    "source": "MAPS v1.4 · p. 49"
+  },
+  {
+    "id": "maps-extra-048",
+    "category": "MAPS · Acido-basique",
+    "question": "Sous quelles formes l’oxygène circule-t-il dans le sang ?",
+    "answer": "Dissous dans le plasma et lié à l’hémoglobine.",
+    "source": "MAPS v1.4 · p. 50"
+  },
+  {
+    "id": "maps-extra-049",
+    "category": "MAPS · Acido-basique",
+    "question": "Quelle est la forme principale de transport du CO₂ sanguin ?",
+    "answer": "Sous forme de bicarbonates.",
+    "source": "MAPS v1.4 · p. 50"
+  },
+  {
+    "id": "maps-extra-050",
+    "category": "MAPS · Acido-basique",
+    "question": "Que produit le métabolisme anaérobie en situation d’hypoxie ?",
+    "answer": "Une accumulation d’acides, notamment de lactate.",
+    "source": "MAPS v1.4 · p. 50"
+  },
+  {
+    "id": "maps-extra-051",
+    "category": "MAPS · Acido-basique",
+    "question": "Quel est le rôle immédiat des tampons sanguins ?",
+    "answer": "Capter les ions hydrogène pour limiter la variation du pH.",
+    "source": "MAPS v1.4 · p. 50"
+  },
+  {
+    "id": "maps-extra-052",
+    "category": "MAPS · Acido-basique",
+    "question": "Quel examen apprécie l’équilibre acido-basique ?",
+    "answer": "Les gaz du sang artériel.",
+    "source": "MAPS v1.4 · p. 51"
+  },
+  {
+    "id": "maps-extra-053",
+    "category": "MAPS · Acido-basique",
+    "question": "Quelle différence existe entre hypoxémie et hypoxie ?",
+    "answer": "L’hypoxémie concerne l’oxygène sanguin ; l’hypoxie concerne l’oxygénation des tissus.",
+    "source": "MAPS v1.4 · p. 51"
+  },
+  {
+    "id": "maps-extra-054",
+    "category": "MAPS · Acido-basique",
+    "question": "Quel mécanisme produit une acidose respiratoire ?",
+    "answer": "Une élimination insuffisante du CO₂ avec hypercapnie.",
+    "source": "MAPS v1.4 · p. 51"
+  },
+  {
+    "id": "maps-extra-055",
+    "category": "MAPS · Acido-basique",
+    "question": "Quel mécanisme produit une alcalose respiratoire ?",
+    "answer": "Une élimination excessive du CO₂ avec hypocapnie, souvent liée à une hyperventilation.",
+    "source": "MAPS v1.4 · p. 52"
+  },
+  {
+    "id": "maps-extra-056",
+    "category": "MAPS · Acido-basique",
+    "question": "Quel changement biologique caractérise l’acidose métabolique ?",
+    "answer": "Une diminution des bicarbonates plasmatiques.",
+    "source": "MAPS v1.4 · p. 52"
+  },
+  {
+    "id": "maps-extra-057",
+    "category": "MAPS · Acido-basique",
+    "question": "Comment l’organisme compense-t-il une acidose métabolique ?",
+    "answer": "Par une augmentation de la ventilation qui diminue la PaCO₂.",
+    "source": "MAPS v1.4 · p. 52"
+  },
+  {
+    "id": "maps-extra-058",
+    "category": "MAPS · Acido-basique",
+    "question": "Quel changement biologique caractérise l’alcalose métabolique ?",
+    "answer": "Une augmentation des bicarbonates plasmatiques.",
+    "source": "MAPS v1.4 · p. 52"
+  },
+  {
+    "id": "maps-extra-059",
+    "category": "MAPS · Acido-basique",
+    "question": "Quelle réponse acido-basique est la plus rapide après les tampons ?",
+    "answer": "L’adaptation ventilatoire de l’élimination du CO₂.",
+    "source": "MAPS v1.4 · p. 52"
+  },
+  {
+    "id": "maps-extra-060",
+    "category": "MAPS · Capnographie",
+    "question": "Que mesure la capnométrie ?",
+    "answer": "La concentration de CO₂ dans les gaz respiratoires.",
+    "source": "MAPS v1.4 · p. 55"
+  },
+  {
+    "id": "maps-extra-061",
+    "category": "MAPS · Capnographie",
+    "question": "Qu’appelle-t-on un capnogramme ?",
+    "answer": "La courbe représentant le CO₂ au cours du cycle respiratoire.",
+    "source": "MAPS v1.4 · p. 55"
+  },
+  {
+    "id": "maps-extra-062",
+    "category": "MAPS · Capnographie",
+    "question": "Que représente l’EtCO₂ ?",
+    "answer": "La pression ou concentration de CO₂ mesurée en fin d’expiration.",
+    "source": "MAPS v1.4 · p. 55"
+  },
+  {
+    "id": "maps-extra-063",
+    "category": "MAPS · Capnographie",
+    "question": "De quels trois grands facteurs dépend le CO₂ expiré ?",
+    "answer": "Production métabolique, perfusion pulmonaire et ventilation alvéolaire.",
+    "source": "MAPS v1.4 · p. 58"
+  },
+  {
+    "id": "maps-extra-064",
+    "category": "MAPS · Capnographie",
+    "question": "Quelle différence entre PaCO₂ et EtCO₂ ?",
+    "answer": "La PaCO₂ est mesurée dans le sang artériel ; l’EtCO₂ est mesuré dans l’air expiré.",
+    "source": "MAPS v1.4 · p. 55"
+  },
+  {
+    "id": "maps-extra-065",
+    "category": "MAPS · Cardiologie",
+    "question": "Quels sont les deux grands rôles de la circulation sanguine ?",
+    "answer": "Distribuer oxygène et nutriments aux cellules et évacuer leurs déchets.",
+    "source": "MAPS v1.4 · p. 62"
+  },
+  {
+    "id": "maps-extra-066",
+    "category": "MAPS · Cardiologie",
+    "question": "Quel tissu assure la contraction du cœur ?",
+    "answer": "Le myocarde.",
+    "source": "MAPS v1.4 · p. 63"
+  },
+  {
+    "id": "maps-extra-067",
+    "category": "MAPS · Cardiologie",
+    "question": "Quelles sont les deux origines principales des artères coronaires ?",
+    "answer": "La coronaire droite et le tronc commun coronaire gauche.",
+    "source": "MAPS v1.4 · p. 65"
+  },
+  {
+    "id": "maps-extra-068",
+    "category": "MAPS · Cardiologie",
+    "question": "Que désigne l’inotropisme ?",
+    "answer": "La force de contraction intrinsèque des fibres myocardiques.",
+    "source": "MAPS v1.4 · p. 66"
+  },
+  {
+    "id": "maps-extra-069",
+    "category": "MAPS · Cardiologie",
+    "question": "Que désigne la précharge ?",
+    "answer": "Le degré de remplissage du ventricule avant sa contraction.",
+    "source": "MAPS v1.4 · p. 66"
+  },
+  {
+    "id": "maps-extra-070",
+    "category": "MAPS · Cardiologie",
+    "question": "Que désigne la postcharge ?",
+    "answer": "La résistance contre laquelle le ventricule éjecte le sang.",
+    "source": "MAPS v1.4 · p. 66"
+  },
+  {
+    "id": "maps-extra-071",
+    "category": "MAPS · Cardiologie",
+    "question": "Quel est l’objectif de la régulation cardiaque ?",
+    "answer": "Maintenir un débit sanguin et une pression de perfusion adaptés aux besoins.",
+    "source": "MAPS v1.4 · p. 67"
+  },
+  {
+    "id": "maps-extra-072",
+    "category": "MAPS · Cardiologie",
+    "question": "Quel processus est au centre du syndrome coronarien aigu ?",
+    "answer": "Une réduction brutale du flux coronaire, souvent liée à une plaque et à un thrombus.",
+    "source": "MAPS v1.4 · p. 72"
+  },
+  {
+    "id": "maps-extra-073",
+    "category": "MAPS · Cardiologie",
+    "question": "Comment peut se présenter la douleur d’un infarctus ?",
+    "answer": "Douleur thoracique prolongée, souvent rétrosternale, pouvant irradier vers le bras ou la mâchoire.",
+    "source": "MAPS v1.4 · p. 75"
+  },
+  {
+    "id": "maps-extra-074",
+    "category": "MAPS · Obstétrique",
+    "question": "Quelle approche structure le bilan primaire obstétrical du MAPS ?",
+    "answer": "Une évaluation X-ABCDEFG adaptée à la parturiente.",
+    "source": "MAPS v1.4 · p. 14"
+  },
+  {
+    "id": "maps-extra-075",
+    "category": "MAPS · Obstétrique",
+    "question": "Quels éléments visibles rechercher à l’examen obstétrical initial ?",
+    "answer": "Saignement, présentation du bébé à la vulve et éventuelle procidence du cordon.",
+    "source": "MAPS v1.4 · p. 15"
+  },
+  {
+    "id": "maps-extra-076",
+    "category": "MAPS · Obstétrique",
+    "question": "Quels documents peuvent aider au bilan secondaire obstétrical ?",
+    "answer": "Le dossier de maternité et la carte de suivi de grossesse.",
+    "source": "MAPS v1.4 · p. 16"
+  },
+  {
+    "id": "maps-extra-077",
+    "category": "MAPS · Obstétrique",
+    "question": "Comment évolue le débit cardiaque pendant la grossesse ?",
+    "answer": "Il augmente dès les premières semaines, avec hausse du volume d’éjection et de la fréquence cardiaque.",
+    "source": "MAPS v1.4 · p. 78"
+  },
+  {
+    "id": "maps-extra-078",
+    "category": "MAPS · Obstétrique",
+    "question": "Quel effet peut avoir le décubitus dorsal en fin de grossesse ?",
+    "answer": "Une compression de la veine cave inférieure par l’utérus.",
+    "source": "MAPS v1.4 · p. 79"
+  },
+  {
+    "id": "maps-extra-079",
+    "category": "MAPS · Obstétrique",
+    "question": "Quelle complication grave associe hypertension et grossesse ?",
+    "answer": "La prééclampsie, susceptible d’évoluer vers l’éclampsie.",
+    "source": "MAPS v1.4 · p. 84"
+  },
+  {
+    "id": "maps-extra-080",
+    "category": "MAPS · Obstétrique",
+    "question": "À partir de quand apparaît l’hypertension gravidique ?",
+    "answer": "Après 20 semaines d’aménorrhée.",
+    "source": "MAPS v1.4 · p. 85"
+  },
+  {
+    "id": "maps-extra-081",
+    "category": "MAPS · Obstétrique",
+    "question": "Que signifie HELLP ?",
+    "answer": "Hémolyse, élévation des enzymes hépatiques et baisse des plaquettes.",
+    "source": "MAPS v1.4 · p. 89"
+  },
+  {
+    "id": "maps-extra-082",
+    "category": "MAPS · Obstétrique",
+    "question": "Comment le MAPS définit-il l’hémorragie du post-partum ?",
+    "answer": "Une perte sanguine supérieure à 500 mL dans les 24 heures après l’accouchement.",
+    "source": "MAPS v1.4 · p. 95"
+  },
+  {
+    "id": "maps-extra-083",
+    "category": "MAPS · Obstétrique",
+    "question": "Quel seuil le MAPS retient-il pour une hémorragie du post-partum grave ?",
+    "answer": "Une perte sanguine supérieure à 1 000 mL.",
+    "source": "MAPS v1.4 · p. 95"
+  },
+  {
+    "id": "maps-extra-084",
+    "category": "MAPS · Obstétrique",
+    "question": "Pourquoi le saignement visible peut-il sous-estimer une hémorragie du post-partum ?",
+    "answer": "Une partie du sang peut rester non extériorisée ou être retenue dans les tissus.",
+    "source": "MAPS v1.4 · p. 98"
+  },
+  {
+    "id": "maps-extra-085",
+    "category": "MAPS · Psychiatrie",
+    "question": "Quel signe central définit un épisode psychotique ?",
+    "answer": "Une perte de contact avec la réalité.",
+    "source": "MAPS v1.4 · p. 99"
+  },
+  {
+    "id": "maps-extra-086",
+    "category": "MAPS · Psychiatrie",
+    "question": "Que sont les symptômes positifs d’une psychose ?",
+    "answer": "Des manifestations ajoutées au fonctionnement habituel : délires, hallucinations ou désorganisation.",
+    "source": "MAPS v1.4 · p. 100"
+  },
+  {
+    "id": "maps-extra-087",
+    "category": "MAPS · Psychiatrie",
+    "question": "Que sont les symptômes négatifs d’une psychose ?",
+    "answer": "Une diminution de capacités habituelles : expression, parole, initiative ou sociabilité.",
+    "source": "MAPS v1.4 · p. 100"
+  },
+  {
+    "id": "maps-extra-088",
+    "category": "MAPS · Psychiatrie",
+    "question": "Quels symptômes corporels peuvent accompagner une attaque de panique ?",
+    "answer": "Tachycardie, hyperventilation, sueurs, tremblements, nausées ou paresthésies.",
+    "source": "MAPS v1.4 · p. 103"
+  },
+  {
+    "id": "maps-extra-089",
+    "category": "MAPS · Psychiatrie",
+    "question": "Que signifie RUD dans l’évaluation suicidaire ?",
+    "answer": "Risque, urgence et dangerosité.",
+    "source": "MAPS v1.4 · p. 108"
+  },
+  {
+    "id": "maps-extra-090",
+    "category": "MAPS · Psychiatrie",
+    "question": "Que cherche à préciser l’urgence dans le RUD ?",
+    "answer": "L’imminence d’un passage à l’acte et l’existence d’un scénario ou d’un moment prévu.",
+    "source": "MAPS v1.4 · p. 108"
+  },
+  {
+    "id": "maps-extra-091",
+    "category": "MAPS · Psychiatrie",
+    "question": "Que cherche à préciser la dangerosité dans le RUD ?",
+    "answer": "La létalité du scénario et l’accès aux moyens, avec impulsivité et soutien de l’entourage.",
+    "source": "MAPS v1.4 · p. 108"
+  },
+  {
+    "id": "maps-extra-092",
+    "category": "MAPS · Psychiatrie",
+    "question": "Quelle attitude de communication recommande le MAPS ?",
+    "answer": "Dire ce que l’on fait, demander le consentement, écouter et éviter les fausses promesses.",
+    "source": "MAPS v1.4 · p. 108"
+  },
+  {
+    "id": "maps-extra-093",
+    "category": "MAPS · Pharmacologie",
+    "question": "À quelle classe appartiennent clonazépam, diazépam et midazolam ?",
+    "answer": "Aux benzodiazépines.",
+    "source": "MAPS v1.4 · p. 110"
+  },
+  {
+    "id": "maps-extra-094",
+    "category": "MAPS · Pharmacologie",
+    "question": "Quel antagoniste des benzodiazépines cite le MAPS ?",
+    "answer": "Le flumazénil.",
+    "source": "MAPS v1.4 · p. 110"
+  },
+  {
+    "id": "maps-extra-095",
+    "category": "MAPS · Pharmacologie",
+    "question": "À quelle classe appartient la morphine ?",
+    "answer": "Aux opioïdes agonistes des récepteurs μ.",
+    "source": "MAPS v1.4 · p. 111"
+  },
+  {
+    "id": "maps-extra-096",
+    "category": "MAPS · Pharmacologie",
+    "question": "Quel antagoniste des opioïdes cite le MAPS ?",
+    "answer": "La naloxone.",
+    "source": "MAPS v1.4 · p. 111"
+  },
+  {
+    "id": "maps-extra-097",
+    "category": "MAPS · Pharmacologie",
+    "question": "Quel est le mécanisme principal de la kétamine ?",
+    "answer": "Un effet antagoniste des récepteurs NMDA.",
+    "source": "MAPS v1.4 · p. 111"
+  },
+  {
+    "id": "maps-extra-098",
+    "category": "MAPS · Pharmacologie",
+    "question": "Quelle classe pharmacologique représente l’adrénaline ?",
+    "answer": "Un sympathomimétique.",
+    "source": "MAPS v1.4 · p. 114"
+  },
+  {
+    "id": "maps-extra-099",
+    "category": "MAPS · Pharmacologie",
+    "question": "Quelle est la classe de l’héparine non fractionnée ?",
+    "answer": "Un anticoagulant.",
+    "source": "MAPS v1.4 · p. 115"
+  },
+  {
+    "id": "maps-extra-100",
+    "category": "MAPS · Pharmacologie",
+    "question": "À quelle classe appartient le salbutamol ?",
+    "answer": "Aux agonistes bêta-2.",
+    "source": "MAPS v1.4 · p. 116"
+  },
+  {
+    "id": "maps-extra-101",
+    "category": "MAPS · Pharmacologie",
+    "question": "À quelle classe appartient l’ipratropium ?",
+    "answer": "Aux anticholinergiques.",
+    "source": "MAPS v1.4 · p. 116"
+  },
+  {
+    "id": "maps-extra-102",
+    "category": "MAPS · Pharmacologie",
+    "question": "Quelle classe d’antalgique représente le paracétamol ?",
+    "answer": "Un antalgique de palier 1 et antipyrétique.",
+    "source": "MAPS v1.4 · p. 117"
+  },
+  {
+    "id": "maps-extra-103",
+    "category": "MAPS · Pharmacologie",
+    "question": "Quel est le mécanisme de l’acide tranexamique ?",
+    "answer": "Il inhibe la fibrinolyse.",
+    "source": "MAPS v1.4 · p. 117"
+  },
+  {
+    "id": "maps-extra-104",
+    "category": "MAPS · Pharmacologie",
+    "question": "Dans quelle famille classe-t-on l’amiodarone ?",
+    "answer": "Les antiarythmiques.",
+    "source": "MAPS v1.4 · p. 118"
+  }
+]

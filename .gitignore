@@ -1,0 +1,12 @@
+.DS_Store
+**/.DS_Store
+.build/
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+xcuserdata/
+*.xcarchive/
+*.ipa
+*.dSYM/
+output/
+tmp/

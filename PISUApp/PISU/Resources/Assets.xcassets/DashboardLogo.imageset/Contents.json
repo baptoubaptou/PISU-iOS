@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "DashboardLogo.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

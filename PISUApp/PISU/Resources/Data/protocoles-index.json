@@ -1,0 +1,925 @@
+{
+  "source": "/Users/baptistemiceli/Downloads/Diffusion protocoles/MULOT - Niveau 1 V1-1-9 ajout ft mequ.pdf",
+  "catalog": [
+    {
+      "id": "vvp",
+      "title": "Voie veineuse périphérique",
+      "section": "AMU",
+      "adult": {
+        "key": "00-AE",
+        "code": "00 AE",
+        "pages": [
+          17
+        ]
+      },
+      "child": {
+        "key": "00-AE",
+        "code": "00 AE",
+        "pages": [
+          17
+        ]
+      },
+      "shared": true
+    },
+    {
+      "id": "acr",
+      "title": "Arrêt cardio-respiratoire",
+      "section": "AMU",
+      "adult": {
+        "key": "01-A",
+        "code": "01 A",
+        "pages": [
+          20,
+          21
+        ]
+      },
+      "child": {
+        "key": "01-E",
+        "code": "01 E",
+        "pages": [
+          64,
+          65
+        ]
+      }
+    },
+    {
+      "id": "racs",
+      "title": "Reprise d’une activité circulatoire spontanée",
+      "section": "AMU",
+      "adult": {
+        "key": "02-A",
+        "code": "02 A",
+        "pages": [
+          22
+        ]
+      },
+      "child": {
+        "key": "02-E",
+        "code": "02 E",
+        "pages": [
+          66
+        ]
+      }
+    },
+    {
+      "id": "respiratoire",
+      "title": "Détresse respiratoire aiguë",
+      "section": "AMU",
+      "adult": {
+        "key": "03-A",
+        "code": "03 A",
+        "pages": [
+          24,
+          25
+        ]
+      },
+      "child": {
+        "key": "03-E",
+        "code": "03 E",
+        "pages": [
+          68,
+          69
+        ]
+      }
+    },
+    {
+      "id": "hemorragique",
+      "title": "Choc hémorragique ou hypovolémique",
+      "section": "AMU",
+      "adult": {
+        "key": "04-A",
+        "code": "04 A",
+        "pages": [
+          26,
+          27
+        ]
+      },
+      "child": {
+        "key": "05-E",
+        "code": "05 E",
+        "pages": [
+          72,
+          73
+        ]
+      }
+    },
+    {
+      "id": "damage-control",
+      "title": "Damage Control ressuscitation",
+      "section": "AMU",
+      "adult": {
+        "key": "05-A",
+        "code": "05 A",
+        "pages": [
+          28,
+          29
+        ]
+      },
+      "child": {
+        "key": "06-E",
+        "code": "06 E",
+        "pages": [
+          74,
+          75
+        ]
+      }
+    },
+    {
+      "id": "anaphylactique",
+      "title": "Choc anaphylactique",
+      "section": "AMU",
+      "adult": {
+        "key": "06-A",
+        "code": "06 A",
+        "pages": [
+          30,
+          31
+        ]
+      },
+      "child": {
+        "key": "07-E",
+        "code": "07 E",
+        "pages": [
+          76,
+          77
+        ]
+      }
+    },
+    {
+      "id": "purpura",
+      "title": "Purpura fulminans",
+      "section": "AMU",
+      "adult": {
+        "key": "07-A",
+        "code": "07 A",
+        "pages": [
+          32,
+          33
+        ]
+      },
+      "child": {
+        "key": "08-E",
+        "code": "08 E",
+        "pages": [
+          78,
+          79
+        ]
+      }
+    },
+    {
+      "id": "conscience",
+      "title": "Troubles de la conscience",
+      "section": "AMU",
+      "adult": {
+        "key": "08-A",
+        "code": "08 A",
+        "pages": [
+          35
+        ]
+      },
+      "child": {
+        "key": "09-E",
+        "code": "09 E",
+        "pages": [
+          80
+        ]
+      }
+    },
+    {
+      "id": "hypoglycemie",
+      "title": "Hypoglycémie",
+      "section": "AMU",
+      "adult": {
+        "key": "09-A",
+        "code": "09 A",
+        "pages": [
+          36,
+          37
+        ]
+      },
+      "child": {
+        "key": "11-E",
+        "code": "11 E",
+        "pages": [
+          82,
+          83
+        ]
+      }
+    },
+    {
+      "id": "agitation",
+      "title": "Agitation aiguë",
+      "section": "AMU",
+      "adult": {
+        "key": "10-A",
+        "code": "10 A",
+        "pages": [
+          38,
+          39
+        ]
+      }
+    },
+    {
+      "id": "benzodiazepines",
+      "title": "Surdosage en benzodiazépines",
+      "section": "AMU",
+      "adult": {
+        "key": "11-A",
+        "code": "11 A",
+        "pages": [
+          40,
+          41
+        ]
+      }
+    },
+    {
+      "id": "fumees",
+      "title": "Intoxication aux fumées d’incendie",
+      "section": "AMU",
+      "adult": {
+        "key": "12-A",
+        "code": "12 A",
+        "pages": [
+          42,
+          43
+        ]
+      },
+      "child": {
+        "key": "13-E",
+        "code": "13 E",
+        "pages": [
+          86,
+          87
+        ]
+      }
+    },
+    {
+      "id": "opioides",
+      "title": "Intoxication aux opioïdes",
+      "section": "AMU",
+      "adult": {
+        "key": "13-A",
+        "code": "13 A",
+        "pages": [
+          44,
+          45
+        ]
+      },
+      "child": {
+        "key": "10-E",
+        "code": "10 E",
+        "pages": [
+          81
+        ]
+      }
+    },
+    {
+      "id": "convulsions",
+      "title": "Convulsions généralisées",
+      "section": "AMU",
+      "adult": {
+        "key": "14-A",
+        "code": "14 A",
+        "pages": [
+          46,
+          47
+        ]
+      },
+      "child": {
+        "key": "12-E",
+        "code": "12 E",
+        "pages": [
+          84,
+          85
+        ]
+      }
+    },
+    {
+      "id": "douleur-non-traumatique",
+      "title": "Douleur non traumatique / non thoracique",
+      "section": "AMU",
+      "adult": {
+        "key": "15-A",
+        "code": "15 A",
+        "pages": [
+          48,
+          49
+        ]
+      },
+      "child": {
+        "key": "15-E",
+        "code": "15 E",
+        "pages": [
+          90
+        ]
+      }
+    },
+    {
+      "id": "douleur-traumatique",
+      "title": "Douleur aiguë d’origine traumatique",
+      "section": "AMU",
+      "adult": {
+        "key": "16-A",
+        "code": "16 A",
+        "pages": [
+          50,
+          51
+        ]
+      },
+      "child": {
+        "key": "14-E",
+        "code": "14 E",
+        "pages": [
+          88,
+          89
+        ]
+      }
+    },
+    {
+      "id": "thoracique",
+      "title": "Douleur thoracique",
+      "section": "AMU",
+      "adult": {
+        "key": "17-A",
+        "code": "17 A",
+        "pages": [
+          52,
+          53
+        ]
+      }
+    },
+    {
+      "id": "brulure",
+      "title": "Brûlure",
+      "section": "AMU",
+      "adult": {
+        "key": "18-A",
+        "code": "18 A",
+        "pages": [
+          54,
+          55
+        ]
+      },
+      "child": {
+        "key": "17-E",
+        "code": "17 E",
+        "pages": [
+          92,
+          93
+        ]
+      }
+    },
+    {
+      "id": "obstetrique",
+      "title": "Prise en charge obstétricale",
+      "section": "AMU",
+      "adult": {
+        "key": "19-A",
+        "code": "19 A",
+        "pages": [
+          56,
+          57,
+          58,
+          59
+        ]
+      }
+    },
+    {
+      "id": "nausees",
+      "title": "Nausées, vomissements",
+      "section": "AMU",
+      "adult": {
+        "key": "20-A",
+        "code": "20 A",
+        "pages": [
+          60,
+          61
+        ]
+      }
+    },
+    {
+      "id": "laryngee",
+      "title": "Dyspnée laryngée",
+      "section": "AMU",
+      "child": {
+        "key": "04-E",
+        "code": "04 E",
+        "pages": [
+          70,
+          71
+        ]
+      }
+    },
+    {
+      "id": "opioides-antalgie",
+      "title": "Intoxication aux opioïdes après protocole douleur",
+      "section": "AMU",
+      "child": {
+        "key": "16-E",
+        "code": "16 E",
+        "pages": [
+          91
+        ]
+      }
+    },
+    {
+      "id": "chaleur",
+      "title": "Coup de chaleur",
+      "section": "SSO",
+      "adult": {
+        "key": "SSO-01",
+        "code": "SSO 01",
+        "pages": [
+          96,
+          97
+        ]
+      }
+    },
+    {
+      "id": "enseveli",
+      "title": "Enseveli",
+      "section": "SSO",
+      "adult": {
+        "key": "SSO-02",
+        "code": "SSO 02",
+        "pages": [
+          98,
+          99
+        ]
+      }
+    },
+    {
+      "id": "suspension",
+      "title": "Syndrome de suspension",
+      "section": "SSO",
+      "adult": {
+        "key": "SSO-03",
+        "code": "SSO 03",
+        "pages": [
+          100,
+          101
+        ]
+      }
+    },
+    {
+      "id": "plongee",
+      "title": "Accident de plongée",
+      "section": "SSO",
+      "adult": {
+        "key": "SSO-04",
+        "code": "SSO 04",
+        "pages": [
+          102,
+          103,
+          104,
+          105
+        ]
+      }
+    },
+    {
+      "id": "feux",
+      "title": "Feu de structures / forêt",
+      "section": "SSO",
+      "adult": {
+        "key": "SSO-05",
+        "code": "SSO 05",
+        "pages": [
+          106,
+          107
+        ]
+      }
+    }
+  ],
+  "documents": [
+    {
+      "key": "00-AE",
+      "code": "00 AE",
+      "pages": [
+        17
+      ],
+      "file": "protocoles/00-AE.pdf",
+      "pageCount": 1
+    },
+    {
+      "key": "01-A",
+      "code": "01 A",
+      "pages": [
+        20,
+        21
+      ],
+      "file": "protocoles/01-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "01-E",
+      "code": "01 E",
+      "pages": [
+        64,
+        65
+      ],
+      "file": "protocoles/01-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "02-A",
+      "code": "02 A",
+      "pages": [
+        22
+      ],
+      "file": "protocoles/02-A.pdf",
+      "pageCount": 1
+    },
+    {
+      "key": "02-E",
+      "code": "02 E",
+      "pages": [
+        66
+      ],
+      "file": "protocoles/02-E.pdf",
+      "pageCount": 1
+    },
+    {
+      "key": "03-A",
+      "code": "03 A",
+      "pages": [
+        24,
+        25
+      ],
+      "file": "protocoles/03-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "03-E",
+      "code": "03 E",
+      "pages": [
+        68,
+        69
+      ],
+      "file": "protocoles/03-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "04-A",
+      "code": "04 A",
+      "pages": [
+        26,
+        27
+      ],
+      "file": "protocoles/04-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "05-E",
+      "code": "05 E",
+      "pages": [
+        72,
+        73
+      ],
+      "file": "protocoles/05-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "05-A",
+      "code": "05 A",
+      "pages": [
+        28,
+        29
+      ],
+      "file": "protocoles/05-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "06-E",
+      "code": "06 E",
+      "pages": [
+        74,
+        75
+      ],
+      "file": "protocoles/06-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "06-A",
+      "code": "06 A",
+      "pages": [
+        30,
+        31
+      ],
+      "file": "protocoles/06-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "07-E",
+      "code": "07 E",
+      "pages": [
+        76,
+        77
+      ],
+      "file": "protocoles/07-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "07-A",
+      "code": "07 A",
+      "pages": [
+        32,
+        33
+      ],
+      "file": "protocoles/07-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "08-E",
+      "code": "08 E",
+      "pages": [
+        78,
+        79
+      ],
+      "file": "protocoles/08-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "08-A",
+      "code": "08 A",
+      "pages": [
+        35
+      ],
+      "file": "protocoles/08-A.pdf",
+      "pageCount": 1
+    },
+    {
+      "key": "09-E",
+      "code": "09 E",
+      "pages": [
+        80
+      ],
+      "file": "protocoles/09-E.pdf",
+      "pageCount": 1
+    },
+    {
+      "key": "09-A",
+      "code": "09 A",
+      "pages": [
+        36,
+        37
+      ],
+      "file": "protocoles/09-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "11-E",
+      "code": "11 E",
+      "pages": [
+        82,
+        83
+      ],
+      "file": "protocoles/11-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "10-A",
+      "code": "10 A",
+      "pages": [
+        38,
+        39
+      ],
+      "file": "protocoles/10-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "11-A",
+      "code": "11 A",
+      "pages": [
+        40,
+        41
+      ],
+      "file": "protocoles/11-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "12-A",
+      "code": "12 A",
+      "pages": [
+        42,
+        43
+      ],
+      "file": "protocoles/12-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "13-E",
+      "code": "13 E",
+      "pages": [
+        86,
+        87
+      ],
+      "file": "protocoles/13-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "13-A",
+      "code": "13 A",
+      "pages": [
+        44,
+        45
+      ],
+      "file": "protocoles/13-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "10-E",
+      "code": "10 E",
+      "pages": [
+        81
+      ],
+      "file": "protocoles/10-E.pdf",
+      "pageCount": 1
+    },
+    {
+      "key": "14-A",
+      "code": "14 A",
+      "pages": [
+        46,
+        47
+      ],
+      "file": "protocoles/14-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "12-E",
+      "code": "12 E",
+      "pages": [
+        84,
+        85
+      ],
+      "file": "protocoles/12-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "15-A",
+      "code": "15 A",
+      "pages": [
+        48,
+        49
+      ],
+      "file": "protocoles/15-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "15-E",
+      "code": "15 E",
+      "pages": [
+        90
+      ],
+      "file": "protocoles/15-E.pdf",
+      "pageCount": 1
+    },
+    {
+      "key": "16-A",
+      "code": "16 A",
+      "pages": [
+        50,
+        51
+      ],
+      "file": "protocoles/16-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "14-E",
+      "code": "14 E",
+      "pages": [
+        88,
+        89
+      ],
+      "file": "protocoles/14-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "17-A",
+      "code": "17 A",
+      "pages": [
+        52,
+        53
+      ],
+      "file": "protocoles/17-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "18-A",
+      "code": "18 A",
+      "pages": [
+        54,
+        55
+      ],
+      "file": "protocoles/18-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "17-E",
+      "code": "17 E",
+      "pages": [
+        92,
+        93
+      ],
+      "file": "protocoles/17-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "19-A",
+      "code": "19 A",
+      "pages": [
+        56,
+        57,
+        58,
+        59
+      ],
+      "file": "protocoles/19-A.pdf",
+      "pageCount": 4
+    },
+    {
+      "key": "20-A",
+      "code": "20 A",
+      "pages": [
+        60,
+        61
+      ],
+      "file": "protocoles/20-A.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "04-E",
+      "code": "04 E",
+      "pages": [
+        70,
+        71
+      ],
+      "file": "protocoles/04-E.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "16-E",
+      "code": "16 E",
+      "pages": [
+        91
+      ],
+      "file": "protocoles/16-E.pdf",
+      "pageCount": 1
+    },
+    {
+      "key": "SSO-01",
+      "code": "SSO 01",
+      "pages": [
+        96,
+        97
+      ],
+      "file": "protocoles/SSO-01.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "SSO-02",
+      "code": "SSO 02",
+      "pages": [
+        98,
+        99
+      ],
+      "file": "protocoles/SSO-02.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "SSO-03",
+      "code": "SSO 03",
+      "pages": [
+        100,
+        101
+      ],
+      "file": "protocoles/SSO-03.pdf",
+      "pageCount": 2
+    },
+    {
+      "key": "SSO-04",
+      "code": "SSO 04",
+      "pages": [
+        102,
+        103,
+        104,
+        105
+      ],
+      "file": "protocoles/SSO-04.pdf",
+      "pageCount": 4
+    },
+    {
+      "key": "SSO-05",
+      "code": "SSO 05",
+      "pages": [
+        106,
+        107
+      ],
+      "file": "protocoles/SSO-05.pdf",
+      "pageCount": 2
+    }
+  ],
+  "notes": [
+    "Pages séparatrices vides 23, 34 et 67 omises.",
+    "Import documentaire uniquement ; calculs disponibles pour l’hypoglycémie."
+  ]
+}

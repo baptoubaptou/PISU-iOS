@@ -1,0 +1,2471 @@
+[
+  {
+    "id": "tranexamique",
+    "title": "Acide tranexamique",
+    "alias": "Exacyl",
+    "page": 154,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Traumatisés sévères instables (PAS < 80 mmHg et/ou GCS < 8 et/ou SpO2 < 90 % sous FiO2 = 1) ou précaires (stabilisés après réanimation et/ou GCS > 8).",
+          "Traumatisés stables avec traumatisme pénétrant thoracique et/ou abdominal et/ou fracture du bassin et/ou du fémur et/ou fracture de deux os longs.",
+          "Choc hémorragique."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Traumatisme > 3 heures.",
+          "Hémorragie digestive haute.",
+          "ATCD d’IDM, AVC, EP et/ou phlébite aiguë."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "aspirine",
+    "title": "Acétylsalicylate de lysine",
+    "alias": "Aspégic · Acide acétylsalicylique",
+    "page": 154,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "SCA."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Allergie.",
+          "Asthme décompensé.",
+          "Grossesse.",
+          "Trouble de l’hémostase sévère.",
+          "Perforation digestive.",
+          "Ulcère gastro-duodénal.",
+          "Insuffisance cardiaque, rénale, hépatique sévère."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Allergie."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "adrenaline",
+    "title": "Adrénaline",
+    "alias": "",
+    "page": 154,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Arrêt cardiaque.",
+          "Anaphylaxie."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Aucune en cas d’urgence vitale."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Scope, PA, FC, FR, SpO2 toutes les 5 minutes.",
+          "Matériel de réanimation prêt à l’emploi.",
+          "Défibrillateur."
+        ]
+      }
+    ],
+    "extra": [
+      {
+        "title": "Choc anaphylactique · repère du document",
+        "text": "0,01 mg/kg. Prendre une seringue de 1 mL, prélever le dosage et compléter jusqu’à 1 mL avec du NaCl 0,9 %. Volume à injecter : 1 mL en IM."
+      },
+      {
+        "title": "Tableau du document",
+        "headers": [
+          "Poids (kg)",
+          "Dose (mg)"
+        ],
+        "rows": [
+          [
+            "5",
+            "0.05"
+          ],
+          [
+            "10",
+            "0.1"
+          ],
+          [
+            "15",
+            "0.15"
+          ],
+          [
+            "20",
+            "0.2"
+          ],
+          [
+            "25",
+            "0.25"
+          ],
+          [
+            "30",
+            "0.3"
+          ],
+          [
+            "35",
+            "0.35"
+          ],
+          [
+            "40",
+            "0.4"
+          ],
+          [
+            "45",
+            "0.45"
+          ],
+          [
+            ">50",
+            "0.5"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "amiodarone",
+    "title": "Amiodarone",
+    "alias": "Cordarone",
+    "page": 155,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "ACR réfractaire aux CEE."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Aucune en cas d’ACR."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Scope, PA, FC.",
+          "Surveillance cutanée de la VVP (veinotoxicité)."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "flumazenil",
+    "title": "Flumazénil",
+    "alias": "Anexate",
+    "page": 155,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Intoxication isolée aux benzodiazépines avec coma."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Intoxication polymédicamenteuse (notamment tricycliques).",
+          "ATCD d’épilepsie.",
+          "Ingestion de médicaments convulsivants."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Scope, PA, FC, FR, SpO2, sédation.",
+          "Risque de convulsion chez le poly-intoxiqué (tricycliques) et l’épileptique traité par benzodiazépines."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "ceftriaxone",
+    "title": "Ceftriaxone",
+    "alias": "Rocéphine",
+    "page": 155,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Purpura fulminans."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Allergie à la ceftriaxone ou la pénicilline.",
+          "Allaitement.",
+          "Traitement à base de calcium injectable.",
+          "Anémie hémolytique."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Scope, PA, FC, FR, conscience."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "clonazepam",
+    "title": "Clonazépam",
+    "alias": "Rivotril",
+    "page": 155,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "État de mal épileptique."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité.",
+          "Insuffisance respiratoire, SAS.",
+          "Insuffisance hépatique sévère aiguë ou chronique.",
+          "Myasthénie."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Scope, PA, FC, FR, conscience.",
+          "Matériel de réanimation prêt à l’emploi.",
+          "Antidote indiqué dans le document : flumazénil (Anexate)."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "diazepam",
+    "title": "Diazépam",
+    "alias": "Valium",
+    "page": 156,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Convulsions, état de mal épileptique chez l’enfant en IR."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité.",
+          "Insuffisance respiratoire, SAS.",
+          "Insuffisance hépatique sévère aiguë ou chronique.",
+          "Myasthénie."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Scope, PA, FC, FR, conscience, surveillance neurologique.",
+          "Matériel de réanimation prêt à l’emploi.",
+          "Surveillance cutanée : veinotoxicité."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "glucagon",
+    "title": "Glucagon",
+    "alias": "Glucagen",
+    "page": 156,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Hypoglycémie.",
+          "Intoxication aux bêtabloquants et inhibiteurs calciques."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Allergie au glucagon.",
+          "Phéochromocytome."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Glycémie capillaire, conscience.",
+          "Scope."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "heparine",
+    "title": "Héparine",
+    "alias": "",
+    "page": 156,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Maladie thrombo-embolique, SCA."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Manifestation hémorragique active ou potentielle.",
+          "AVC hémorragique.",
+          "Hypertension artérielle non contrôlée.",
+          "Hypersensibilité à l’héparine.",
+          "ATCD de thrombopénie induite par l’héparine sous HNF."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Signes d’hémorragie (hématurie, épistaxis, hémorragie digestive).",
+          "Biologie dans les 4 à 6 heures."
+        ]
+      }
+    ],
+    "extra": [
+      {
+        "title": "Repère du document",
+        "text": "60 UI/kg, maximum 4 000 UI. Prendre une seringue de 1 mL."
+      }
+    ],
+    "note": "Le tableau source porte « Dosage en mg » alors que la règle est exprimée en UI. Tableau non transposé : unité à faire valider, voir le PDF original."
+  },
+  {
+    "id": "hydroxocobalamine",
+    "title": "Hydroxocobalamine",
+    "alias": "Cyanokit",
+    "page": 157,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Intoxication cyanhydrique."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité aux cobalamines."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Surveillance clinique, surtout fonction respiratoire ; monitorage ECG."
+        ]
+      }
+    ],
+    "extra": [
+      {
+        "title": "Enfant · deux repères distincts du document",
+        "text": "140 mg/kg, maximum 10 g ; dilution 5 g/200 mL NaCl 0,9 % ; au-delà de 5 g prendre un deuxième flacon.\n70 mg/kg, maximum 5 g ; dilution 5 g/200 mL NaCl 0,9 %.\nChoix du schéma selon le protocole applicable."
+      },
+      {
+        "title": "140 mg/kg · tableau source",
+        "headers": [
+          "kg",
+          "mg",
+          "mL"
+        ],
+        "rows": [
+          [
+            10,
+            1400,
+            56.0
+          ],
+          [
+            15,
+            2100,
+            84.0
+          ],
+          [
+            20,
+            2800,
+            112.0
+          ],
+          [
+            25,
+            3500,
+            140.0
+          ],
+          [
+            30,
+            4200,
+            168.0
+          ],
+          [
+            35,
+            4900,
+            196.0
+          ],
+          [
+            40,
+            5600,
+            224.0
+          ],
+          [
+            45,
+            6300,
+            251.99999999999997
+          ],
+          [
+            50,
+            7000,
+            280.0
+          ],
+          [
+            55,
+            7700,
+            308.0
+          ],
+          [
+            60,
+            8400,
+            336.0
+          ],
+          [
+            65,
+            9100,
+            364.0
+          ],
+          [
+            70,
+            9800,
+            392.0
+          ]
+        ]
+      },
+      {
+        "title": "70 mg/kg · tableau source",
+        "headers": [
+          "kg",
+          "mg",
+          "mL"
+        ],
+        "rows": [
+          [
+            10,
+            700,
+            28.0
+          ],
+          [
+            15,
+            1050,
+            42.0
+          ],
+          [
+            20,
+            1400,
+            56.0
+          ],
+          [
+            25,
+            1750,
+            70.0
+          ],
+          [
+            30,
+            2100,
+            84.0
+          ],
+          [
+            35,
+            2450,
+            98.0
+          ],
+          [
+            40,
+            2800,
+            112.0
+          ],
+          [
+            45,
+            3150,
+            125.99999999999999
+          ],
+          [
+            50,
+            3500,
+            140.0
+          ],
+          [
+            55,
+            3850,
+            154.0
+          ],
+          [
+            60,
+            4200,
+            168.0
+          ],
+          [
+            65,
+            4550,
+            182.0
+          ],
+          [
+            70,
+            4900,
+            196.0
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "ipratropium",
+    "title": "Ipratropium",
+    "alias": "Atrovent",
+    "page": 157,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Asthme aigu sévère, traitement associé.",
+          "BPCO sévère avec bronchospasme réversible."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité à l’un des composants ou aux ammoniums quaternaires.",
+          "Hypersensibilité aux atropiniques."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "FC, SpO2."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "isosorbide",
+    "title": "Dinitrate d’isosorbide",
+    "alias": "Risordan",
+    "page": 157,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "OAP cardiogénique.",
+          "SCA non ST+.",
+          "Insuffisance ventriculaire gauche en phase aiguë d’un IDM."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité aux dérivés nitrés, RA serré.",
+          "Choc hypovolémique, hypotension artérielle.",
+          "Cardiomyopathie obstructive.",
+          "Hypertension intracrânienne.",
+          "Allaitement."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Scope : PA et FC toutes les 5 minutes."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "ketamine",
+    "title": "Kétamine",
+    "alias": "",
+    "page": 158,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Analgésie.",
+          "Sédation pour geste de courte durée."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité à la kétamine.",
+          "HTA, insuffisance cardiaque sévère (stade 4).",
+          "Hypertension artérielle sévère non contrôlée.",
+          "Accident vasculaire cérébral récent."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "PA, FC, SpO2, FR.",
+          "Matériel de réanimation à proximité."
+        ]
+      }
+    ],
+    "extra": [
+      {
+        "title": "Repère adulte et enfant",
+        "text": "0,3 mg/kg, maximum 50 mg. Seringue de 2 mL jusqu’à 65 kg, puis seringue de 5 mL."
+      },
+      {
+        "title": "Tableau source",
+        "headers": [
+          "kg",
+          "mg",
+          "mL"
+        ],
+        "rows": [
+          [
+            40,
+            12,
+            1.2
+          ],
+          [
+            45,
+            13.5,
+            1.3
+          ],
+          [
+            50,
+            15,
+            1.5
+          ],
+          [
+            55,
+            16.5,
+            1.6
+          ],
+          [
+            60,
+            18,
+            1.8
+          ],
+          [
+            65,
+            19.5,
+            1.9
+          ],
+          [
+            70,
+            21,
+            2.1
+          ],
+          [
+            75,
+            22.5,
+            2.2
+          ],
+          [
+            80,
+            24,
+            2.4
+          ],
+          [
+            85,
+            25.5,
+            2.5
+          ],
+          [
+            90,
+            27,
+            2.7
+          ],
+          [
+            95,
+            28.5,
+            2.8
+          ],
+          [
+            100,
+            30,
+            3
+          ],
+          [
+            105,
+            31.5,
+            3.1
+          ],
+          [
+            110,
+            33,
+            3.3
+          ]
+        ]
+      }
+    ],
+    "note": "Les volumes et arrondis sont ceux du tableau source ; la présentation/dilution correspondante doit être confirmée avant utilisation."
+  },
+  {
+    "id": "ketoprofene",
+    "title": "Kétoprofène",
+    "alias": "Profénid",
+    "page": 158,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Colique néphrétique.",
+          "Douleur traumatique ou rhumatologique."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Allergie.",
+          "Bronchospasme.",
+          "Asthme sévère.",
+          "Grossesse : dernier trimestre (libellé du document).",
+          "Âge > 75 ans.",
+          "Ulcère gastro-duodénal, hémorragie digestive, perforation digestive.",
+          "Insuffisance cardiaque, rénale et hépatique sévère.",
+          "Troubles de la coagulation sévères."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Réaction d’hypersensibilité."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": "Fiche documentaire issue du PDF fourni : les contre-indications liées à la grossesse nécessitent une validation avec le RCP de la spécialité utilisée."
+  },
+  {
+    "id": "methylprednisolone",
+    "title": "Méthylprednisolone",
+    "alias": "Solumédrol",
+    "page": 159,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Traitement adjuvant du choc anaphylactique.",
+          "Asthme aigu sévère."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Maladies virales en évolution (hépatite, zona, herpès).",
+          "Infection ou mycose non contrôlée par un traitement adapté.",
+          "Psychose non contrôlée par un traitement.",
+          "Prédisposition aux hémorragies (traitement anticoagulant, hémophilie…)."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Surveillance clinique."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "midazolam",
+    "title": "Midazolam",
+    "alias": "Hypnovel",
+    "page": 159,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "État de mal épileptique."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité.",
+          "Insuffisance respiratoire, SAS.",
+          "Insuffisance hépatique sévère aiguë ou chronique.",
+          "Myasthénie."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Scope, PA, FC, FR, conscience.",
+          "Matériel de réanimation prêt à l’emploi.",
+          "Antidote indiqué dans le document : flumazénil (Anexate)."
+        ]
+      }
+    ],
+    "extra": [
+      {
+        "title": "Adulte",
+        "text": "0,02 mg/kg, maximum 2 mg. ATTENTION : demi-dose au-delà de 60 ans. Seringue de 2 mL ; si âge > 60 ans, seringue de 1 mL."
+      },
+      {
+        "title": "Adulte · tableau source",
+        "headers": [
+          "kg",
+          "mg",
+          "mL"
+        ],
+        "rows": [
+          [
+            40,
+            0.8,
+            0.8
+          ],
+          [
+            45,
+            0.9,
+            0.9
+          ],
+          [
+            50,
+            1.0,
+            1.0
+          ],
+          [
+            55,
+            1.1,
+            1.1
+          ],
+          [
+            60,
+            1.2,
+            1.2
+          ],
+          [
+            65,
+            1.3,
+            1.3
+          ],
+          [
+            70,
+            1.4,
+            1.4
+          ],
+          [
+            75,
+            1.5,
+            1.5
+          ],
+          [
+            80,
+            1.6,
+            1.6
+          ],
+          [
+            85,
+            1.7,
+            1.7
+          ],
+          [
+            90,
+            1.8,
+            1.8
+          ],
+          [
+            95,
+            1.9,
+            1.9
+          ],
+          [
+            100,
+            2.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "title": "Enfant",
+        "text": "0,01 mg/kg, maximum 2 mg. Prendre une seringue de 1 mL."
+      },
+      {
+        "title": "Enfant · tableau source",
+        "headers": [
+          "kg",
+          "mg",
+          "mL"
+        ],
+        "rows": [
+          [
+            10,
+            0.1,
+            0.1
+          ],
+          [
+            15,
+            0.15,
+            0.15
+          ],
+          [
+            20,
+            0.2,
+            0.2
+          ],
+          [
+            25,
+            0.25,
+            0.25
+          ],
+          [
+            30,
+            0.3,
+            0.3
+          ],
+          [
+            35,
+            0.35,
+            0.35
+          ],
+          [
+            40,
+            0.4,
+            0.4
+          ],
+          [
+            45,
+            0.45,
+            0.45
+          ],
+          [
+            50,
+            0.5,
+            0.5
+          ],
+          [
+            55,
+            0.55,
+            0.55
+          ],
+          [
+            60,
+            0.6,
+            0.6
+          ],
+          [
+            65,
+            0.65,
+            0.65
+          ],
+          [
+            70,
+            0.7,
+            0.7
+          ],
+          [
+            75,
+            0.75,
+            0.75
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "morphine",
+    "title": "Morphine",
+    "alias": "Oramorph",
+    "page": 160,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Traitement de la douleur."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité.",
+          "Trouble de conscience sévère.",
+          "Épilepsie non contrôlée.",
+          "Insuffisance respiratoire décompensée ou hépato-cellulaire sévère.",
+          "Prise de morphiniques agonistes/antagonistes (pentazocine, buprénorphine, nalbuphine)."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "PA, FC, SpO2, conscience, sédation.",
+          "Antidote : naloxone."
+        ]
+      }
+    ],
+    "extra": [
+      {
+        "title": "Oramorph · enfant · première dose",
+        "text": "0,5 mg/kg. Seringue de 5 mL jusqu’à 20 kg puis seringue de 10 mL au-delà."
+      },
+      {
+        "title": "Première dose · tableau source",
+        "headers": [
+          "kg",
+          "mg",
+          "mL"
+        ],
+        "rows": [
+          [
+            10,
+            5,
+            2.5
+          ],
+          [
+            15,
+            7.5,
+            3.8
+          ],
+          [
+            20,
+            10,
+            5
+          ],
+          [
+            25,
+            12.5,
+            6.2
+          ],
+          [
+            30,
+            15,
+            7.5
+          ],
+          [
+            35,
+            17.5,
+            8.8
+          ],
+          [
+            40,
+            20,
+            10
+          ]
+        ]
+      },
+      {
+        "title": "Oramorph · enfant · deuxième dose",
+        "text": "0,2 mg/kg. Seringue de 5 mL jusqu’à 20 kg puis seringue de 10 mL au-delà."
+      },
+      {
+        "title": "Deuxième dose · tableau source",
+        "headers": [
+          "kg",
+          "mg",
+          "mL"
+        ],
+        "rows": [
+          [
+            10,
+            2,
+            1
+          ],
+          [
+            15,
+            3,
+            1.5
+          ],
+          [
+            20,
+            4,
+            2
+          ],
+          [
+            25,
+            5,
+            2.5
+          ],
+          [
+            30,
+            6,
+            3
+          ],
+          [
+            35,
+            7,
+            3.5
+          ],
+          [
+            40,
+            8,
+            4
+          ]
+        ]
+      }
+    ],
+    "note": "Volumes reproduits du tableau source ; vérifier la présentation d’Oramorph correspondante. Le délai entre doses est à rechercher dans le protocole applicable."
+  },
+  {
+    "id": "nalbuphine",
+    "title": "Nalbuphine",
+    "alias": "",
+    "page": 160,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Traitement de la douleur."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Idem morphine (renvoi du document) :",
+          "Hypersensibilité.",
+          "Trouble de conscience sévère.",
+          "Épilepsie non contrôlée.",
+          "Insuffisance respiratoire décompensée ou hépato-cellulaire sévère.",
+          "Prise de morphiniques agonistes/antagonistes (pentazocine, buprénorphine, nalbuphine)."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "PA, FC, SpO2, conscience, sédation.",
+          "Antidote : naloxone."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "naloxone",
+    "title": "Naloxone",
+    "alias": "Narcan · Nixoïd",
+    "page": 160,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Antagoniste des opiacés.",
+          "Intoxication aux morphiniques."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité connue à la naloxone et aux morphiniques (libellé source)."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "Scope, conscience.",
+          "Durée d’action et demi-vie plus courte que les morphiniques : risque d’effet rebond."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "ondansetron",
+    "title": "Ondansétron",
+    "alias": "Zophren",
+    "page": 161,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Nausées-vomissements."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité aux antagonistes des récepteurs 5HT3.",
+          "Trois premiers mois de la grossesse."
+        ]
+      }
+    ],
+    "extra": [
+      {
+        "title": "Repère du document",
+        "text": "0,1 mg/kg, maximum 8 mg. Prendre une seringue de 5 mL."
+      },
+      {
+        "title": "Tableau source",
+        "headers": [
+          "kg",
+          "mg",
+          "mL"
+        ],
+        "rows": [
+          [
+            40,
+            4,
+            2
+          ],
+          [
+            45,
+            4.5,
+            2.2
+          ],
+          [
+            50,
+            5,
+            2.5
+          ],
+          [
+            55,
+            5.5,
+            2.8
+          ],
+          [
+            60,
+            6,
+            3
+          ],
+          [
+            65,
+            6.5,
+            3.2
+          ],
+          [
+            70,
+            7,
+            3.5
+          ],
+          [
+            75,
+            7.5,
+            3.8
+          ],
+          [
+            ">80",
+            8,
+            4
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "paracetamol",
+    "title": "Paracétamol",
+    "alias": "Dafalgan · Doliprane",
+    "page": 161,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Douleur d’intensité légère à modérée.",
+          "Fièvre."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Insuffisance hépatique sévère.",
+          "Hypersensibilité à l’un des composants ou au paracétamol."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "phloroglucinol",
+    "title": "Phloroglucinol",
+    "alias": "Spasfon",
+    "page": 161,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Douleurs liées aux troubles fonctionnels du tube digestif et des voies biliaires.",
+          "Manifestations spasmodiques et douloureuses aiguës des voies urinaires : coliques néphrétiques.",
+          "Manifestations spasmodiques en gynécologie."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Allergie."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "prednisone",
+    "title": "Prednisone",
+    "alias": "Solupred · libellé source",
+    "page": 162,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Asthme aigu sévère.",
+          "BPCO.",
+          "Manifestations allergiques aiguës."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hépatite virale, herpès, varicelle, zona, mycose systémique.",
+          "Hypersensibilité à l’un des composants.",
+          "Infection contre-indiquant l’usage des corticoïdes.",
+          "Psychose non contrôlée.",
+          "Vaccins vivants."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "FC, SpO2."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": "Le document associe « Prednisone » à « Solupred ». Correspondance DCI/spécialité à faire vérifier ; aucun remplacement automatique effectué."
+  },
+  {
+    "id": "salbutamol",
+    "title": "Salbutamol",
+    "alias": "Ventoline",
+    "page": 162,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Asthme : traitement de la crise.",
+          "BPCO : traitement symptomatique des poussées.",
+          "Exacerbation d’asthme."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hypersensibilité à l’un des composants.",
+          "Intolérance au médicament.",
+          "Menace d’accouchement prématuré.",
+          "Menace d’avortement."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "FC, SpO2."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "ticagrelor",
+    "title": "Ticagrélor",
+    "alias": "Brilique · Brilyque dans la fiche source",
+    "page": 162,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Athérothrombose en cas d’antécédent d’IDM chez le sujet à haut risque.",
+          "Athérothrombose en cas de syndrome coronaire aigu."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Hémorragie.",
+          "ATCD d’hémorragie intracrânienne.",
+          "Hypersensibilité à l’un des composants.",
+          "Insuffisance hépatique sévère."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "ECG, FC, SpO2."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "trinitrine",
+    "title": "Trinitrine",
+    "alias": "Natispray",
+    "page": 163,
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Indications",
+        "items": [
+          "Angor : traitement préventif."
+        ]
+      },
+      {
+        "title": "Contre-indications",
+        "items": [
+          "État de choc.",
+          "Hypovolémie sévère.",
+          "Hypotension artérielle sévère.",
+          "Hypersensibilité à l’un des composants ou aux dérivés nitrés."
+        ]
+      },
+      {
+        "title": "Surveillance",
+        "items": [
+          "ECG, FC, SpO2."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": ""
+  },
+  {
+    "id": "betamethasone",
+    "title": "Bétaméthasone",
+    "alias": "Célestène",
+    "page": 153,
+    "category": "pharma",
+    "sections": [],
+    "extra": [],
+    "note": "Médicament cité dans l’index pharmacologique. Aucune fiche détaillée dans cette partie du PDF ; aucune indication, CI ou posologie ajoutée.",
+    "indexOnly": true
+  },
+  {
+    "id": "cetirizine",
+    "title": "Cétirizine",
+    "alias": "",
+    "page": 153,
+    "category": "pharma",
+    "sections": [],
+    "extra": [],
+    "note": "Médicament cité dans l’index pharmacologique. Aucune fiche détaillée dans cette partie du PDF ; aucune indication, CI ou posologie ajoutée.",
+    "indexOnly": true
+  },
+  {
+    "id": "desloratadine",
+    "title": "Desloratadine",
+    "alias": "Aerius",
+    "page": 153,
+    "category": "pharma",
+    "sections": [],
+    "extra": [],
+    "note": "Médicament cité dans l’index pharmacologique. Aucune fiche détaillée dans cette partie du PDF ; aucune indication, CI ou posologie ajoutée.",
+    "indexOnly": true
+  },
+  {
+    "id": "dexchlorpheniramine",
+    "title": "Dexchlorphéniramine",
+    "alias": "Polaramine",
+    "page": 153,
+    "category": "pharma",
+    "sections": [],
+    "extra": [],
+    "note": "Médicament cité dans l’index pharmacologique. Aucune fiche détaillée dans cette partie du PDF ; aucune indication, CI ou posologie ajoutée.",
+    "indexOnly": true
+  },
+  {
+    "id": "emla",
+    "title": "Lidocaïne + prilocaïne",
+    "alias": "Emlapatch",
+    "page": 153,
+    "category": "pharma",
+    "sections": [],
+    "extra": [],
+    "note": "Médicament cité dans l’index pharmacologique. Aucune fiche détaillée dans cette partie du PDF ; aucune indication, CI ou posologie ajoutée.",
+    "indexOnly": true
+  },
+  {
+    "id": "lorazepam",
+    "title": "Lorazépam",
+    "alias": "Temesta",
+    "page": 153,
+    "category": "pharma",
+    "sections": [],
+    "extra": [],
+    "note": "Médicament cité dans l’index pharmacologique. Aucune fiche détaillée dans cette partie du PDF ; aucune indication, CI ou posologie ajoutée.",
+    "indexOnly": true
+  },
+  {
+    "id": "meopa",
+    "title": "MEOPA",
+    "alias": "",
+    "page": 153,
+    "category": "pharma",
+    "sections": [],
+    "extra": [],
+    "note": "Médicament cité dans l’index pharmacologique. Aucune fiche détaillée dans cette partie du PDF ; aucune indication, CI ou posologie ajoutée.",
+    "indexOnly": true
+  },
+  {
+    "id": "biologie",
+    "title": "Normes biologiques",
+    "alias": "",
+    "page": 148,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Gaz du sang artériel",
+        "headers": [
+          "Paramètre",
+          "Valeur source"
+        ],
+        "rows": [
+          [
+            "HC O2",
+            "21–28 mmol/L"
+          ],
+          [
+            "pH",
+            "7,38–7,44"
+          ],
+          [
+            "pCO2",
+            "4,7–5,9 kPa"
+          ],
+          [
+            "pO2",
+            "11–13 kPa"
+          ]
+        ]
+      },
+      {
+        "title": "Hémoglobine, coagulation et VS",
+        "headers": [
+          "Paramètre",
+          "Valeur source"
+        ],
+        "rows": [
+          [
+            "Hémoglobine hommes",
+            "140–180 g/L"
+          ],
+          [
+            "Hémoglobine femmes",
+            "120–160 g/L"
+          ],
+          [
+            "TP",
+            "80–100 %"
+          ],
+          [
+            "INR",
+            "1/2 à 3 si AVK"
+          ],
+          [
+            "TCA",
+            "21–34 s"
+          ],
+          [
+            "VS hommes",
+            "0–15 mm/h"
+          ],
+          [
+            "VS femmes",
+            "0–20 mm/h"
+          ]
+        ]
+      },
+      {
+        "title": "Bilan hépatique et autres paramètres",
+        "headers": [
+          "Paramètre",
+          "Valeur source"
+        ],
+        "rows": [
+          [
+            "ASAT",
+            "5–35 UI/L"
+          ],
+          [
+            "ALAT",
+            "5–40 UI/L"
+          ],
+          [
+            "Gamma GT",
+            "21–58 U/L"
+          ],
+          [
+            "Cholestérol hommes",
+            "4,8–6,45 mmol/L"
+          ],
+          [
+            "Cholestérol femmes",
+            "4,6–6,20 mmol/L"
+          ],
+          [
+            "Triglycérides",
+            "0,7–1,6 g/L"
+          ],
+          [
+            "Myoglobine",
+            "0–90 g/L"
+          ],
+          [
+            "CPK",
+            "< 60 U/L"
+          ]
+        ]
+      },
+      {
+        "title": "Ionogramme sanguin",
+        "headers": [
+          "Paramètre",
+          "Valeur source"
+        ],
+        "rows": [
+          [
+            "Sodium",
+            "133–143 mEq/L"
+          ],
+          [
+            "Potassium",
+            "3,5–5 mEq/L"
+          ],
+          [
+            "Chlore",
+            "95–105 mEq/L"
+          ],
+          [
+            "Bicarbonates",
+            "22–30 mEq/L"
+          ],
+          [
+            "Phosphore",
+            "25–42 mEq/L"
+          ],
+          [
+            "Magnésium",
+            "18–24 mEq/L"
+          ],
+          [
+            "Calcium",
+            "90–100 mg/L"
+          ],
+          [
+            "Glucose",
+            "0,8–1 g/L ; 4,5–6,5 mmol/L"
+          ],
+          [
+            "Urée",
+            "0,15–0,45 g/L"
+          ],
+          [
+            "Créatinine",
+            "4,5–12 mg/L"
+          ]
+        ]
+      }
+    ],
+    "note": "Transcription documentaire, non validée comme référentiel clinique. Plusieurs libellés/unités du PDF sont à vérifier, notamment « HC O2 », INR, myoglobine, phosphore et magnésium. Ils sont conservés sans correction implicite."
+  },
+  {
+    "id": "glycemie-conversion",
+    "title": "Conversion de la glycémie",
+    "alias": "",
+    "page": 148,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Tableau de conversion du document",
+        "headers": [
+          "mmol/L",
+          "g/L",
+          "mg/dL"
+        ],
+        "rows": [
+          [
+            2,
+            "0,36",
+            "36,4"
+          ],
+          [
+            3,
+            "0,55",
+            "54,5"
+          ],
+          [
+            "3,3",
+            "0,6",
+            60
+          ],
+          [
+            4,
+            "0,73",
+            "72,7"
+          ],
+          [
+            5,
+            "0,91",
+            "90,9"
+          ],
+          [
+            6,
+            "1,09",
+            109
+          ],
+          [
+            7,
+            "1,27",
+            127
+          ],
+          [
+            8,
+            "1,45",
+            145
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "co",
+    "title": "Monoxyde de carbone · HbCO",
+    "alias": "",
+    "page": 149,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Normes HbCO du document",
+        "headers": [
+          "% HbCO",
+          "Signes",
+          "Traitement indiqué"
+        ],
+        "rows": [
+          [
+            "0–4",
+            "Aucun (fumeur : 3 à 5 en plus)",
+            "Aucun"
+          ],
+          [
+            "5–9",
+            "Maux de tête modérés",
+            "O2 sur place pendant 30 min"
+          ],
+          [
+            "10–19",
+            "Maux de tête, essoufflement",
+            "O2 + évacuation"
+          ],
+          [
+            "20–29",
+            "Maux de tête, fatigue, nausées, désorientation",
+            "O2 + caisson hyperbare"
+          ],
+          [
+            "30–39",
+            "Maux de tête sévères, vomissements, vertiges, perte de connaissance",
+            "O2 + caisson hyperbare"
+          ],
+          [
+            "40–49",
+            "Confusion, syncope, tachycardie",
+            "O2 + caisson hyperbare"
+          ],
+          [
+            "50–59",
+            "Confusion, choc, apnée",
+            "O2 + caisson hyperbare"
+          ],
+          [
+            "60 +",
+            "Arythmie cardiaque, coma, mort",
+            "O2 + caisson hyperbare"
+          ]
+        ]
+      },
+      {
+        "title": "Dosages atmosphériques du CO · libellés source",
+        "headers": [
+          "CO",
+          "Effet indiqué"
+        ],
+        "rows": [
+          [
+            "100 ppm",
+            "« Sans danger, céphalées »"
+          ],
+          [
+            "200 ppm",
+            "Nausées"
+          ],
+          [
+            "500 ppm",
+            "Vomissements, perte de connaissance brève"
+          ],
+          [
+            "1 000 ppm",
+            "Intoxications graves, coma"
+          ],
+          [
+            "2 000 ppm",
+            "Mortel en 4 à 5 heures"
+          ],
+          [
+            "5 000 ppm",
+            "Mortel en 20 minutes"
+          ]
+        ]
+      }
+    ],
+    "note": "Les libellés du document sont reproduits pour validation. Le tableau atmosphérique ne constitue pas une règle de sécurité d’exposition ; le libellé « Sans danger, céphalées » est à faire clarifier."
+  },
+  {
+    "id": "constantes-age",
+    "title": "Constantes vitales selon l’âge",
+    "alias": "",
+    "page": 150,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Valeurs du document",
+        "headers": [
+          "Âge",
+          "FR/min",
+          "FC/min",
+          "PA mmHg"
+        ],
+        "rows": [
+          [
+            "Prématuré",
+            "40–60",
+            "150–160",
+            "50/30 (35)"
+          ],
+          [
+            "Nouveau-né",
+            "30–40",
+            "130–140",
+            "65/35 (50)"
+          ],
+          [
+            "6 mois",
+            "25–30",
+            "120",
+            "80/50 (60)"
+          ],
+          [
+            "1 an",
+            "20–25",
+            "110",
+            "95/65"
+          ],
+          [
+            "5–10 ans",
+            "18",
+            "95",
+            "110/60"
+          ],
+          [
+            "10–15 ans",
+            "15",
+            "85",
+            "120/65"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "morphologie",
+    "title": "Normes morphologiques",
+    "alias": "",
+    "page": 150,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Valeurs du document",
+        "headers": [
+          "Âge",
+          "Poids (kg)"
+        ],
+        "rows": [
+          [
+            "0–6 mois",
+            "4–5"
+          ],
+          [
+            "6–12 mois",
+            "4–11"
+          ],
+          [
+            "1–2 ans",
+            "11–14"
+          ],
+          [
+            "2–3 ans",
+            "14–25"
+          ],
+          [
+            "6–13 ans",
+            "25–63"
+          ],
+          [
+            "13–16 ans",
+            "62–80"
+          ]
+        ]
+      }
+    ],
+    "note": "Tranches d’âge reproduites telles qu’affichées dans le PDF ; aucune interpolation ni estimation de poids n’est ajoutée."
+  },
+  {
+    "id": "surface-enfant",
+    "title": "Surface brûlée · enfant",
+    "alias": "",
+    "page": 150,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Surface brûlée selon l’âge",
+        "headers": [
+          "Zone",
+          "0–1 an",
+          "1–4 ans",
+          "5–9 ans",
+          "10–15 ans"
+        ],
+        "rows": [
+          [
+            "Tête et cou",
+            "21 %",
+            "19 %",
+            "15 %",
+            "11 %"
+          ],
+          [
+            "Membres supérieurs",
+            "10 % × 2",
+            "10 % × 2",
+            "10 % × 2",
+            "10 % × 2"
+          ],
+          [
+            "Tronc antérieur",
+            "19 %",
+            "18 %",
+            "18 %",
+            "18 %"
+          ],
+          [
+            "Tronc postérieur",
+            "19 %",
+            "18 %",
+            "18 %",
+            "18 %"
+          ],
+          [
+            "Membres inférieurs",
+            "10 % × 2",
+            "12 % × 2",
+            "14 % × 2",
+            "16 % × 2"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "glasgow-enfant",
+    "title": "Glasgow · enfant < 4 ans",
+    "alias": "",
+    "page": 150,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Score adapté à l’enfant",
+        "headers": [
+          "Score",
+          "Yeux",
+          "Verbal",
+          "Moteur"
+        ],
+        "rows": [
+          [
+            6,
+            "—",
+            "—",
+            "Spontanée"
+          ],
+          [
+            5,
+            "—",
+            "Normale",
+            "Évitement au toucher"
+          ],
+          [
+            4,
+            "Spontanée",
+            "Pleurs continuels",
+            "Évitement à la douleur"
+          ],
+          [
+            3,
+            "À la demande",
+            "Cris, pleurs à la douleur",
+            "À la douleur en flexion"
+          ],
+          [
+            2,
+            "À la douleur",
+            "Grognements à la douleur",
+            "À la douleur en extension"
+          ],
+          [
+            1,
+            "Absente",
+            "Absente",
+            "Absente"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "visages",
+    "title": "Douleur · échelle des visages",
+    "alias": "",
+    "page": 150,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Enfants de 4 à 6 ans",
+        "text": "Échelle illustrée du document : 0, 2, 4, 6, 8, 10. Consulter l’illustration originale ci-dessous pour associer le visage au score."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "silverman",
+    "title": "Score de Silverman",
+    "alias": "",
+    "page": 150,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Population indiquée",
+        "text": "Détresse respiratoire du nouveau-né prématuré et du nourrisson."
+      },
+      {
+        "title": "Cotation du document",
+        "headers": [
+          "Critère",
+          "0",
+          "1",
+          "2"
+        ],
+        "rows": [
+          [
+            "Tirage intercostal",
+            "Absent",
+            "Modéré",
+            "Intense et sus-sternal"
+          ],
+          [
+            "Entonnoir xiphoïdien",
+            "Absent",
+            "Modéré",
+            "Intense"
+          ],
+          [
+            "Balancement thoraco-abdominal",
+            "Respiration synchrone",
+            "Thorax immobile",
+            "Respiration paradoxale"
+          ],
+          [
+            "Battement des ailes du nez",
+            "Absent",
+            "Modéré",
+            "Intense"
+          ],
+          [
+            "Geignement",
+            "Absent",
+            "Modéré",
+            "Audible à l’oreille"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "glasgow",
+    "title": "Score de Glasgow",
+    "alias": "",
+    "page": 151,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Cotation du document",
+        "headers": [
+          "Score",
+          "Yeux",
+          "Verbal",
+          "Moteur"
+        ],
+        "rows": [
+          [
+            6,
+            "—",
+            "—",
+            "À la commande verbale"
+          ],
+          [
+            5,
+            "—",
+            "Orientée",
+            "Adaptée à la douleur"
+          ],
+          [
+            4,
+            "Spontanée",
+            "Confuse (désorientée)",
+            "Orientée à la douleur"
+          ],
+          [
+            3,
+            "À la demande",
+            "Inappropriée",
+            "En flexion"
+          ],
+          [
+            2,
+            "À la douleur",
+            "Incompréhensible",
+            "En extension"
+          ],
+          [
+            1,
+            "Absente",
+            "Absente",
+            "Pas de réponse"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "wallace",
+    "title": "Surface brûlée · Wallace",
+    "alias": "",
+    "page": 151,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Diagramme de Wallace",
+        "headers": [
+          "Zone",
+          "Surface"
+        ],
+        "rows": [
+          [
+            "Tête et cou",
+            "9 %"
+          ],
+          [
+            "Face avant du thorax",
+            "9 %"
+          ],
+          [
+            "Face dorsale du thorax",
+            "9 %"
+          ],
+          [
+            "Face avant du ventre",
+            "9 %"
+          ],
+          [
+            "Face arrière de l’abdomen",
+            "9 %"
+          ],
+          [
+            "Chaque membre supérieur",
+            "9 % (dont paume de la main 1 %)"
+          ],
+          [
+            "Parties génitales",
+            "1 %"
+          ],
+          [
+            "Face avant de chaque membre inférieur",
+            "9 %"
+          ],
+          [
+            "Face arrière de chaque membre inférieur",
+            "9 %"
+          ]
+        ]
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "malinas",
+    "title": "Score de Malinas",
+    "alias": "",
+    "page": 151,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Cotation du document",
+        "headers": [
+          "Critère",
+          "0",
+          "1",
+          "2"
+        ],
+        "rows": [
+          [
+            "Parité",
+            "I",
+            "II",
+            "III et plus"
+          ],
+          [
+            "Durée du travail",
+            "< 3 h",
+            "3 à 5 h",
+            "> 5 h"
+          ],
+          [
+            "Durée des contractions",
+            "< 1 min",
+            "1 min",
+            "> 1 min"
+          ],
+          [
+            "Intervalle entre contractions",
+            "> 5 min",
+            "3 à 5 min",
+            "< 3 min"
+          ],
+          [
+            "Perte des eaux",
+            "Non",
+            "Récente",
+            "> 1 h"
+          ]
+        ]
+      },
+      {
+        "title": "Interprétation du document",
+        "text": "< 5 : marge de temps, transport possible après régulation.\nEntre 5 et 7 : attention, surtout si multipare.\n> 7 et/ou envie de pousser : accouchement imminent."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "apgar",
+    "title": "Score d’APGAR",
+    "alias": "",
+    "page": 151,
+    "category": "normes",
+    "sections": [],
+    "extra": [
+      {
+        "title": "Temps de cotation indiqués",
+        "text": "À 1, 3, 5 et 10 minutes."
+      },
+      {
+        "title": "Cotation du document",
+        "headers": [
+          "Critère",
+          "0",
+          "1",
+          "2"
+        ],
+        "rows": [
+          [
+            "Coloration",
+            "Blanc–bleu",
+            "Extrémités bleues",
+            "Rose"
+          ],
+          [
+            "Fréquence cardiaque",
+            "< 80",
+            "80–100",
+            "> 100"
+          ],
+          [
+            "Réactivité à l’aspiration",
+            "Nulle",
+            "Grimaces",
+            "Vive"
+          ],
+          [
+            "Mobilité spontanée",
+            "Nulle",
+            "Extrémités",
+            "Généralisée"
+          ],
+          [
+            "Respiration",
+            "Nulle",
+            "Cri faible",
+            "Cri vigoureux"
+          ]
+        ]
+      }
+    ],
+    "note": "Seuils et temps de cotation reproduits du PDF fourni ; à faire valider avant utilisation clinique."
+  },
+  {
+    "id": "glucose5",
+    "title": "Glucose 5 %",
+    "alias": "Lavoisier",
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Allergie au maïs.",
+          "Glycémie élevée et non maîtrisée.",
+          "Diabète en situation de décompensation.",
+          "Intolérance au glucose déjà connue, notamment lors d’un stress métabolique, d’un choc aigu ou d’un collapsus.",
+          "État comateux hyperosmolaire.",
+          "Taux de lactate sanguin excessif.",
+          "Acidose d’origine métabolique.",
+          "Surcharge hydrique ; les volumes importants peuvent notamment être contre-indiqués en présence d’hyperhydratation, de défaillance cardiaque aiguë ou d’œdème pulmonaire."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": "Référence reprise de la maquette : Lavoisier, RCP 4.3 du 13/02/2019, https://base-donnees-publique.medicaments.gouv.fr/medicament/63121232/extrait . Vérifier la spécialité administrée. Ces CI ne signifient pas que tout diabète contre-indique le traitement d’une hypoglycémie. Ne pas utiliser cette solution seule pour hydrater ou réhydrater, faute d’électrolytes."
+  },
+  {
+    "id": "glucose10",
+    "title": "Glucose 10 %",
+    "alias": "Lavoisier",
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Allergie au maïs.",
+          "Glycémie élevée et non maîtrisée.",
+          "Diabète en situation de décompensation.",
+          "Intolérance au glucose déjà connue, notamment lors d’un stress métabolique, d’un choc aigu ou d’un collapsus.",
+          "État comateux hyperosmolaire.",
+          "Taux de lactate sanguin excessif.",
+          "Acidose d’origine métabolique.",
+          "Surcharge hydrique ; les volumes importants peuvent notamment être contre-indiqués en présence d’hyperhydratation, de défaillance cardiaque aiguë ou d’œdème pulmonaire."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": "Référence reprise de la maquette : Lavoisier, RCP 4.3 du 15/01/2020, https://base-donnees-publique.medicaments.gouv.fr/medicament/62266004/extrait . Vérifier la spécialité administrée. Ces CI ne signifient pas que tout diabète contre-indique le traitement d’une hypoglycémie. Ne pas utiliser cette solution seule pour hydrater ou réhydrater, faute d’électrolytes."
+  },
+  {
+    "id": "glucose30",
+    "title": "Glucose 30 %",
+    "alias": "Lavoisier",
+    "category": "pharma",
+    "sections": [
+      {
+        "title": "Contre-indications",
+        "items": [
+          "Allergie au maïs.",
+          "Glycémie élevée et non maîtrisée.",
+          "Diabète en situation de décompensation.",
+          "Intolérance au glucose déjà connue, notamment lors d’un stress métabolique, d’un choc aigu ou d’un collapsus.",
+          "État comateux hyperosmolaire.",
+          "Taux de lactate sanguin excessif.",
+          "Acidose d’origine métabolique.",
+          "Surcharge hydrique ; les volumes importants peuvent notamment être contre-indiqués en présence d’hyperhydratation, de défaillance cardiaque aiguë ou d’œdème pulmonaire."
+        ]
+      }
+    ],
+    "extra": [],
+    "note": "Référence reprise de la maquette : Lavoisier, RCP 4.3 du 19/05/2026, https://base-donnees-publique.medicaments.gouv.fr/medicament/63051200/extrait . Vérifier la spécialité administrée. Ces CI ne signifient pas que tout diabète contre-indique le traitement d’une hypoglycémie. Ne pas utiliser cette solution seule pour hydrater ou réhydrater, faute d’électrolytes."
+  }
+]

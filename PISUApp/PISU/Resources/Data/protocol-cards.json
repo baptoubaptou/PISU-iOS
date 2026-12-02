@@ -1,0 +1,704 @@
+[
+  {
+    "id": "protocol-001",
+    "category": "Protocoles · Posologies",
+    "question": "Détresse respiratoire adulte : quelle dose de salbutamol en aérosol ?",
+    "answer": "5 mg en inhalation, selon la branche du protocole.",
+    "source": "MULOT niveau 1 · p. 24",
+    "protocole": "respiratoire",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-002",
+    "category": "Protocoles · Posologies",
+    "question": "Détresse respiratoire adulte : quelle dose d’ipratropium en aérosol ?",
+    "answer": "0,5 mg en inhalation.",
+    "source": "MULOT niveau 1 · p. 24",
+    "protocole": "respiratoire",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-003",
+    "category": "Protocoles · Posologies",
+    "question": "Détresse respiratoire adulte : quelle posologie de méthylprednisolone IV ?",
+    "answer": "1 mg/kg en IVDL, maximum 120 mg, dans la branche corticoïde IV.",
+    "source": "MULOT niveau 1 · p. 24",
+    "protocole": "respiratoire",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-004",
+    "category": "Protocoles · Posologies",
+    "question": "Détresse respiratoire enfant de moins de 20 kg : quelle dose de salbutamol en aérosol ?",
+    "answer": "2,5 mg en inhalation.",
+    "source": "MULOT niveau 1 · p. 68",
+    "protocole": "respiratoire",
+    "population": "child"
+  },
+  {
+    "id": "protocol-005",
+    "category": "Protocoles · Posologies",
+    "question": "Détresse respiratoire enfant de 20 kg ou plus : quelle dose de salbutamol ?",
+    "answer": "5 mg en inhalation.",
+    "source": "MULOT niveau 1 · p. 68",
+    "protocole": "respiratoire",
+    "population": "child"
+  },
+  {
+    "id": "protocol-006",
+    "category": "Protocoles · Posologies",
+    "question": "Détresse respiratoire enfant de moins de 20 kg : quelle dose d’ipratropium ?",
+    "answer": "0,25 mg en inhalation.",
+    "source": "MULOT niveau 1 · p. 68",
+    "protocole": "respiratoire",
+    "population": "child"
+  },
+  {
+    "id": "protocol-007",
+    "category": "Protocoles · Posologies",
+    "question": "Détresse respiratoire enfant de 20 kg ou plus : quelle dose d’ipratropium ?",
+    "answer": "0,5 mg en inhalation.",
+    "source": "MULOT niveau 1 · p. 68",
+    "protocole": "respiratoire",
+    "population": "child"
+  },
+  {
+    "id": "protocol-008",
+    "category": "Protocoles · Posologies",
+    "question": "Anaphylaxie adulte avec atteinte A ou B ou circulation critique : quelle dose d’adrénaline IM ?",
+    "answer": "0,01 mg/kg IM, maximum 0,5 mg.",
+    "source": "MULOT niveau 1 · p. 30",
+    "protocole": "anaphylactique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-009",
+    "category": "Protocoles · Posologies",
+    "question": "Anaphylaxie enfant avec atteinte A ou B ou circulation critique : quelle dose d’adrénaline IM ?",
+    "answer": "0,01 mg/kg IM, maximum 0,5 mg.",
+    "source": "MULOT niveau 1 · p. 76",
+    "protocole": "anaphylactique",
+    "population": "child"
+  },
+  {
+    "id": "protocol-010",
+    "category": "Protocoles · Posologies",
+    "question": "Anaphylaxie adulte, branche E critique : quelle dose de cétirizine orale ?",
+    "answer": "10 mg par voie orale selon la branche indiquée.",
+    "source": "MULOT niveau 1 · p. 30",
+    "protocole": "anaphylactique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-011",
+    "category": "Protocoles · Posologies",
+    "question": "Purpura fébrile adulte : quelle dose de ceftriaxone est indiquée ?",
+    "answer": "100 mg/kg, maximum 2 g ; IV si VVP disponible, IM selon la branche d’échec de VVP.",
+    "source": "MULOT niveau 1 · p. 32",
+    "protocole": "purpura",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-012",
+    "category": "Protocoles · Posologies",
+    "question": "Purpura fébrile enfant : quelle dose de ceftriaxone est indiquée ?",
+    "answer": "50 mg/kg, maximum 2 g ; IV si VVP disponible, IM selon la branche d’échec de VVP.",
+    "source": "MULOT niveau 1 · p. 78",
+    "protocole": "purpura",
+    "population": "child"
+  },
+  {
+    "id": "protocol-013",
+    "category": "Protocoles · Posologies",
+    "question": "Choc hémorragique adulte : quelle dose d’acide tranexamique si indiqué ?",
+    "answer": "1 g en IV lente.",
+    "source": "MULOT niveau 1 · p. 26",
+    "protocole": "hemorragique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-014",
+    "category": "Protocoles · Posologies",
+    "question": "Choc hémorragique enfant : quelle dose d’acide tranexamique si indiqué ?",
+    "answer": "20 mg/kg IV, maximum 1 g.",
+    "source": "MULOT niveau 1 · p. 72",
+    "protocole": "hemorragique",
+    "population": "child"
+  },
+  {
+    "id": "protocol-015",
+    "category": "Protocoles · Posologies",
+    "question": "Intoxication aux fumées adulte avec D critique sans autre cause : quelle dose de Cyanokit ?",
+    "answer": "Hydroxocobalamine 5 g en IV lente si disponible, selon la branche du protocole.",
+    "source": "MULOT niveau 1 · p. 42",
+    "protocole": "fumees",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-016",
+    "category": "Protocoles · Posologies",
+    "question": "Intoxication aux fumées enfant avec D critique sans autre cause : quelle dose de Cyanokit ?",
+    "answer": "Hydroxocobalamine 70 mg/kg en IV lente, maximum 5 g, si disponible.",
+    "source": "MULOT niveau 1 · p. 86",
+    "protocole": "fumees",
+    "population": "child"
+  },
+  {
+    "id": "protocol-017",
+    "category": "Protocoles · Posologies",
+    "question": "Intoxication opioïde adulte : quelle dose de naloxone IV par palier ?",
+    "answer": "0,1 mg IV, titré toutes les 2 minutes selon la réponse.",
+    "source": "MULOT niveau 1 · p. 44",
+    "protocole": "opioides",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-018",
+    "category": "Protocoles · Posologies",
+    "question": "Intoxication opioïde enfant de moins de 5 kg : quelle dose de naloxone IV par palier ?",
+    "answer": "0,05 mg IV toutes les 2 minutes selon la réponse.",
+    "source": "MULOT niveau 1 · p. 81",
+    "protocole": "opioides",
+    "population": "child"
+  },
+  {
+    "id": "protocol-019",
+    "category": "Protocoles · Posologies",
+    "question": "Convulsions adulte : quelle première dose de clonazépam IV ?",
+    "answer": "1 mg en IVDL.",
+    "source": "MULOT niveau 1 · p. 46",
+    "protocole": "convulsions",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-020",
+    "category": "Protocoles · Posologies",
+    "question": "Convulsions enfant : quelle dose de diazépam intrarectal si non donné par l’entourage ?",
+    "answer": "0,5 mg/kg IR, maximum 10 mg.",
+    "source": "MULOT niveau 1 · p. 84",
+    "protocole": "convulsions",
+    "population": "child"
+  },
+  {
+    "id": "protocol-021",
+    "category": "Protocoles · Posologies",
+    "question": "Douleur traumatique adulte avec EVA supérieure à 60 : quelle première posologie de morphine IV ?",
+    "answer": "0,05 mg/kg en IVDL selon la branche du protocole.",
+    "source": "MULOT niveau 1 · p. 50",
+    "protocole": "douleur-traumatique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-022",
+    "category": "Protocoles · Posologies",
+    "question": "Douleur traumatique enfant, dès 1 an, avec EVA supérieure à 60 : quelle première dose de morphine IV ?",
+    "answer": "0,05 mg/kg en IVDL.",
+    "source": "MULOT niveau 1 · p. 88",
+    "protocole": "douleur-traumatique",
+    "population": "child"
+  },
+  {
+    "id": "protocol-023",
+    "category": "Protocoles · Posologies",
+    "question": "Douleur traumatique enfant de plus de 3 ans : quelle dose de morphine IV pour les injections suivantes ?",
+    "answer": "0,025 mg/kg en IVDL.",
+    "source": "MULOT niveau 1 · p. 88",
+    "protocole": "douleur-traumatique",
+    "population": "child"
+  },
+  {
+    "id": "protocol-024",
+    "category": "Protocoles · Posologies",
+    "question": "Paracétamol IV adulte de moins de 50 kg : quelle posologie ?",
+    "answer": "15 mg/kg en perfusion IV selon le protocole douleur.",
+    "source": "MULOT niveau 1 · p. 50",
+    "protocole": "douleur-traumatique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-025",
+    "category": "Protocoles · Posologies",
+    "question": "Paracétamol enfant de 10 kg ou plus dans le protocole douleur : quelle posologie ?",
+    "answer": "15 mg/kg, maximum 1 g, selon la voie retenue.",
+    "source": "MULOT niveau 1 · p. 88",
+    "protocole": "douleur-traumatique",
+    "population": "child"
+  },
+  {
+    "id": "protocol-026",
+    "category": "Protocoles · Posologies",
+    "question": "Douleur thoracique adulte après avis médical : quelle dose de ticagrélor oral ?",
+    "answer": "180 mg par voie orale après PMU.",
+    "source": "MULOT niveau 1 · p. 52",
+    "protocole": "thoracique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-027",
+    "category": "Protocoles · Posologies",
+    "question": "Douleur thoracique adulte après avis médical : quelle dose d’héparine IV ?",
+    "answer": "60 UI/kg en IVD, maximum 4 000 UI, après PMU.",
+    "source": "MULOT niveau 1 · p. 52",
+    "protocole": "thoracique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-028",
+    "category": "Protocoles · Posologies",
+    "question": "Hémorragie du post-partum supérieure à 500 mL : quelle dose d’acide tranexamique ?",
+    "answer": "1 g en IV lente selon le protocole obstétrical.",
+    "source": "MULOT niveau 1 · p. 56",
+    "protocole": "obstetrique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-029",
+    "category": "Protocoles · Posologies",
+    "question": "Nausées et vomissements adulte : quelle posologie d’ondansétron IV ?",
+    "answer": "0,1 mg/kg en IV lente, maximum 8 mg.",
+    "source": "MULOT niveau 1 · p. 60",
+    "protocole": "nausees",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-030",
+    "category": "Protocoles · Posologies",
+    "question": "ACR adulte en rythme choquable : quelle dose d’amiodarone au troisième choc ?",
+    "answer": "300 mg en IVD.",
+    "source": "MULOT niveau 1 · p. 20",
+    "protocole": "acr",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-031",
+    "category": "Protocoles · Posologies",
+    "question": "ACR adulte en rythme choquable : quelle dose d’amiodarone au cinquième choc ?",
+    "answer": "150 mg en IVD.",
+    "source": "MULOT niveau 1 · p. 20",
+    "protocole": "acr",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-032",
+    "category": "Protocoles · Posologies",
+    "question": "ACR enfant en rythme choquable : quelle dose d’amiodarone au troisième choc ?",
+    "answer": "5 mg/kg en IVD, maximum 300 mg.",
+    "source": "MULOT niveau 1 · p. 64",
+    "protocole": "acr",
+    "population": "child"
+  },
+  {
+    "id": "protocol-033",
+    "category": "Protocoles · Posologies",
+    "question": "ACR enfant : quelle dose d’adrénaline IV dans le protocole ?",
+    "answer": "0,01 mg/kg en IVD, maximum 1 mg, selon le rythme et le moment prévus.",
+    "source": "MULOT niveau 1 · p. 64",
+    "protocole": "acr",
+    "population": "child"
+  },
+  {
+    "id": "protocol-034",
+    "category": "Protocoles · Posologies",
+    "question": "Hypoglycémie adulte avec déglutition impossible : quelle dose de G30 % ?",
+    "answer": "20 mL en IVDL, selon la branche parentérale.",
+    "source": "MULOT niveau 1 · p. 36",
+    "protocole": "hypoglycemie",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-035",
+    "category": "Protocoles · Posologies",
+    "question": "Hypoglycémie enfant avec déglutition impossible : quelle dose de G30 % ?",
+    "answer": "1,5 mL/kg en IVDL, maximum 20 mL.",
+    "source": "MULOT niveau 1 · p. 82",
+    "protocole": "hypoglycemie",
+    "population": "child"
+  },
+  {
+    "id": "protocol-036",
+    "category": "Protocoles · Posologies",
+    "question": "Hypoglycémie enfant : quel volume de G10 % est prévu sur une heure ?",
+    "answer": "5 mL/kg sur une heure.",
+    "source": "MULOT niveau 1 · p. 82",
+    "protocole": "hypoglycemie",
+    "population": "child"
+  },
+  {
+    "id": "protocol-037",
+    "category": "Protocoles · Médicaments",
+    "question": "Quel médicament antagonise les benzodiazépines dans le protocole de surdosage adulte ?",
+    "answer": "Le flumazénil, dans les conditions de la fiche et avec surveillance.",
+    "source": "MULOT niveau 1 · p. 40",
+    "protocole": "benzodiazepines",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-038",
+    "category": "Protocoles · Médicaments",
+    "question": "Quel médicament antagonise les opioïdes dans le protocole d’intoxication ?",
+    "answer": "La naloxone, titrée selon la réponse clinique.",
+    "source": "MULOT niveau 1 · p. 44",
+    "protocole": "opioides",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-039",
+    "category": "Protocoles · Médicaments",
+    "question": "Quel médicament vise l’intoxication au cyanure dans la branche critique des fumées ?",
+    "answer": "L’hydroxocobalamine, appelée Cyanokit.",
+    "source": "MULOT niveau 1 · p. 42",
+    "protocole": "fumees",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-040",
+    "category": "Protocoles · Médicaments",
+    "question": "Quels bronchodilatateurs sont cités pour l’aérosol dans la détresse respiratoire adulte ?",
+    "answer": "Salbutamol et ipratropium, selon la branche du protocole.",
+    "source": "MULOT niveau 1 · p. 24",
+    "protocole": "respiratoire",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-041",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle voie est prévue pour l’adrénaline initiale en anaphylaxie avec atteinte A ou B ou C critique ?",
+    "answer": "La voie intramusculaire.",
+    "source": "MULOT niveau 1 · p. 30",
+    "protocole": "anaphylactique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-042",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Dans l’ACR adulte choquable, à quels chocs le protocole associe-t-il l’amiodarone ?",
+    "answer": "Au troisième et au cinquième choc, avec des doses différentes.",
+    "source": "MULOT niveau 1 · p. 20",
+    "protocole": "acr",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-043",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Dans la détresse respiratoire adulte, peut-on renouveler indifféremment les deux aérosols ?",
+    "answer": "Non. La fiche précise le renouvellement du salbutamol selon la branche et l’évolution, avec un maximum de trois aérosols au total.",
+    "source": "MULOT niveau 1 · p. 24",
+    "protocole": "respiratoire",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-044",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Combien d’essais de VVP sont prévus chez l’enfant dans la fiche commune ?",
+    "answer": "Un seul essai ; après échec, anticiper la suite selon la fiche.",
+    "source": "MULOT niveau 1 · p. 17",
+    "protocole": "vvp",
+    "population": "child"
+  },
+  {
+    "id": "protocol-045",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Dans la douleur traumatique enfant, quel critère d’âge encadre la première morphine IV ?",
+    "answer": "À partir d’un an, dans la branche EVA supérieure à 60.",
+    "source": "MULOT niveau 1 · p. 88",
+    "protocole": "douleur-traumatique",
+    "population": "child"
+  },
+  {
+    "id": "protocol-046",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Dans quel contexte obstétrical le protocole prévoit-il l’acide tranexamique ?",
+    "answer": "Dans la branche hémorragie du post-partum supérieure à 500 mL.",
+    "source": "MULOT niveau 1 · p. 56",
+    "protocole": "obstetrique",
+    "population": "adult"
+  },
+{
+    "id": "protocol-047",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "En ACR adulte, que faut-il estimer rapidement au bilan ?",
+    "answer": "Les durées de no-flow et de low-flow, ainsi que les causes réversibles.",
+    "source": "MULOT niveau 1 · p. 20",
+    "protocole": "acr",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-048",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quels grands groupes de causes réversibles rechercher en ACR ?",
+    "answer": "Les 5 H et 5 T, notamment hypoxie, hypovolémie, troubles métaboliques, pneumothorax, tamponnade, toxiques et thromboses.",
+    "source": "MULOT niveau 1 · p. 20",
+    "protocole": "acr",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-049",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle priorité technique le protocole ACR rappelle-t-il pendant la réanimation ?",
+    "answer": "Limiter au minimum les interruptions des compressions thoraciques et ne pas gêner la défibrillation.",
+    "source": "MULOT niveau 1 · p. 21",
+    "protocole": "acr",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-050",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "En rythme choquable, que préparer pendant les deux premiers chocs avant injection ?",
+    "answer": "Les seringues d’adrénaline et d’amiodarone, sans les injecter à ce stade.",
+    "source": "MULOT niveau 1 · p. 21",
+    "protocole": "acr",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-051",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Après retour d’un pouls en ACR adulte, vers quelle fiche bascule-t-on ?",
+    "answer": "Le protocole RACS 02 A.",
+    "source": "MULOT niveau 1 · p. 21",
+    "protocole": "acr",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-052",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quels signes de gravité rechercher devant une détresse respiratoire adulte ?",
+    "answer": "Difficulté à parler, agitation ou trouble de conscience, cyanose, sueurs, silence auscultatoire ou signes de lutte.",
+    "source": "MULOT niveau 1 · p. 24",
+    "protocole": "respiratoire",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-053",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle cible de SpO₂ la fiche DRA adulte donne-t-elle pour une BPCO connue ?",
+    "answer": "89 à 92 %, avec augmentation progressive de l’oxygène selon la branche.",
+    "source": "MULOT niveau 1 · p. 25",
+    "protocole": "respiratoire",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-054",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle autre fiche consulter si la détresse respiratoire survient après des fumées d’incendie ?",
+    "answer": "Le protocole intoxication aux fumées 12 A.",
+    "source": "MULOT niveau 1 · p. 25",
+    "protocole": "respiratoire",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-055",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle priorité précède les traitements dans le choc hémorragique ?",
+    "answer": "Maîtriser l’hémorragie externe ou extériorisée par compression, pansement adapté ou garrot selon le site.",
+    "source": "MULOT niveau 1 · p. 26",
+    "protocole": "hemorragique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-056",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle mesure non médicamenteuse est soulignée dans le choc hémorragique ?",
+    "answer": "Réchauffer le patient et lutter contre l’hypothermie.",
+    "source": "MULOT niveau 1 · p. 27",
+    "protocole": "hemorragique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-057",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Que faut-il chercher à supprimer dans une réaction anaphylactique ?",
+    "answer": "L’exposition à l’allergène, si cela est possible.",
+    "source": "MULOT niveau 1 · p. 30",
+    "protocole": "anaphylactique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-058",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle position privilégier si l’anaphylaxie s’accompagne de signes de choc ?",
+    "answer": "La position allongée, selon la fiche.",
+    "source": "MULOT niveau 1 · p. 30",
+    "protocole": "anaphylactique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-059",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel signe cutané oriente vers un purpura fulminans ?",
+    "answer": "Des lésions purpuriques ou pétéchiales qui ne s’effacent pas à la vitropression.",
+    "source": "MULOT niveau 1 · p. 32",
+    "protocole": "purpura",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-060",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Que faire des lésions cutanées suspectes avant le protocole purpura ?",
+    "answer": "Les entourer et noter l’heure au stylo dermique.",
+    "source": "MULOT niveau 1 · p. 32",
+    "protocole": "purpura",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-061",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle voie de ceftriaxone prévoit la fiche en cas d’échec de VVP ?",
+    "answer": "La voie intramusculaire avec le kit prévu.",
+    "source": "MULOT niveau 1 · p. 33",
+    "protocole": "purpura",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-062",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel seuil de glycémie capillaire déclenche le protocole hypoglycémie adulte ?",
+    "answer": "Une glycémie inférieure à 3,3 mmol/L.",
+    "source": "MULOT niveau 1 · p. 36",
+    "protocole": "hypoglycemie",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-063",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel critère oriente vers un resucrage oral ou parentéral ?",
+    "answer": "La possibilité de déglutir : voie orale si possible, branche parentérale sinon.",
+    "source": "MULOT niveau 1 · p. 37",
+    "protocole": "hypoglycemie",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-064",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Sur quel bras mesurer la glycémie après une perfusion de glucose ?",
+    "answer": "Sur le bras opposé à la perfusion.",
+    "source": "MULOT niveau 1 · p. 37",
+    "protocole": "hypoglycemie",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-065",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle circonstance limite l’entrée dans le protocole de surdosage benzodiazépine adulte ?",
+    "answer": "Un surdosage lié à un protocole, avec atteinte respiratoire ou neurologique critique.",
+    "source": "MULOT niveau 1 · p. 40",
+    "protocole": "benzodiazepines",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-066",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle circonstance est obligatoire pour entrer dans le protocole fumées ?",
+    "answer": "Une exposition à des fumées d’incendie ou à des gaz irritants.",
+    "source": "MULOT niveau 1 · p. 42",
+    "protocole": "fumees",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-067",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel signe rechercher au niveau des voies aériennes après exposition aux fumées ?",
+    "answer": "Une modification de la voix et la présence de suie.",
+    "source": "MULOT niveau 1 · p. 42",
+    "protocole": "fumees",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-068",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel examen électrique est prévu devant une douleur thoracique ?",
+    "answer": "Un ECG 18 dérivations si disponible.",
+    "source": "MULOT niveau 1 · p. 52",
+    "protocole": "thoracique",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-069",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel prérequis est indiqué pour entrer dans le protocole nausées-vomissements ?",
+    "answer": "La présence de nausées ou vomissements et une voie veineuse posée.",
+    "source": "MULOT niveau 1 · p. 60",
+    "protocole": "nausees",
+    "population": "adult"
+  },
+  {
+    "id": "protocol-070",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel cas est exclu du protocole ACR pédiatrique décrit ?",
+    "answer": "Le nouveau-né à la naissance, qui relève d’une autre prise en charge.",
+    "source": "MULOT niveau 1 · p. 64",
+    "protocole": "acr",
+    "population": "child"
+  },
+  {
+    "id": "protocol-071",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel élément du bilan respiratoire infantile peut être rassurant ou inquiétant ?",
+    "answer": "La capacité à s’exprimer ou à pleurer, associée au travail respiratoire et à la coloration.",
+    "source": "MULOT niveau 1 · p. 68",
+    "protocole": "respiratoire",
+    "population": "child"
+  },
+  {
+    "id": "protocol-072",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Après un premier aérosol sans amélioration chez l’enfant, quel produit peut être renouvelé ?",
+    "answer": "Le salbutamol uniquement, au dosage selon le poids, au maximum trois aérosols au total.",
+    "source": "MULOT niveau 1 · p. 69",
+    "protocole": "respiratoire",
+    "population": "child"
+  },
+  {
+    "id": "protocol-073",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel geste de repérage cutané est demandé dans le purpura fulminans de l’enfant ?",
+    "answer": "Entourer les lésions suspectes et noter l’heure.",
+    "source": "MULOT niveau 1 · p. 78",
+    "protocole": "purpura",
+    "population": "child"
+  },
+  {
+    "id": "protocol-074",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle position de tête est indiquée chez l’enfant de moins d’un an dans l’hypoglycémie ?",
+    "answer": "Une position neutre lors de la libération des voies aériennes.",
+    "source": "MULOT niveau 1 · p. 82",
+    "protocole": "hypoglycemie",
+    "population": "child"
+  },
+  {
+    "id": "protocol-075",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Si la VVP échoue en hypoglycémie pédiatrique, quelle option prévoit la fiche ?",
+    "answer": "Le glucagon si disponible et non déjà donné, avec demi-dose sous 25 kg.",
+    "source": "MULOT niveau 1 · p. 83",
+    "protocole": "hypoglycemie",
+    "population": "child"
+  },
+  {
+    "id": "protocol-076",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quel type de crise entre dans le protocole convulsions enfant ?",
+    "answer": "Une crise tonico-clonique généralisée d’emblée ou secondairement généralisée.",
+    "source": "MULOT niveau 1 · p. 84",
+    "protocole": "convulsions",
+    "population": "child"
+  },
+  {
+    "id": "protocol-077",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Quelle crise est exclue du protocole convulsions enfant ?",
+    "answer": "Une crise convulsive partielle.",
+    "source": "MULOT niveau 1 · p. 84",
+    "protocole": "convulsions",
+    "population": "child"
+  },
+  {
+    "id": "protocol-078",
+    "category": "Protocoles · Conduites à tenir",
+    "question": "Après une dose de diazépam chez l’enfant, à quel délai réévaluer la persistance des convulsions ?",
+    "answer": "À 10 minutes selon l’algorithme de la fiche.",
+    "source": "MULOT niveau 1 · p. 85",
+    "protocole": "convulsions",
+    "population": "child"
+  }
+]

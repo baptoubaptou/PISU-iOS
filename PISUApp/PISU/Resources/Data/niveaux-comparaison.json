@@ -1,0 +1,113 @@
+{
+  "documents": [
+    {
+      "level": 1,
+      "pages": 170,
+      "sha256": "57a5b5af185a50d3410003aa756e34cb02da5d7f7da7548a0eb04ace7197718a"
+    },
+    {
+      "level": 2,
+      "pages": 170,
+      "sha256": "8eb2714221d3bddeaeae29d9e9e0cb7c96d803c7edd1a5cd40a6f8cfa46d8d42"
+    },
+    {
+      "level": 3,
+      "pages": 170,
+      "sha256": "67bbe351a5f6324697e3ec66b491c9c458cd9ec4d641826073580abb4355ddf4"
+    }
+  ],
+  "comparisons": [
+    {
+      "from": 1,
+      "to": 2,
+      "textChangedPages": [
+        21,
+        25,
+        27,
+        47,
+        51,
+        55,
+        65,
+        89,
+        93
+      ],
+      "visualChangedPages": [
+        1,
+        21,
+        25,
+        27,
+        47,
+        51,
+        55,
+        65,
+        89,
+        93,
+        170
+      ]
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "textChangedPages": [
+        21,
+        27,
+        29,
+        49,
+        51,
+        65,
+        75,
+        89,
+        158
+      ],
+      "visualChangedPages": [
+        1,
+        21,
+        27,
+        29,
+        49,
+        51,
+        65,
+        75,
+        89,
+        158,
+        170
+      ]
+    },
+    {
+      "from": 1,
+      "to": 3,
+      "textChangedPages": [
+        21,
+        25,
+        27,
+        29,
+        47,
+        49,
+        51,
+        55,
+        65,
+        75,
+        89,
+        93,
+        158
+      ],
+      "visualChangedPages": [
+        1,
+        21,
+        25,
+        27,
+        29,
+        47,
+        49,
+        51,
+        55,
+        65,
+        75,
+        89,
+        93,
+        158,
+        170
+      ]
+    }
+  ]
+}

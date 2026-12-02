@@ -1,0 +1,3609 @@
+Manuel de l’Apprenant, Physio-Pathologie et
+             Pharmacologie
+                MAP’S
+
+
+
+
+
+                           Version 1 01.2024
+
+
+        Sous-Direc+on Santé
+
+Les bilans ______________________________________________________________________ 3
+
+Anatomie et physiopathologie _________________________________________________ 28
+
+Anatomie du corps humain ____________________________________________________ 49
+
+Capnographie et EtCO2 ________________________________________________________ 55
+
+Anatomie et physiologie cardiaque _____________________________________________ 62
+
+Introduction à l’obstétrique ____________________________________________________ 76
+
+Introduction à la psychiatrie ___________________________________________________ 99
+
+Pharmacologie _______________________________________________________________ 109
+
+Bibliographie _________________________________________________________________ 119
+
+
+Livret rédigé par l’inﬁrmière Lieutenante Ferreira, l’inﬁrmier Capitaine Brunel, L’inﬁrmier
+Capitaine Roche.
+
+La par=e psychiatrie a été rédigé par l’inﬁrmière Lieutenante Monavon
+
+Ce document ne se subs=tue pas aux ouvrages sur la physiologie, la physiopathologie et la
+pharmacologie. Il a été élaboré comme une aide pour les futurs Inﬁrmiers Sapeurs-Pompiers
+(ISP) qu’ils soient professionnels ou volontaire. L’objec=f de cet ouvrage est que l’ensemble
+des ISP aient le même langage et une base de connaissance rela=ves aux pathologies
+rencontrées en interven=on. Il permeMra d’an=ciper les renforts médicaux en fonc=on de la
+qualité du bilan eﬀectué. Toute proposi=on de modiﬁca=on doit être faite avec une demande
+au Médecin Chef et au Cadre de santé responsable de la forma=on santé.
+
+
+Toute reproduc=on totale ou par=el doit se faire avec l’accord de la sous-direc=on santé du
+SDMIS.
+
+Les bilans
+
+Scène situa,on sécurité
+
+   •   Sécurité de la scène
+Scène : cinéma=que, environnement, typologie
+
+   •  Situa=on du secouriste dans la scène
+   •  An=cipa=on de la technique de mobilisa=on, d’évacua=on et d’extrac=on (si no=on de
+      dégagement d’urgence) de la vic=me en lien avec le Commandant des Opéra=ons de
+       Secours
+   •  Transmission du bilan jaune par l’inﬁrmier OBLIGATOIRE en cas de protocole et de
+      complément de bilan secouriste.
+       Impression générale : cri1que ? non cri1que ? renfort médical ?
+
+Chronologie et réalisa,on du bilan X-ABCDE Adulte
+Traumatologie
+
+Bilan Primaire
+X : Recherche d’hémorragie ac=ve extériorisée et/ou externe et maitrise de celle-ci
+
+Ac#ons possibles :
+
+   •  Compression manuelle directe pour stopper l’hémorragie puis pansement compressif
+   •   Si plaie non garrotable appliquer un pansement hémosta=que de type Quicklot®
+   •  Appliquer un garrot tourniquet à la racine du membre en cas d’hémorragie incontrôlée
+
+A : Libéra=on des Voies Aériennes Supérieures et stabilisa=on du rachis cervical
+   •  Rechercher la perméabilité des voies aériennes
+   •  Rechercher présence de sang et/ou vomissure et/ou salissure et/ou suie dans la
+      bouche ou le nez (faire ouvrir la bouche)
+   •  Rechercher un fracas facial, mandibulaire
+   •  Rechercher présence de dysphonie, dysarthrie
+   •  Rechercher la présence de bruits (gargouillement, ronﬂement)
+   •  Rechercher une modiﬁca=on de la voix : raucité, spas=cité… audibles à l’oreille
+   •  Recherche de suie, faire moucher la vic=me
+
+Ac#on possible :
+   •  Aborder le pa+ent de face, faire un main+en latéro-latérale de face puis relai rapide latéro
+         latéral de dos par équipier
+   •   Assurer l’axe tête cou tronc par une stabilisa+on manuelle du rachis cervical (main+en tête)
+   •  Ouverture de la bouche
+   •  Suréléva=on du menton
+   •  Subluxa=on de la mâchoire
+   •  Pose de la canule de guedel
+   •  Abla=on d’un corps étranger dans la bouche (dents, den=ers, débris osseux ), soit
+        digital soit avec la pince de magill.
+   •  Aspira=on endobuccale avec l’aspirateur de mucosité
+
+B : Contrôle et main=en de la ven=la=on
+   •  Exposer le thorax
+   •  Contrôle manuel fréquence, amplitude et rythme, symétrie,
+   •  Recherche silence auscultatoire au stéthoscope (eﬀet ON/OFF, « ça passe ou ça ne
+       passe pas »)
+   •  Recherche de cyanose et de sueur (hypercapnie)
+   •  Recherche d’emphysème du cou et du tronc
+   •  Recherche des sollicita=ons des muscles accessoires
+   •  Rechercher une asymétrie thoracique
+   •  Rechercher la présence d’emphysème
+
+   •  Le patient est-il capable de faire une phrase sans s’interrompre
+   •  Rechercher les signes d’un pneumothorax compressif si contexte évocateur : dyspnée,
+       asymétrie thoracique, absence de murmure  vésiculaire sur un des 2 champs
+       pulmonaire, dévia=on trachée (signe tardif), turgescence des jugulaires, emphysème
+       sous cutanée.
+   •  Rechercher des signes de gravité :
+       o  Entonnoir xiphoïdien
+       o  Balancement thoraco-abdominal
+       o  Tirage/mise en jeu des muscles accessoires
+       o  Volet costal avec respira=on asynchrone
+
+Ac#ons possibles :
+   •  pose saturomètre
+   •  Auscultation au stéthoscope dans les 4 plages pulmonaires (Apex x2 et bases X2)
+   •  Occlure la plaie thoracique par un pansement trois côtés si plaie souﬄante (penser à
+       obturer la plaie dorsale)
+   •  LOGROLL, en cas de trauma=sme pénétrant thoracique (balis=que ou arme blanche)
+       contrôler l’entrée et la sor=e
+   •  O2 en inhala=on pour 94% < sat ≤ 98%
+   •  Exsuﬄa=on à l’aiguille si pneumothorax compressif dans un contexte trauma=que.
+   •  En cas de respira=on FR < 10 ou >30 inadéquat accompagner la ven=la=on par un
+     BAVU
+
+C : Contrôle de la fonc=on cardio/circulatoire centrale
+   •  Aspect des téguments (marbrures, pâleur, couleur, chaleur de la peau)
+   •  Contrôle présence du pouls radial
+   •   Si présence FAR
+   •  TRC < 2sec (privilégier le sternum)
+   •  Blood box si trauma (thorax, abdomen, bassin, os long, sang autour de la vic=me)
+   •  Palpa=on rigoureuse des quadrants abdominaux
+
+Ac#ons possibles :
+   •  Mise en place de la ceinture trochantérienne :
+       o   Si pa=ent conscient avec contexte évocateur (SSS) et signes de choc, si pa=ent
+              conscient avec douleur importante au bassin,  si pa=ent inconscient avec
+              contexte évocateur et signe de choc
+   •   Laisser la vic=me à plat dos
+   •  Compression manuelle directe pour stopper l’hémorragie puis pansement compressif
+      ou appliquer un pansement hémosta=que de type Quicklot® si découverte d’une plaie
+      hémorragique dans les blood box
+   •  LOGROLL
+
+D : Contrôle du statut neurologique et des handicaps acquis
+   •  AVPU
+   •  Évalua=on des pupilles taille/symétrie/réac=vité
+   •  Recherche des troubles sensi=vo-moteurs, évalua=on motricité et sensibilité des 4
+     membres
+   •  An=ciper la luMe contre les ACSOS/AMSOS
+
+E :
+
+   •  Contrôle de l’environnement délétère et exposi=on des lésions cachées
+   •  AMen=on aux lésions distrayantes
+
+Ac#ons possibles :
+   •  Log roll pour rechercher des lésions cachées sur la par=e postérieure
+   •  Contrôle et ges=on d’une température adaptée (luMer contre hypo ou hyperthermie)
+   •  Couverture de survie, couvrir en=èrement la vic=me ne pas oublier la tête, (possibilité
+      de prévoir 2 couvertures une à disposer sur le matelas coquille et une sur le pa=ent)
+   •  Prendre en charge d’éventuelles lésions non vues dans l’X-ABCD
+
+
+Examen secondaire et bilan clinique et paraclinique paramédical
+
+
+Examen complet : Examen de la « tête aux pieds »
+
+   •  L’évalua=on secondaire consiste à eﬀectuer un examen physique de la tête aux pieds
+      pour déceler d'éventuelles trauma=smes, hématomes lésions. Immobilisa=on au
+       besoin (an=cipa=on de l’antalgie).
+    •  Tête ➢ Cou ➢ Thorax ➢ Abdomen ➢ Dos 
+    •  Membres supérieurs (motricité/sensibilité/pouls) 
+    •  Membres inférieurs (motricité/sensibilité/pouls).
+
+Par=es              Régions                       Observa=ons
+Anatomiques
+
+    Tête                Face                 Plaies, Instabilité, Douleurs hématomes
+                      Crane
+
+                    Mandibules                              Instabilité
+
+
+                           Oreilles                   Plaies (LCR, sang) Écoulements
+
+
+                       Yeux                    Plaies, hématome, corps étranger
+
+
+                      Nez              Plaies, (sang LCR), Écoulements, Déforma=on
+
+
+                    Bouche              Corps étrangers, sang, dents cassées
+
+
+    Cou             Nuque                     Douleurs, déforma=on
+
+
+                    Cou/Trachée          Plaies, posi=on, Turgescence des jugulaires,
+                                                  colora=on de la peau
+
+   Thorax        Écoute pulmonaire =     Plaies, Douleurs, Instabilité, Volet, thoracique,
+                  ausculta=on des 4       Emphysème sous cutanée, respira=on
+                        plages                   paradoxale, symétrie, bruits
+           Abdomen                         Plaies, Douleurs, Défense, Éviscéra=on
+
+
+                Bassin                               Douleurs, hématome
+
+
+    Dos           Si possible pendant le                    Plaies, Douleurs
+                   retournement
+
+            Bras et jambe                      Plaies, Douleurs Instabilité, hématome
+
+•  Simultanément on pra=que le bilan clinique paramédical qui comprend l’anamnèse,
+      appelée S.A.M.PL.E, l’analyse de la plainte principale et un examen clinique approfondi
+      du pa=ent
+
+SAMPLE
+   •  Signes et symptômes
+   •   Allergies
+   •  Médicaments et traitements en cours, (traitement pris habituellement ou récemment),
+      aMen=on à la prise d’an=coagulants (AVK, nouveaux an=coagulants oraux, an=agrégant
+       plaqueMaire) bétabloquant)
+   •  Passé médico-chirurgical en lien avec la pathologie, antécédents familiaux, ATCD
+       médicaux, ATCD familiaux (maladies), facteurs aggravants (Obésité, sédentarité, …)
+   •   Last meal (dernier repas), prise de toxiques (alcool, drogues…)
+   •  Événement avant l’interven=on, environnement socio-familial
+
+OPQRST
+   •  Onset : depuis quand
+   •  Provoquée par
+   •  Qualité
+   •  Région
+   •   Sévérité
+   •  Temps
+
+Bilan paraclinique :
+       •   Prise des paramètres hémodynamiques avec mul=paramétriques, SPCO en
+         fonc=on du contexte
+       •   Calcul du choc index
+       •   Réaliser d’un ECG en fonc=on du  bilan  clinique paramédical (trauma=sme
+           thoracique, contusion myocardique…)
+       •  Glycémie capillaire
+       •  Mesure de l’hémocue
+       •  Réalisa=on du score de Glasgow, FAST si nécessaire
+
+Si le pa>ent se dégrade, reprendre l’approche du début
+
+Chronologie et réalisa,on du bilan X-ABCDE Adulte
+Médical
+
+
+
+Bilan Primaire
+X : Recherche d’hémorragie ac=ve extériorisée et/ou externe et maitrise de celle-ci
+
+Ac#ons possibles :
+
+   •  Compression manuelle directe pour stopper l’hémorragie puis pansement compressif
+   •   Si plaie non garrotable appliquer un pansement hémosta=que de type Quicklot®
+   •  Appliquer un garrot tourniquet à la racine du membre en cas d’hémorragie incontrôlée
+
+A : Libéra=on des Voies Aériennes Supérieures et stabilisa=on du rachis cervical
+   •  Rechercher la perméabilité des voies aériennes
+   •  Rechercher présence de sang et/ou vomissure et/ou salissure et/ou suie dans la
+      bouche ou le nez (faire ouvrir la bouche)
+   •  Rechercher présence de dysphonie, dysarthrie
+   •  Rechercher la présence de bruits (gargouillement, ronﬂement)
+   •  Rechercher une modiﬁca=on de la voix : raucité, spas=cité… audibles à l’oreille
+   •  Rechercher des expectora=ons mousseuses
+   •  Rechercher troubles de l’élocu=on, dysarthrie, asymétrie du visage ou de la bouche
+
+Ac#on possible :
+   •  Assurer l’axe tête cou tronc par une stabilisation manuelle du rachis cervical
+       (maintien tête)
+   •  Ouverture de la bouche
+   •  Suréléva=on du menton
+   •  Subluxa=on de la mâchoire
+   •  Bascule prudente de la tête en arrière
+   •  Pose de la canule de guedel
+   •  Abla=on d’un corps étranger dans la bouche (dents, den=ers, débris osseux ), soit
+        digital soit avec la pince de magill.
+   •  Aspira=on endobuccale avec l’aspirateur de mucosité
+
+B : Contrôle et main=en de la ven=la=on
+   •  Exposer le thorax
+   •  Contrôle manuel fréquence, amplitude et rythme, symétrie,
+   •  Recherche silence auscultatoire au stéthoscope (eﬀet ON/OFF, « ça passe ou ça ne
+       passe pas »)
+   •  Recherche de cyanose et de sueur (hypercapnie)
+   •  Recherche d’emphysème du cou et du tronc
+   •  Recherche des sollicita=ons des muscles accessoires
+   •  Rechercher une asymétrie thoracique
+   •  Rechercher la présence d’emphysème
+
+   •  Le patient est-il capable de faire une phrase sans s’interrompre
+   •  Rechercher des signes de gravité :
+       o  Entonnoir xiphoïdien
+       o  Balancement thoraco-abdominal
+       o  Tirage/mise en jeu des muscles accessoires
+       o  Volet costal avec respira=on asynchrone
+
+
+Ac#ons possibles :
+   •  Pose saturomètre
+   •  Auscultation au stéthoscope dans les 4 plages pulmonaires (Apex x2 et bases X2)
+   •  O2 en inhala=on pour 94% < sat ≤ 98%
+   •  En cas de respira=on FR < 10 ou >30 inadéquat accompagner la ven=la=on par un
+     BAVU
+   •  Posi=on demi assise de préférence
+
+C : Contrôle de la fonc=on cardio/circulatoire centrale
+   •  Aspect des téguments (marbrures, pâleur, couleur, chaleur de la peau)
+   •  Contrôle présence du pouls radial
+   •   Si présence FAR
+   •  TRC < 2sec (privilégier le sternum)
+   •  Palpa=on rigoureuse des quadrants abdominaux
+   •  Décrire précisément la douleur :
+       o  Type (constric=ve)
+       o  Intensité
+       o  Localisa=on
+       o  Irradia=on (bras, mâchoire)
+       o  Évolu=on dans le temps
+       o  Douleur d’eﬀort ou au repos
+       o  Modiﬁca=on de la douleur si le pa=ent se penche en avant (péricardite ?)
+   •  Rechercher  les  facteurs  de  risques  cardio  vasculaire  (diabète,  HTA,  tabac,
+      hypercholestérolémie,  atcd  familiaux  et  personnel  cardiaque,  obésité,  stress,
+       sédentarité, pour les femmes associa=on pilule/tabac)
+   •   Soif intense (recherche signes de déshydrata=on)
+   •  Nausées, vomissements, diarrhées
+
+
+Ac#ons possibles :
+   •   Laisser la vic=me à plat dos ou demi assise
+   •  Mesure de la Pression Artérielle (PAS et PAD) aux deux membres supérieurs
+   •  Vériﬁca=on de la présence des pouls périphériques aux 4 membres
+   •   Si douleur thoracique typique avec douleur retro sternal avec irradiaBon dans le
+       bras et la mâchoire
+   •  Réalisa=on ECG 18 dériva=on
+
+D : Contrôle du statut neurologique et des handicaps acquis
+   •  AVPU
+   •  FAST en fonc=on du contexte
+   •  Évalua=on des pupilles taille/symétrie/réac=vité
+   •  Recherche des troubles sensi=vomoteurs, évalua=on motricité et sensibilité des 4
+     membres
+
+Ac#ons possibles
+   •  Posi=on latérale de sécurité sauf si no=on de trauma=sme
+   •  Glycémie capillaire
+
+E :
+
+   •  Contrôle de l’environnement délétère et exposi=on des lésions cachées (par=e
+       postérieure)
+   •  AMen=on aux lésions distrayantes
+    •  Rechercher taches purpuriques résistantes à la vitropression,
+
+
+Ac#ons possibles :
+   •  Log roll
+   •  An=ciper matelas à dépression Transport et mobilisa=on dans un matelas à dépression
+       sans eﬀort pour le pa=ent si douleur thoracique
+   •  Contrôle et ges=on d’une température adaptée (luMer contre hypo ou hyperthermie)
+
+Bilan secondaire, clinique et paraclinique paramédical
+   •   Le bilan clinique paramédical qui comprend l’anamnèse, appelée S.A.M.PL.E, l’analyse
+      de la plainte principale et un examen clinique approfondi du pa=ent
+
+SAMPLE
+   •  Signes et symptômes
+   •   Allergies
+   •  Médicaments et traitements en cours, (traitement pris habituellement ou
+      récemment), aMen=on à la prise d’an=coagulants (AVK, nouveaux an=coagulants
+       oraux, an=agrégant plaqueMaire) bétabloquant)
+   •  Passé médico-chirurgical en lien avec la pathologie, antécédents familiaux, ATCD
+       médicaux, ATCD familiaux (maladies), facteurs aggravants (Obésité, sédentarité, …)
+   •   Last meal (dernier repas), prise de toxiques (alcool, drogues…)
+   •  Événement avant l’interven=on, environnement socio-familial
+
+OPQRST
+   •  Onset : depuis quand
+   •  Provoquée par
+   •  Qualité
+   •  Région
+   •   Sévérité
+   •  Temps
+
+Bilan clinique
+   •  Cota=on score de Glasgow
+   •  FAST
+   •  Recherche no=on intoxica=on aux fumées d’incendie
+   •  No=on de diabète
+   •  No=on de convulsions et/ou antécédents d’épilepsie
+   •  Examen de la tête aux pieds (membres inférieurs à la recherche d’œdème, rougeur,
+       douleur au mollet...)
+   •  Palpa=on rigoureuse des quadrants abdominaux
+
+Bilan paraclinique :
+       •   Prise des paramètres hémodynamiques avec mul=paramétrique, SPCO en
+         fonc=on du contexte
+       •   Réaliser d’un ECG 12 ou 18 dériva=ons en fonc=on du bilan clinique paramédical
+       •  Glycémie capillaire
+       •  Réalisa=on du score de Glasgow,
+       •  FAST si nécessaire
+
+
+
+Si le pa>ent se dégrade, reprendre l’approche du début
+
+Chronologie  et  réalisa,on  du   bilan  X-ABCDEFG
+Obstétrique
+
+  Pour la parturiente il est nécessaire de réaliser un bilan X- ABCDE traumatologique ou
+     médical en foncBon du contexte et rajouter la réalisaBon d’un bilan X-ABCDEFG.
+A :
+
+   •  Assurer la perméabilité des VAS et stabilisa=on du Rachis cervicale
+
+B :
+
+   •  Évalua=on iden=que à adapter en fonc=on du contexte traumatologie ou médical.
+
+C :
+
+   •  Rechercher présence pouls radial
+   •   Si présent FAR
+   •   Prise pression artérielle ( Diast/Syst/PAM)
+   •  BloodBox ET contrôle des sous-vêtements, servieMes hygiénique, surface sur laquelle
+        la parturiente est installée
+   •  Inspec=on à la vulve
+   •   Si présence d’une tache de sang supérieure à une sous-tasse et ou caillots nombreux
+      = DANGER
+
+Ac#ons à réaliser
+   •   Tilt gauche quelle que soit la situa=on.
+
+D :
+
+   •  AVPU
+   •   motricité et sensibilité des quatre membres,
+   •   désorienta=on temporo-spa=ale
+   •  Posture de la parturiente (post-convulsion, ﬂexion et/ou extension anormales),
+
+E :
+
+    •  A la recherche :
+         o  Signe d’hémorragie
+         o  Présence du bébé visible à la vulve
+         o  Procidence du cordon (le cordon est à la vulve avant le bébé, URGENCE
+              VITALE)
+         o  Rupture de la poche des eaux, aspect liquide amnio=que : aspect de purée de
+                pois, teinté verdâtre, clair, blanchâtre
+         o  Bombement du périnée à chaque contrac=on
+    •   Évaluer :
+         o  Température de la pièce
+         o  Salubrité de l’environnement
+F :
+
+   •  Fond utérin : Si fond au-dessus de l’ombilic grossesse au-delà de 24 SA
+
+G : Get to the point quickly (faire le point rapidement) :
+
+   •  Iden=ﬁca=on d’une situa=on cri=que :
+        •   Perte sanguine anté- ou post partum
+        •  Procidence du cordon
+        •   Suspicion d’embolie amnio=que (choc hémorragique avec CIVD associé à un choc
+          neurologique)
+        •  ACR maternel
+        •   Dystocie des épaules
+        •   Éclampsie, HTA
+        •   Placenta anormalement inséré voir dans le dossier clinique (prævia, accréta)
+        •   Décollement à suspecter si saignement anormal et/ou contracture utérine totale
+        ou par=elle sans relâchement percep=ble…)
+
+Examen paramédical
+
+Bilan Secondaire :
+Administra=f :
+
+    •   Hôpital de suivi
+    •  Récupérer le dossier de maternité + carte de groupe sanguin, dernière échographie
+       prénatale
+    •  Ges=té et Parité
+    •  Nombre de Semaine d’Aménorrhée (SA)
+         o  Prématurité :
+<28 SA Très grande
+28<x<32 SA grande
+32<x<36 SA moyenne
+>36 SA à terme
+Repérer les facteurs de risques
+SAMPLE
+Anamnèse du problème actuel :
+
+    •   Travail : Score de MALINAS
+         o  Nombre de contrac=on par 10 min
+         o  Durée de contrac=on
+         o  Sensa=on de poussée
+    •  Ges=on de la douleur :
+         o  Qualité :
+         o  Appari=on brutale/progressive
+         o  Type : contrac=on, coup de poignard, lancinante
+         o  L’utérus est-il dur au moment de la contrac=on ?
+         o  Région : Tête/thorax/abdomen/périnée
+    •  Évalua=on des pertes (Couleurs Aspect Volume Odeur)
+    •  Saignements : aspect, caillots
+    •  Mouvements fœtaux
+
+PEDIATRIE
+
+Scène Situa>on Sécurité
+   •   Sécurité de la scène
+   •  Scène : cinéma=que, environnement, typologie, triangle d’évalua=on pédiatrique
+   •  Situa=on du secouriste dans la scène
+   •  An=cipa=on de la technique de mobilisa=on, d’évacua=on et d’extrac=on de la
+      vic=me en lien avec le Commandant des Opéra=ons de Secours
+   •  Transmission du bilan jaune par l’inﬁrmier OBLIGATOIRE en cas de protocole et de
+      complément de bilan secouriste.
+Triangle d’évalua>on pédiatrique
+             Impression générale : criBque non criBque ? Renfort médical ?
+
+Chronologie et réalisa,on du bilan X-ABCDE Enfant
+traumatologie
+
+X : Recherche d’hémorragie ac=ve extériorisée et/ou externe et maitrise de celle-ci
+
+Ac#ons possibles :
+
+
+   •   Compression manuelle directe pour stopper l’hémorragie puis pansement compressif
+   •    Si plaie non garrotable appliquer un pansement hémosta9que de type Quicklot®
+   •   Appliquer un garrot tourniquet ou coton à la racine du membre en cas d’hémorragie incontrôlée
+
+A : Libéra=on des Voies Aériennes Supérieures et stabilisa=on du rachis cervical
+   •   Stabilisa=on unique (main=en tête avec mains) en dessous de 1 an
+   •  Posi=on neutre du rachis < 1an
+   •   Billot du rachis cervical au lombaire (draps VSAV)
+   •  Penser à la désobstruc=on rhino-pharyngé chez le tout pe=t, Fiche Technique 16
+   •  Rechercher la perméabilité des voies aériennes
+   •  Rechercher présence de sang et/ou vomissure et/ou salissure et/ou suie dans la
+      bouche ou le nez (faire ouvrir la bouche)
+   •  Rechercher un fracas facial, mandibulaire
+   •  Rechercher présence de dysphonie, dysarthrie
+   •  Rechercher la présence de bruits (gargouillement, ronﬂement)
+   •  Rechercher une modiﬁca=on de la voix : raucité, spas=cité… audibles à l’oreille
+   •  Recherche de suie, faire moucher la vic=me
+
+Ac#on possible à adapter en fonc#on de l’âge :
+   •  Aborder le patient de face, faire un maintien latéro-latérale de face puis relai
+       rapide latéro latéral de dos par équipier
+   •  Assurer l’axe tête cou tronc par une stabilisation manuelle du rachis cervical
+       (maintien tête)
+   •  Ouverture de la bouche
+   •  Suréléva=on du menton
+   •  Subluxa=on de la mâchoire
+   •  Pose de la canule de guedel
+   •  Abla=on d’un corps étranger dans la bouche (dents, den=ers, débris osseux ), soit
+        digital soit avec la pince de magill.
+   •  Aspira=on endobuccale avec l’aspirateur de mucosité
+
+B : Contrôle et main=en de la ven=la=on
+   •  Exposer le thorax
+   •  Contrôle manuel fréquence, amplitude et rythme, symétrie, pose saturomètre
+   •  Champs pulmonaires (base sous axillaire)
+   •  Normes hémodynamiques FT05
+   •  Recherche des sollicita=ons des muscles accessoires
+   •  Signes de gravité respiratoire
+   •  Recherche silence auscultatoire au stéthoscope au niveau des champs pulmonaires
+       (eﬀet ON/OFF, « ça passe ou ça ne passe pas »)
+   •  Recherche de cyanose et de sueur (hypercapnie)
+   •  Recherche d’emphysème du cou et du tronc
+   •  Le patient est-il capable de faire une phrase sans s’interrompre, pleurer (cri
+       vigoureux)
+   •  Rechercher les signes d’un pneumothorax compressif si contexte évocateur : dyspnée,
+       asymétrie thoracique, absence de murmure  vésiculaire sur un des 2 champs
+       pulmonaire, dévia=on trachée (signe tardif), turgescence des jugulaires, emphysème
+       sous cutanée.
+   •  Rechercher des signes de gravité :
+       o  Entonnoir xiphoïdien
+       o  Balancement thoraco-abdominal
+       o  Tirage et/ou mise en jeu des muscles accessoires de la respira=on
+       o  Cyanose peribuccale
+       o  BaMement des ailes du nez
+       o  Sueurs
+   •  Volet costal avec respira=on asynchrone
+
+Ac#ons possibles :
+   •  Mesure SPO2
+   •  Auscultation au stéthoscope dans les 4 plages pulmonaires (Apex x2 et bases X2)
+   •  Occlure la plaie thoracique par un pansement trois côtés si plaie souﬄante (penser à
+       obturer la plaie dorsale)
+   •  LOGROLL, en cas de trauma=sme pénétrant thoracique (balis=que ou arme blanche)
+       contrôler l’entrée et la sor=e
+   •  O2 en inhala=on pour 94% < sat ≤ 98%
+   •  Exsuﬄa=on à l’aiguille si pneumothorax compressif dans un contexte trauma=que.
+   •  En cas de respira=on FR inadéquat (normes hémodynamiques) accompagner la
+      ven=la=on par un BAVU
+
+C : Contrôle de la fonc=on cardio/circulatoire centrale
+   •  Normes hémodynamiques sur la ﬁche technique FT 05
+   •  TRC sternal unique (<2sec)
+   •  Contrôle de la couleur de peau
+   •  Contrôle de la température de la peau et des extrémités
+   •  Évaluer la souplesse de la fontanelle antérieure
+   •  Contrôle présence du pouls radial/huméral (prendre FC au stéthoscope au niveau du
+       thorax)< 1 an)
+   •  Blood Box : thorax, abdomen, bassin, os long, sang autour (aMen=on cuir chevelu)
+   •  Aspect des téguments (marbrures, pâleur, couleur, chaleur de la peau)
+   •  Palpa=on rigoureuse des quadrants abdominaux
+
+Ac#ons possibles :
+   •  Mise en place de la ceinture trochantérienne (> 20 kg) :
+       o   Si pa=ent conscient avec contexte évocateur (SSS) et signes de choc, si pa=ent
+              conscient avec douleur importante au bassin, si pa=ent inconscient avec
+              contexte évocateur et signe de choc
+   •   Laisser la vic=me à plat dos
+   •  Compression manuelle directe pour stopper l’hémorragie puis pansement compressif
+      ou appliquer un pansement hémosta=que de type Quicklot® si découverte d’une plaie
+      hémorragique dans les blood box
+   •  LOGROLL
+
+D : Contrôle du statut neurologique
+   •  AVPU
+   •  Glycémie au talon (<1 an) et en fonc=on du contexte
+   •  Motricité et sensibilité des 4 membres
+   •  Recherche des troubles sensi=vo-moteurs
+   •  Contrôle des pupilles
+   •  An=ciper la luMe contre les ACSOS/AMSOS
+
+E : Contrôle de l’environnement délétère et exposi=on
+   •   Prise de température centrale par les parents
+   •   Déshabiller en=èrement l’enfant, enlever la couche (en dessous de 1 an), ne pas
+       oublier de le recouvrir
+
+Ac#ons possibles :
+   •  Log roll pour rechercher des lésions cachées sur la par=e postérieure
+   •  Couverture de survie, couvrir en=èrement la vic=me ne pas oublier la tête,
+   •  Prendre en charge d’éventuelles lésions non vues dans l’X-ABCD
+
+Examen secondaire et bilan clinique et paraclinique paramédical
+
+
+Examen complet : Examen de la « tête aux pieds »
+
+
+   •  L’évalua=on secondaire consiste à eﬀectuer un examen physique de la tête aux pieds
+      pour déceler d'éventuelles trauma=smes, hématomes lésions. Immobilisa=on au
+       besoin (anticipation de l’antalgie).
+    •   Tête ➢ Cou ➢ Thorax ➢ Abdomen ➢ Dos 
+    •  Membres supérieurs (motricité/sensibilité/pouls) 
+    •  Membres inférieurs (motricité/sensibilité/pouls).
+
+Par=es              Régions                       Observa=ons
+Anatomiques
+
+    Tête                Face                 Plaies, Instabilité, Douleurs hématomes
+                      Crane
+
+                    Mandibules                              Instabilité
+
+
+                           Oreilles                   Plaies (LCR, sang) Écoulements
+
+
+                       Yeux                    Plaies, hématome, corps étranger
+
+
+                      Nez              Plaies, (sang LCR), Écoulements, Déforma=on
+
+
+                    Bouche              Corps étrangers, sang, dents cassées
+
+
+    Cou             Nuque                     Douleurs, déforma=on
+
+
+                    Cou/Trachée          Plaies, posi=on, Turgescence des jugulaires,
+                                                  colora=on de la peau
+
+   Thorax        Écoute pulmonaire =     Plaies, Douleurs, Instabilité, Volet, thoracique,
+                  ausculta=on des 4       Emphysème sous cutanée, respira=on
+                        plages                   paradoxale, symétrie, bruits
+           Abdomen                         Plaies, Douleurs, Défense, Éviscéra=on
+
+
+                Bassin                               Douleurs, hématome
+
+
+    Dos           Si possible pendant le                    Plaies, Douleurs
+                   retournement
+
+            Bras et jambe                      Plaies, Douleurs Instabilité, hématome
+
+•  Simultanément on pra=que le bilan clinique paramédical qui comprend l’anamnèse,
+      appelée S.A.M.PL.E, l’analyse de la plainte principale et un examen clinique approfondi
+      du pa=ent
+SAMPLE
+   •  Signes et symptômes
+   •   Allergies
+   •  Médicaments et traitements en cours
+   •  Passé médico-chirurgical en lien avec la pathologie, antécédents familiaux, faire
+       chercher le carnet de santé de l’enfant avec les dernières vaccinaBons
+   •   Last meal (dernier repas), prise de toxiques (alcool, drogues…) enfant ou parents
+   •  Événement avant l’interven=on, environnement socio-familial, veiller aux possibles
+       maltraitances
+   •  Demander aux parents s’il y a eu une modiﬁca=on du comportement de l’enfant
+OPQRST
+   •  Onset : depuis quand
+   •  Provoquée par
+   •  Qualité
+   •  Région
+   •   Sévérité
+   •  Temps
+   •   Last meal (dernier repas), prise de toxiques (alcool, drogues…)
+   •  Événement avant l’interven=on, environnement socio-familial
+
+Bilan paraclinique :
+       •   Prise des paramètres hémodynamiques avec mul=paramétriques, SPCO en
+         fonc=on du contexte
+       •   Calcul du choc index
+       •   Réaliser d’un ECG en fonc=on du bilan clinique paramédical (trauma=sme
+           thoracique, contusion myocardique…)
+       •  Glycémie capillaire
+       •  Mesure de l’hémocue
+       •  Réalisa=on du score de Glasgow, FAST si nécessaire
+
+Si le pa>ent se dégrade, reprendre l’approche du début
+
+Chronologie et réalisa,on du bilan X-ABCDE Enfant
+médical
+
+X : Recherche d’hémorragie ac=ve extériorisée et/ou externe et maitrise de celle-ci
+
+Ac#ons possibles :
+
+    •  Compression manuelle directe pour stopper l’hémorragie puis pansement compressif
+    •   Si plaie non garrotable appliquer un pansement hémosta=que de type Quicklot®
+    •   Appliquer un garrot tourniquet ou coton à la racine du membre en cas d’hémorragie
+       incontrôlée
+
+A : Libéra=on des Voies Aériennes Supérieures et stabilisa=on du rachis cervical
+   •   Stabilisa=on unique (main=en tête avec mains) en dessous de 1 an
+   •  Posi=on neutre du rachis < 1an
+   •   Billot du rachis cervical au lombaire (draps VSAV)
+   •  Penser à la désobstruc=on rhino-pharyngé chez le tout pe=t, Fiche Technique 16
+   •  Rechercher la perméabilité des voies aériennes
+   •  Rechercher présence de sang et/ou vomissure et/ou salissure et/ou suie dans la
+      bouche ou le nez (faire ouvrir la bouche)
+   •  Rechercher un fracas facial, mandibulaire
+   •  Rechercher présence de dysphonie, dysarthrie
+   •  Rechercher la présence de bruits (gargouillement, ronﬂement)
+   •  Rechercher une modiﬁca=on de la voix : raucité, spas=cité… audibles à l’oreille
+   •  Recherche de suie, faire moucher la vic=me
+Ac#on possible à adapter en fonc#on de l’âge :
+   •  Assurer l’axe tête cou tronc par une stabilisation manuelle du rachis cervical
+       (maintien tête)
+   •  Ouverture de la bouche
+   •  Suréléva=on du menton
+   •  Subluxa=on de la mâchoire
+   •  Posi=on neutre si <1 an
+   •  Bascule prudente de tête en arrière
+   •  Pose de la canule de guedel
+   •  Abla=on d’un corps étranger dans la bouche (dents, den=ers, débris osseux), soit
+        digital soit avec la pince de magill.
+   •  Aspira=on endo buccale avec l’aspirateur de mucosité
+
+B : Contrôle et main=en de la ven=la=on
+   •  Exposer le thorax
+   •  Contrôle manuel fréquence, amplitude et rythme, symétrie,
+   •  Normes hémodynamiques FT05
+   •  Recherche des sollicita=ons des muscles accessoires
+   •  Signes de gravité respiratoire
+   •  Recherche silence auscultatoire au stéthoscope au niveau des champs pulmonaires
+       (eﬀet ON/OFF, « ça passe ou ça ne passe pas »)
+   •  Recherche de cyanose et de sueur (hypercapnie)
+   •  Recherche d’emphysème du cou et du tronc
+   •  Le patient est-il capable de faire une phrase sans s’interrompre, pleurer (cri
+       vigoureux)
+   •  Rechercher des signes de gravité :
+       o  Entonnoir xiphoïdien
+       o  Balancement thoraco-abdominal
+       o  Tirage et/ou mise en jeu des muscles accessoires de la respira=on
+       o  Cyanose péribuccale
+       o  BaMement des ailes du nez
+       o  Sueurs
+
+Ac#ons possibles :
+   •  Mesure SPO2
+   •  Auscultation au stéthoscope dans les 4 plages pulmonaires (Apex x2 et bases X2)
+   •  O2 en inhala=on pour 94% < sat ≤ 98%
+   •  En cas de respira=on FR inadéquat (normes hémodynamiques) accompagner la
+      ven=la=on par un BAVU
+
+C : Contrôle de la fonc=on cardio/circulatoire centrale
+   •  Normes hémodynamiques sur la ﬁche technique FT 05
+   •  TRC sternal unique (<2sec)
+   •  Contrôle de la couleur de peau
+   •  Contrôle de la température de la peau et des extrémités
+   •  Évaluer la souplesse de la fontanelle antérieure
+   •  Contrôle présence du pouls radial/huméral (prendre FC au stéthoscope au niveau du
+       thorax < 1 an)
+   •  Aspect des téguments (marbrures, pâleur, couleur, chaleur de la peau)
+   •  Palpa=on rigoureuse des quadrants abdominaux
+
+Ac#ons possibles :
+   •   Laisser la vic=me à plat dos si signe de choc
+
+D : Contrôle du statut neurologique
+   •  AVPU
+   •  Motricité et sensibilité des 4 membres
+   •  Recherche des troubles sensi=vo-moteurs
+   •  Contrôle des pupilles
+   •  An=ciper la luMe contre les ACSOS/AMSOS
+
+Ac#ons possibles :
+   •  Glycémie capillaire au talon (<1 an)
+   •  FAST
+   •  Score de Glasgow
+   •  PLS si pas de no=on de trauma=sme
+
+E : Contrôle de l’environnement délétère et exposi=on
+   •   Prise de température centrale par les parents
+   •   Déshabiller en=èrement l’enfant, enlever la couche (en dessous de 1 an), ne pas
+       oublier de le recouvrir
+   •  Log roll, déshabiller l’enfant et enlever la couche
+   •  Rechercher des érup=ons cutanées, rougeurs, érythèmes, phlyctènes, lésion non
+       iden=ﬁée, taches d’allure purpuriques.
+   •  LuMer contre l’hypothermie/l’hyperthermie
+
+Ac#ons possibles :
+   •  Log roll pour rechercher des lésions cachées sur la par=e postérieure
+   •  Prendre en charge d’éventuelles lésions non vues dans l’X-ABCD
+
+Bilan secondaire, clinique et paraclinique paramédical
+   •   Le bilan clinique paramédical qui comprend l’anamnèse, appelée S.A.M.PL.E, l’analyse
+      de la plainte principale et un examen clinique approfondi du pa=ent
+SAMPLE
+   •  Signes et symptômes
+   •   Allergies
+   •  Médicaments et traitements en cours
+   •  Passé médico-chirurgical en lien avec la pathologie, antécédents familiaux, faire
+       chercher le carnet de santé de l’enfant avec les dernières vaccinaBons
+   •   Last meal (dernier repas), prise de toxiques (alcool, drogues…)enfant ou parents
+   •  Événement avant l’interven=on, environnement socio-familial, veiller aux possibles
+       maltraitances
+   •  Demander aux parents s’il y a eu une modiﬁca=on du comportement de l’enfant
+OPQRST
+   •  Onset : depuis quand
+   •  Provoquée par
+   •  Qualité
+   •  Région
+   •   Sévérité
+   •  Temps
+   •   Last meal (dernier repas), prise de toxiques (alcool, drogues…)
+   •  Événement avant l’interven=on, environnement socio-familial
+Bilan paraclinique :
+       •   Prise des paramètres hémodynamiques avec mul=paramétriques, SPCO en
+         fonc=on du contexte
+       •   Calcul du choc index
+       •   Réaliser d’un ECG en fonc=on du bilan clinique paramédical
+       •  Glycémie capillaire
+       •  Mesure de l’hémocue
+       •  Réalisa=on du score de Glasgow, FAST si nécessaire
+Si le pa>ent se dégrade, reprendre l’approche du début
+
+Anatomie et physiopathologie
+
+
+Les neuf cadrans de l’abdomen
+
+Le choc
+
+
+      Le choc est un état d’hypo perfusion des organes avec dysfonc=onnement et mort
+cellulaires. Les mécanismes en cause peuvent être une hypovolémie, une diminu=on du débit
+cardiaque ou une vasodilata=on, avec quelquefois dériva=on de la circula=on sanguine
+des=née à shunter  les zones d’échange  capillaires. Les symptômes comprennent une
+confusion mentale, une tachycardie, une hypotension et une oligurie. Le diagnos=c est
+clinique, dont la mesure de la pression artérielle et parfois les marqueurs d’hypoperfusion
+=ssulaire (p.ex, lactate du sang, deﬁcit de base). Le traitement repose sur la restaura=on
+volémique, dont les produits sanguins si nécessiare, la correc=on du trouble sous-jacent et
+parfois sur les vasopresseurs
+
+
+Il existe diﬀérents types de choc :
+Le choc hypovolémique :
+
+            Il est provoqué par une baisse importante de la volémie. La diminu=on du retour
+veineux (précharge) provoque une diminu=on du remplissage ventriculaire et une réduc=on
+du volume systolique. Sauf s'il est compensé par une augmenta=on de la fréquence cardiaque,
+le débit cardiaque diminue. Une hémorragie est fréquemment en cause (choc hémorragique),
+typiquement en rapport avec un trauma=sme, une interven=on chirurgicale, un ulcère
+gastroduodénal,  des  varices  œsophagiennes ou une  rupture  d'anévrisme  aor=que.
+L'hémorragie peut être évidente (p. ex., hématémèse ou méléna) ou occulte (p. ex., rupture
+de grossesse extra-utérine).
+
+
+Choc distribuBf
+
+      Le choc distribu=f est dû à une inadéqua=on rela=ve de la volémie du fait d'une
+vasodilata=on artérielle ou veineuse ; le volume sanguin circulant est normal. Dans certains
+cas, le débit cardiaque (et la DO2) sont élevés, mais l'augmenta=on du ﬂux sanguin à travers
+les shunts artérioveineux contourne les  lits capillaires  ; ce contournement, ainsi que le
+transport de l'oxygène cellulaire non couplé provoquent une hypoperfusion cellulaire (mise en
+évidence par une diminu=on de la consomma=on en oxygène). Dans d'autres situa=ons, le
+sang est séquestré dans les lits capillaires veineux et le débit cardiaque baisse.
+
+Le choc distribu=f peut être provoqué par ce qui suit
+
+    •  Anaphylaxie (choc anaphylac=que)
+    •  Infec=on bactérienne avec libéra=on d'endotoxines (choc sep=que) ou libéra=on
+       d'exotoxine (choc toxique)
+    •   Lésion sévère de la moelle épinière, habituellement au-dessus de T4 (choc neurogène)
+    •   L'inges=on de certains médicaments ou poisons, tels que les nitrates, les opiacés et les
+       bloqueurs adrénergiques
+
+Les  chocs  anaphylac=ques  et  sep=ques  ont  également  souvent  une  composante
+hypovolémique.
+
+
+Choc cardiogénique et obstrucBf
+
+      Le choc cardiogénique correspond à une diminution, en valeur relative ou absolue, du
+débit cardiaque du fait d'une aDection cardiaque primitive. Le choc obstructif est provoqué par
+des facteurs mécaniques perturbant le remplissage ou la vidange du cœur ou des gros
+vaisseaux.
+
+
+Symptomatologie du choc
+
+       L'altéra=on de l'état mental (p. ex., léthargie, confusion, somnolence) est un signe
+fréquent de choc. Les mains et les pieds sont pâles, froids, moites et souvent cyanosés, de
+même que les lobes de l'oreille, le nez ou les ongles. Le temps de recolora=on cutanée est
+allongé et, sauf en cas de choc distribu=f, la peau est grisâtre, brunâtre ou moite. Une
+transpira=on manifeste peut survenir. Les pouls périphériques sont faibles et généralement
+rapides ; souvent, seuls les pouls fémoraux ou caro=diens sont palpables. On peut observer
+une tachypnée et une hyperven=la=on. La pression artérielle tend à être basse (systolique < 90
+mmHg) ou non mesurable ; la mesure directe de la pression par cathéter intra-artériel, si elle
+est pra=quée, donne souvent des valeurs plus élevées et plus précises. La diurèse est
+diminuée.
+
+Le choc distribu=f entraîne des symptômes comparables, mais la peau peut apparaître chaude
+ou rouge, en par=culier en cas de sepsis. Le pouls peut être bondissant plutôt que faible. Dans
+un choc sep=que, on observe éventuellement une ﬁèvre précédée de frissons. Certains
+pa=ents en état de choc anaphylac=que présentent une ur=caire ou un wheezing. De
+nombreux autres symptômes (p. ex., douleur thoracique, dyspnée, douleurs abdominales)
+peuvent être en rapport avec une maladie sous-jacente ou avec une défaillance viscérale.
+
+Anatomie du crane
+
+
+
+
+
+Trauma,sé crânien Grave
+
+Quel que soit la cause de l’agression cérébrale, l’important est de maintenir une pression de
+perfusion cérébrale (PPC) suﬃsante : PPC=PAM-PIC (PAM : pression artérielle moyenne, PIC :
+Pression intra crânienne)
+
+    •  Un trauma=sé crânien grave et déﬁni par un GCS < 8 après prise en charge des fonc=ons
+        vitales (stabilisa=on et mode dynamique et respiratoire) et si possible en l'absence de
+      séda=on.
+    •  Tout  trauma=sme  craniofacial  doit  être  considéré comme  un  trauma=sme
+       vertébromédullaire cervical (8% des cas) poten=el et peut être intégré dans le cadre
+       d'un polytrauma=sme
+    •   Prise en charge la plus rapide possible : « Golden hour : =me is Brain »
+    •   Les pa=ents trauma=sés crâniens modérés, présentant un score de Glasgow entre 9 et
+       13, peuvent apparaître moins graves ini=alement, mais sont à risque de dégrada=on
+       neurologique secondaire.
+
+Physiopathologie du TCG
+Lors d'un trauma=sme crânien grave, il existe diﬀérents types de lésions :
+
+    •   Lésions cérébrales primaires (plaie du cuir chevelu, en barrure, HED, HSD, HIC…) liées
+       directement au trauma=sme. Ces lésions ne sont pas accessibles un traitement
+       préven=f.
+    •  Des lésions cérébrales secondaires liées à des agressions cérébrales secondaires
+        d'origine systémique (ACSOS) favorisant le développement de l'œdème cérébral et
+       l'ischémie cérébrale secondaire.
+
+Épidémiologie
+    •  Sexe : homme surtout
+    •  Age : 15-35 ans
+    •   É=ologie : 50% AVP, 15-30% de chute, 15-25% armes blanches et armes à feu
+    •  Morbidité : 25-30% de décès, 5-10% de survie végéta=ve, 15-20% de séquelles graves,
+      45-50% de séquelles mineures avec bonnes récupéra=on
+
+Examen clinique
+Age, score de Glasgow ini=al et réac=vité pupillaire sont les éléments les mieux corrélés aux
+pronos=cs à 6 mois des trauma=sés crâniens graves.
+
+Score de Glasgow (Glasgow Coma Scale) :
+    •   L'échelle de Glasgow permet l'évalua=on et la classiﬁca=on des trauma=smes crâniens
+       selon l'état de conscience et la profondeur du coma
+    •   Détaillez chacun des 3 items (Y, V, M)
+    •  Importance par=culière de la composante motrice qui reste robuste même chez le
+      pa=ent intubé et sédaté
+    •  À réévaluer toutes les 15 min
+
+Examen des pupilles :
+    •  L'examen des pupilles comprend la taille la réac=vité et la symétrie
+    •  À réévaluer toutes les 15 min
+    •  Une mydriase unilatérale aréac=ve doit faire penser à une compression du 3e nerf
+       crânien lors d'un engagement cérébral temporal. Néanmoins il faut exclure d'autres
+       causes métaboliques (alcool, douleur, médicamenteuse, stress) ou trauma=ques
+      (trauma=sme oculaire direct, aMeinte d'une ère op=que, etc)
+    •  Une mydriase bilatérale : engagement transtentoriel
+    •  Une asymétrie pupillaire ou un myosis aréac=f peut être le témoin d'une aMeinte du
+       tronc cérébral
+
+Troubles neurovégéta#fs :
+       Troubles de rythme, bradypnée : reﬂet d'une possible souﬀrance du tronc cérébral
+
+ACSOS /AMSOS
+
+ACSOS (Facteurs d’agression cérébrale secondaire d’origine systémique) :
+
+ Ils correspondent à des facteurs biologiques dont le déséquilibre aggrave le pronos=c du
+trauma=sé crânien. Il est donc nécessaire de les repérer et de les réguler. Le trauma=sme
+crânien  peut  entraîner  des  lésions  anatomiques  primaires  (hémorragies  méningée,
+intracérébrale, hématomes sous dural, extradural). Ces lésions ini=ales entraînent à leur tour
+des désordres métaboliques et hémodynamiques (HIC et ACSOS) qui sont responsables de
+lésions cérébrales secondaires et d’une ischémie cérébrale, aggravant les lésions primaires.
+D'une manière générale, bien que par=culièrement décrites dans le cadre de l'agression
+cérébrale, le main=en d'une homéostasie physiologique visant à maintenir  la pression
+artérielle, les échanges gazeux, la natrémie, la concentra=on d'hémoglobine, la température
+et la glycémie à des valeurs adaptées au pa=ent fait par=e de l'op=misa=on de la prise en
+charge de tout pa=ent de réanima=on et/ou en préhospitalier.
+
+AMSOS
+
+    Le trauma=sme vertébromédullaire est une urgence diagnos=que et thérapeu=que. Tout
+    trauma=sé est un trauma=sé vertébromédullaire jusqu'à preuve du contraire.
+
+    Le trauma=sme vertébromédullaire peut être isolé, secondaire à un trauma=sme direct, ou
+    compris dans le cadre d'un trauma=sme grave.
+
+    La prise en charge des trauma=smes vertébromédullaires débute dès la phase préhospitalière
+    avec la recherche clinique d'une lésion médullaire. L'immobilisa=on cervicale doit être
+    intégrée dans un algorithme de prise en charge fondé sur l'étude Nexus.
+
+     L'immobilisa=on thoracolombaire reste indiquée pour toute suspicion de fracture. Elle doit
+    être maintenue jusqu'à élimina=on du diagnos=c par le bilan radiologique. En cas de lésion
+    médullaire, l'examen clinique doit être horodaté et réalisé avec l'aide du score de l'American
+     Spinal Injury Associa=on (ASIA), il doit être répété.
+
+    La prise en charge op=male des conséquences respiratoires et hémodynamiques est à réaliser
+    précocement.  Il faut contrôler les facteurs d'agression médullaire d'origine systémique
+    (AMSOS),  par=culièrement  maintenir une  pression  artérielle moyenne  au-dessus de
+    70 mmHg.
+
+    LuMer contre l'hypoxie aﬁn d'éviter la survenue de lésion secondaire et limiter l'extension du
+    niveau lésionnel. La régula=on médicale du service d'aide médicale urgente (Samu) permet
+    l'orienta=on et le transport des pa=ents vers un centre de référence aﬁn d'op=miser la prise
+    en  charge  médicochirurgicale.  Dès  l'arrivée  à  l'hôpital,  la  synthèse  de  l'examen
+     clinicobiologique et du bilan lésionnel radiologique par une équipe pluridisciplinaire oriente la
+     prise en charge permeMant une éventuelle indica=on chirurgicale urgente.
+
+   POUR LUTTER CONTRE LES ACSOS/AMSOS IL FAUT SURVEILLER
+
+    Surveillance  : Contrôler les ACSOS/AMSOS Hypoxémie, Hypotension, Hyper/Hypocapnie,
+    Hyper/Hypothermie,   Hyper/Hypoglycémie,  Anémie   Monitorage  TA-FC-SpO2-EtCO2.
+    Pupilles/15 min. Hémocue + température (selon clinique) /30 min
+
+Examen neurologique simpliﬁé : -
+
+GCS / ROT MS et MI –
+
+Dermatomes (aiguille) C2 : cou - C3: clavicules - T4: ligne mamelonnaire - T10: ombilic - T12: ligne sus
+pubienne - L3: genou S1 : bord externe du pied –
+
+Motricité : 5 groupes musculaires MS et MI –
+
+Priapisme ? –
+
+Sensibilité et tonus sphincter anal
+
+EMBOLIE GRAISSEUSE
+
+
+Le syndrome d'embolie graisseuse est une complica=on observée le plus souvent dans les
+suites d'un polytrauma=sme incluant plusieurs fractures d'os long.· Sa fréquence est diﬃcile à
+évaluer précisément en l'absence de moyen diagnos=c de cer=tude.
+
+Dans la liMérature, elle varie de 0,5 % à 30 % en fonc=on du bilan trauma=que et des critères
+diagnos=ques choisis.
+
+Il  existe une prédominance neMe des formes anatomiques (déﬁnies par  la présence
+asymptoma=que de graisses dans les capillaires pulmonaires) sur les formes cliniques.
+
+Ce syndrome est secondaire à une obstruc=on des vaisseaux pulmonaires et systémiques par
+des embolies graisseux provenant ini=alement de la moelle osseuse, puis des graisses
+circulantes et du =ssu adipeux de réserve  ; l'obstruc=on vasculaire est secondairement
+aggravée par l'adhésion plaqueMaire et la produc=on de ﬁbrine ; enﬁn, la libéra=on d'acides
+gras libres à par=r des graisses embolisées sous l'ac=on de la lipase pulmonaire entraîne une
+toxicité =ssulaire directe et par le biais de la cascade inﬂammatoire.  · Son diagnos=c est
+souvent diﬃcile du fait de sa présenta=on clinique polymorphe et de l'absence d'examen
+paraclinique spéciﬁque. Dans sa forme complète (Triade de Gurd), il associe des manifesta=ons
+respiratoires, neurologiques et cutanées. L'existence de formes fulminantes ou incomplètes
+peuvent être confondues avec d'autres pathologies post-trauma=ques.
+
+L'u=lisa=on   de   nouvelles   techniques   (lavage   bronchoalvéolaire,   échographie
+transoesophagienne, cathétérisme de l'artère pulmonaire) ont permis, sans obtenir de
+diagnos=c de cer=tude, une meilleure appréhension du mécanisme physiopathologique de
+l'embolie graisseuse. Ces examens diagnos=ques pourraient servir de base pour l'évalua=on
+prospec=ve de nouvelles modalités de traitement.
+
+Malgré les progrès réalisés, le traitement reste avant tout préven=f, avec dès la prise en charge
+ini=al une aMen=on toute par=culière pour une immobilisa=on précoce, une analgésie
+op=male et un main=en de la volémie. La ﬁxa=on chirurgicale précoce et ses modalités restent
+un sujet de controverse. Le traitement du syndrome cons=tué est purement symptoma=que.
+L'apport des cor=coïdes en traitement préven=f ou cura=f reste encore à évaluer.
+
+Le pronos=c, le plus souvent favorable, est lié à l'aMeinte respiratoire et/ou neurologique.
+
+Examen clinique
+Terrain : adulte jeune
+
+Anamnèse :
+
+    •   Fracture du fémur (80 % des embolies graisseuses)
+
+•   Facteur  favorisant :  polytrauma=sme  (mul=plicité  des  fractures),  fracture  à
+      déplacement important, réduc=on impact du foyer de  fracture, immobilisa=on
+      insuﬃsante  (fracture  instable)  délai de  prise en charge, retard thérapeu=que,
+       transport, hypovolémie.
+    •   Intervalle libre : elle est caractéris=que de l'aﬀec=on. Sa durée est variable, de
+      quelques heures à quelques jours (médiane vers la 24e heure)
+    •  Début le plus souvent brutal
+
+Signes cliniques :
+
+    •   Signes respiratoires > 90% (fait toute la gravité de la maladie) : polypnée, syndrome de
+       détresse respiratoire aiguë (œdème pulmonaire lésionnel)
+    •   Signes neuropsychiatrique (conséquence de l'urbanisa=on graisseuse et ou de  l
+      hypoxémie) : trouble de vigilance (70%) confusion, agita=on, désorienta=on, délire,
+      coma, convulsions
+    •   Signe  neuro-végéta=f  d'origine  centrale :  hyperthermie,  sueur  et  instabilité
+      hémodynamique
+    •   Signe  oculaire 50%(peu fréquent  et  retardé) : hémorragie ré=nienne, blanche
+       cotonneuse, œdème maculaire discret
+    •   Signe cutanéo-muqueux <40% : hémorragie sous conjonc=vale, purpura pétéchiale
+       fugace entre le 2e et 4e jour de topographie cervico-thoracique, de la muqueuse
+       buccale et des conjonc=ves
+    •   Triade de GURD (inconstant) : aMeinte respiratoire, manifesta=on neuropsychique
+      polymorphe, aMeinte cutanéo-muqueux
+
+Autres manifesta=ons :
+
+    •  Cardiaque : Troubles de la repolarisa=on virgule et possibilité de cœur pulmonaire
+       aiguë voir état choc
+    •  Rénal (rare) : protéinurie et ou hématurie, l’IRA et très rare
+    •   Diges=f et hépa=que (rare)
+
+« L’hémostase, une incroyable mosaïque de réac,ons
+ordonnées ! »
+
+
+Maladie de Willebrand, déﬁcit en protéine C, en protéine S, hémophilie, facteurs de la
+coagula=on, INR… ces termes sont tous liés à l’hémostase, un ensemble de processus
+complexes et interdépendants qui prévient les saignements spontanés, arrête les hémorragies
+en cas de lésions vasculaires et rétablit le ﬂux sanguin en cas de thrombose.
+
+                                 Relève de l'hémostase primaire
+                                Relève de l'hémostase secondaire
+                                     Relève de la ﬁbrinolyse
+
+L’hémostase (H)  vise un  équilibre physiologique sub=l entre un processus coagulant,
+suscep=ble d’entraîner un accident thrombo=que, et un processus de ﬁbrinolyse, à risque
+hémorragique. Ces processus sont régulés eux-mêmes par des inhibiteurs et des ac=vateurs
+(schéma 1). Le déﬁcit d’un de ces acteurs entraînera un risque hémorragique ou au contraire
+un risque de thrombose chez le pa=ent.
+
+
+
+
+
+Les principaux acteurs sont la paroi vasculaire, les plaqueMes, les facteurs de la coagula=on,
+ceux de la ﬁbrinolyse et d’autres protéines plasma=ques. L’hémostase se compose de trois
+étapes essen=elles, de la répara=on du vaisseau endommagé à sa réimperméabilisa=on
+ultérieure :
+
+      • l’hémostase primaire avec la forma=on du clou plaqueMaire ;
+
+      • l’hémostase secondaire ou coagula=on proprement dite abou=ssant à la forma=on
+      du caillot de ﬁbrine insoluble ;
+
+      • la ﬁbrinolyse qui concerne la dissolu=on du caillot. A l’inverse, la survenue d’une
+      thrombose est une anomalie de l’hémostase.
+
+Physiologie de l’hémostase
+
+
+
+
+
+Lors d’une eﬀrac=on vasculaire, une coupure par exemple, plusieurs mécanismes cellulaires
+et moléculaires vont s’ac=ver pour arrêter le saignement (schéma 2 et 3).
+
+    •  La première étape de l’hémostase primaire est  le spasme vasculaire. C’est une
+       vasoconstric=on locale qui entraîne une diminu=on du ﬂot sanguin, minimise la perte
+      de sang et favorise l’accumula=on de plaqueMes sanguines et de facteurs de  la
+       coagula=on. Les plaqueMes s’agglu=nent ensuite à la paroi du vaisseau sanguin pour
+      former une ﬁne membrane ou clou plaqueMaire ou thrombus blanc et obturer la
+      brèche vasculaire. C’est la deuxième étape de l’hémostase primaire.
+    •   Puis, au  cours de l’hémostase  secondaire,  les  ﬁlaments de ﬁbrine (facteur   I)
+      emprisonnent les globules rouges, les globules blancs et d’autres plaqueMes aﬁn de
+       créer un maillage serré, beaucoup plus résistant. Ensuite, grâce à une cascade de
+      réac=ons impliquant diﬀérents facteurs de coagula=on, les ﬁlaments de ﬁbrine se
+       polymérisent et se cristallisent pour former le caillot sanguin.
+    •  Enﬁn, lorsque le vaisseau sanguin est cicatrisé, des enzymes dissolvent le caillot. C’est
+        la ﬁbrinolyse. La circula=on sanguine peut reprendre son cours normal.
+
+La première phase de l’hémostase ou hémostase primaire
+
+
+Le spasme vasculaire
+
+Le vaisseau sanguin joue un rôle important dans le phénomène de l’hémostase et de
+la ﬂuidité du sang en général. Il est composé de plusieurs couches (schéma 4) :
+
+    •  La couche  la  plus  interne du  vaisseau  est  l’endothélium.  C’est une couche
+       monocellulaire, composée de cellules endothéliales. Ces cellules sont impliquées dans
+        le main=en d’une certaine ﬂuidité du sang. Elles sécrètent des substances  - la
+       prostacycline (PGI2) et l’oxyde nitrique ou monoxyde d’azote (NO) - qui main=ennent
+        la ﬂuidité du sang et préviennent l’agglu=na=on des plaqueMes sanguines. Au
+        contraire, en cas de lésion vasculaire,  elles secrètent et libèrent  le facteur de
+       Willebrand.
+    •  La couche  sous-endothéliale.  C’est une couche  qui con=ent du collagène,  les
+      plaqueMes sanguines se colleront à ce collagène lors d’une brèche vasculaire.
+    •  La couche musculaire. Elle par=cipe aussi à l’hémostase. CeMe couche de cellules
+       musculaires lisses va, en se contractant, réduire le débit sanguin local favorisant
+       l’accumula=on de plaqueMes sanguines et autres molécules impliquées dans  la
+      forma=on du caillot sanguin.
+
+   Le spasme vasculaire, première étape de l’hémostase primaire, est une contrac=on locale
+des muscles lisses du vaisseau sanguin à l’endroit où s’est produit le dommage vasculaire. Ce
+spasme intervient assez rapidement, en 15 à 60 secondes, et peut durer 20 à 30 minutes. C’est
+à la fois l’aMeinte du muscle lisse lui-même, l’ac=vité des nocicepteurs (récepteurs de la
+douleur) et  la libéra=on de calcium et de sérotonine (5-HT, 5-hydroxytryptamine) par
+l’endothélium vasculaire et les plaqueMes qui entraînent ce spasme. En se contractant, le
+vaisseau sanguin diminue de diamètre ce qui réduit le ﬂot sanguin et diminue les pertes
+sanguines à cet endroit et, dans le même temps, favorise l’accumula=on de plaqueMes
+sanguines et des facteurs de coagula=on.
+
+La forma#on du clou plaqueXaire
+Les plaqueMes sanguines, aussi appelées thrombocytes, sont le premier maillon à par=ciper à
+la forma=on du clou plaqueMaire. Issues de la moelle osseuse, les plaqueMes sont des
+fragments de cellules, de 2 à 4 μm de diamètre, plus pe=tes que les globules rouges (7μm), au
+nombre de 150-450 milliards par litre de sang. Elles ont une durée de vie de 7 à 10 jours et
+sont détruites dans la rate.
+
+Dépourvues de noyau, ces fragments de cellules sont de véritables soucoupes volantes
+mul=fonc=ons. En eﬀet, elles sont cons=tuées de :
+
+   •  Une double membrane lipidique avec de nombreux récepteurs leur permeMant
+       d’adhérer les unes aux autres ;
+   •  Des mitochondries et de glycogène qui fournissent de l’énergie ;
+   •  Des granules denses qui con=ennent du calcium, de l’ADP (adénosine diphosphate) et
+      de la sérotonine (5- HT) ;
+   •  Des granules alpha qui con=ennent du ﬁbrinogène, des facteurs de coagula=on (V, VII,
+         XI, XII, facteur de Willebrand…) et des facteurs de croissance ;
+   •  Des lysosomes qui con=ennent des enzymes protéoly=ques pour digérer certaines
+       protéines;
+   •  Des ﬁlaments d’ac=ne et de myosine leur permeMant de se contracter et de se
+       déformer.
+
+La deuxième étape de l’hémostase primaire (temps plaqueMaire, schéma 5) se produit en
+moins d’une minute et abou=t à la forma=on du clou plaqueMaire. Les plaqueMes adhèrent
+au collagène du vaisseau sanguin et les unes aux autres, formant ainsi un bouchon temporaire
+pour arrêter le saignement. Au cours de ceMe ac=va=on, les plaqueMes libèrent plusieurs
+substances  telles que  le facteur de  Willebrand,  l’ADP (adénosine diphosphate)  et  le
+thromboxane A2 (de la famille des prostaglandines impliquées dans l’inﬂamma=on) qui
+favoriseront encore plus l’agréga=on des plaqueMes.
+
+A NOTER : le facteur de Willebrand est synthé=sé et stocké dans les granules des plaqueMes
+(20 %) et dans les cellules endothéliales des vaisseaux (80 %).  Il a deux rôles essen=els :
+favoriser l’adhésion des plaqueMes au vaisseau lésé (cellules sous endothéliales) et transporter
+le facteur VIII. Vous comprenez maintenant l’importance du facteur de Willebrand dans
+l’hémostase. Un pa=ent porteur d’une maladie de Willebrand nécessitera donc une prise en
+charge par=culière avant toute interven=on chirurgicale.
+
+L’hémostase secondaire
+CeMe étape est indispensable car elle permet de renforcer le clou plaqueMaire grâce à la
+produc=on de ﬁbrine pour abou=r à  la forma=on d’un caillot insoluble. La cascade de
+coagula=on est cons=tuée de deux voies (endogène et exogène) qui mènent à la forma=on de
+ﬁbrine.
+
+C’est une étape complexe qui prend de trois à six minutes et implique une cascade d’ac=va=on
+de facteurs de coagula=on et la polymérisa=on de ﬁlaments de ﬁbrine. De plus, des globules
+blancs et des globules rouges s’emmêlent aux ﬁlaments de ﬁbrine et aident à mieux sceller le
+dommage vasculaire.
+
+
+Le rôle des facteurs de coagula#on.
+Les facteurs de coagula=on, comme leurs noms l’indiquent, sont des molécules impliquées
+dans la coagula=on du sang. Ils sont normalement iden=ﬁés par des chiﬀres romains, avec un
+« a » minuscule pour indiquer la forme « ac=vée ». La plupart de ces facteurs sont des
+molécules circulant dans le sang, à l’excep=on du facteur =ssulaire (facteur III) qui sera libéré
+par les cellules endothéliales lors d’un dommage d’un vaisseau sanguin. La plupart de ces
+facteurs sont produits au niveau du foie, et pour certains, leur produc=on est dépendante de
+la vitamine K.
+
+Ceci peut expliquer les désordres hémorragiques chez les pa=ents cirrho=ques ou aMeints
+d’une insuﬃsance hépatocellulaire. De même, les déﬁcits en vitamine K pourront inﬂuencer
+la synthèse des facteurs de coagula=on - vitamine K dépendants - et donc la coagula=on du
+sang.
+
+Les facteurs de coagula#on
+
+
+
+
+
+A NOTER : le rôle de la vitamine K est important dans la synthèse de certains facteurs de
+coagula=on (II, VII, IX et X). Un traitement par an=- vitamine K (AVK) inhibe donc la synthèse
+des facteurs vitamine K dépendant pour éviter le risque de récidive de thrombose.
+
+La cascade d’ac#va#on des facteurs de coagula#on
+
+
+
+
+
+CeMe étape complexe de forma=on du caillot sanguin prend trois à six minutes. De manière
+schéma=que, la cascade d’ac=va=on des facteurs de coagula=on est illustrée sur le schéma 6.
+Elle est classiquement divisée en deux voies : la voie endogène et la voie exogène qui ac=vent
+toutes les deux la voie commune ﬁnale du facteur X, de la thrombine et de la ﬁbrine.
+
+   •  La voie endogène sollicite les facteurs de coagula=on qui sont dissous dans le sang.
+       La voie endogène est la voie la moins importante. En cas de déﬁcit (facteur XII ou PK
+      ou KHPM), il n’y aura pas de syndrome hémorragique grave.
+   •  La voie exogène est la voie la plus importante dans l’ini=a=on de la coagula=on et
+      son rôle principal est de générer très rapidement une grande quan=té de thrombine.
+       Le facteur =ssulaire (FT ou facteur III) provenant du =ssu endommagé et le facteur VII
+      ac=vé vont ac=ver le facteur X en facteur Xa.
+   •  La  voie commune :  la  cascade  se  poursuit.  Grâce  au  facteur  X  ac=vé,
+        la prothrombine (facteur      II)    sera   ac=vée   en thrombine qui    polarisera
+        le ﬁbrinogène (facteur I) en ﬁlaments de ﬁbrine insoluble et ac=vera le facteur XIII qui
+      à son tour stabilisera le caillot sanguin.
+
+Les inhibiteurs de la coagula#on
+
+
+
+
+
+Face aux facteurs de la coagula=on, des systèmes inhibiteurs existent dans le plasma : l’an=-
+thrombine, la protéine C, la protéine S, le TFPI (Tissue Factor Pathway Inhibitor). Ce système
+physiologique très complexe de la régula=on de la coagula=on est mis en oeuvre aﬁn de limiter
+l’extension locale du caillot et d’éviter la diﬀusion à distance de la ﬁbrinoforma=on. La
+coagula=on est donc nécessaire, grâce aux facteurs de la coagula=on, mais pas trop, grâce aux
+inhibiteurs de la coagula=on ! Donc cet équilibre entre facteurs de coagula=on et inhibiteurs
+de la coagula=on contribuent à un équilibre hémosta=que physiologique.
+
+A NOTER : lors de déﬁcits d’an=thrombine, de protéine C, S, les substances an=coagulantes -
+une sorte d’héparine naturelle - sont moindres. Du fait de ce déséquilibre, le mécanisme de
+coagula=on prend le pas et le risque de thrombose devient majeur. Ce qui expose les pa=ents
+porteurs de déﬁcit en protéine C, S à la maladie thromboembolique.
+
+A NOTER : le calcium (facteur IV) intervient à plusieurs niveaux dans la coagula=on. C’est la
+raison pour laquelle les tubes de prélèvements sanguins con=ennent un chélateur de calcium
+pour le neutraliser. Donc sans calcium, il n’y a pas de coagula=on ! Le sang reste ﬂuide et les
+analyses peuvent s’eﬀectuer.
+
+La ﬁbrinolyse
+
+
+
+
+
+La ﬁbrinolyse est le processus par lequel la ﬁbrine est dégradée par la plasmine et est dissoute
+(schéma 8). La plasmine est ac=vée au départ du plasminogène par l’urokinase et le « =ssue
+plasminogen ac=vator ».
+
+Ce processus de ﬁbrinolyse permeMra de limiter l’extension du caillot et de le lyser. Le système
+ﬁbrinoly=que consiste en une cascade de protéines : des ac=vateurs et des inhibiteurs qui
+régulent la forma=on de la plasmine, substance capable de détruire la ﬁbrine. Des troubles à
+ce niveau engendrent une hypercoagulabilité, responsable d’un risque de thrombose.
+
+Les acBvateurs de la ﬁbrinolyse
+
+L’acteur principal est le plasminogène. Grâce à l’ac=vateur =ssulaire du plasminogène (t-PA) et
+l’urokinase, le plasminogène va être ac=vé en plasmine et permeMre la dissolu=on du caillot
+de ﬁbrine.
+
+
+
+
+
+Les inhibiteurs de la ﬁbrinolyse
+
+Les deux principaux inhibiteurs des ac=vateurs du plasminogène sont le PAI-1 et 2.
+
+Ainsi, après quelques jours, lorsque le dommage vasculaire sera réparé, il y aura ﬁbrinolyse ou
+dissolu=on de la ﬁbrine. C’est la dégrada=on du caillot.
+
+Lorsque l’endothélium est recons=tué, il sécrète l’ac=vateur =ssulaire du plasminogène (t-PA)
+qui ac=vera le plasminogène déjà présent dans le caillot. Le plasminogène se transformera
+alors en plasmine, enzyme qui dégradera la ﬁbrine du caillot sanguin. Le facteur XII pourrait
+
+également s=muler l’ac=va=on du plasminogène et par=ciper à la ﬁbrinolyse. Le vaisseau
+sanguin est maintenant complètement rétabli et la circula=on sanguine est redevenue
+normale.
+
+A NOTER : la destruc=on du caillot va générer des produits de dégrada=on de la ﬁbrine appelés
+D-Dimères dont la mesure est très u=le pour exclure une maladie thromboembolique
+veineuse. Son interpréta=on doit toutefois est prudente. Le taux peut être élevé dans tous les
+états d’ac=va=on de la coagula=on : CIVD, cancer, infec=ons, chirurgie récente…
+
+Conclusion
+L’hémostase est souvent comparée à une balance. En eﬀet, la ﬂuidité du sang est maintenue
+grâce à un judicieux équilibre entre ac=vateurs (plaqueMes, facteurs de la coagula=on) et
+inhibiteurs physiologiques de l’hémostase (an=thrombine, protéine C, protéine S). Toute
+perturba=on de cet équilibre engendre un processus pathologique qui peut menacer la vie du
+pa=ent. Dans le prochain numéro seront abordés les anomalies de l’hémostase, les examens
+sanguins et les diﬀérents traitements an=coagulants ainsi que leur surveillance. »1
+
+
+
+
+
+1 Actusoin Laurence Piquard 24 mai 2022 l’hémostase une incroyable mosaïque de réaction ordonnée
+
+Anatomie du corps humain
+
+
+     (Vigier,                                                                   2022)
+
+
+
+
+
+Équilibre acido-basique
+
+« Quelques rappels
+Tout sur l'équilibre acido-basique
+
+        L’équilibre acido-basique de l’organisme est déﬁni par  la concentra=on en ions
+hydrogène (H+) des cellules. Il est essen=ellement régulé par deux organes : le poumon assure
+l’élimina=on du C02 et le rein régule la concentra=on en bicarbonates. Toutefois, le foie et les
+muscles jouent également un rôle secondaire de sou=en, notamment en faveur du rein pour
+préserver des bicarbonates.
+
+L’oxygène existe sous 2 formes dans l’organisme :
+   •  Dissoute (Pa02) ;
+   •  Combinée à l’hémoglobine (Hb02 ou Oxyhémoglobine).
+
+Le C02 existe sous trois formes dans l’organisme :
+   •  Dissous : environ 10% éliminé par les poumons ;
+   •  Bicarbonates : Ils représentent 90% du sang artériel et 60% du sang veineux régulés
+       par le rein.
+   •  Composés carbaminés : carbhémoglobine
+
+
+
+   Le pH (poten=el hydrogène) permet de déﬁnir si un milieu est acide, basique ou neutre. A
+savoir que le pH est diﬀérent d’un milieu à un autre, d’une solu=on à une autre. Ainsi le pH du
+sang artériel est environ de 7.4 alors que celui des urines varie de 5.2 à 6.4 et que celui de la
+salive est environ de 6. Le pH varie également entre le sang artériel et le sang veineux. Une
+valeur de pH artériel inférieure à 6.9 ou supérieure à 7.9 sont généralement considérées
+comme incompa=bles avec la survie.
+
+       C’est l’ac=vité métabolique des cellules, nécessaire au fonc=onnement du corps
+humain (produc=on d’énergie : ATP grâce au glucose oxydé et dégradé par l’oxygène) qui
+produit des composés acides (ions hydrogène, H+ ou protons) qui sont ensuite éliminés par
+deux voies : pulmonaire et rénale (et dans une moindre mesure par le foie et les muscles).
+
+       Lors d’une hypoxie, le métabolisme se  fait par voie anaérobie provoquant une
+accumula=on de produits non complètement dégradés qui sont des acides faibles : acide
+lac=que (lactates), acide pyruvique Etc. dont l’élimina=on est, dans une certaine limite,
+assurée par les reins (mais pas de manière immédiate comme on le verra plus tard).
+
+Le pH est régulé de manière immédiate par le système tampon : un tampon est une base faible
+(bicarbonates, protéines, phosphates) qui accepte des ions hydrogène (acide fort) présents
+dans une solu=on pour donner un acide faible (acide carbonique), ainsi le pH de la solu=on est
+maintenu neutre tant que le tampon est présent en quan=té suﬃsante pour capter tous les
+ions H+. L’acide carbonique (H2C03) est instable et tend à se séparer en H20 + C02.
+
+L’intérêt essen=el de ceMe équa=on est de transformer un produit dangereux (H+ ou ions
+hydrogène) en C02 (dioxyde de carbone), gaz qui se diﬀuse très bien et facilement éliminé par
+les poumons, et en eau, facilement éliminée par les reins. La voie pulmonaire est majoritaire
+car plus puissante, via le cycle de Krebs et la chaîne respiratoire mitochondriale, pour éliminer
+rapidement des acides (oxyda=on des anions organiques et élimina=on du C02 produit pour
+ceMe oxyda=on).
+
+L’examen de base pour apprécier l’équilibre acido-basique de l’organisme sont les gaz du sang
+artériel (GDS).
+
+Les normes (en sang artériel) :
+
+   •  pH : 7.38 à 7.42
+   •  Pa02 : 90 à 100 mm Hg (ou 12 à 13.3 kPa)
+   •  PaC02 : 38 à 42 mm Hg (ou 5 à 5.6 kPa)
+   •  Bicarbonates (HC03-) : 22 à 26 mmol/L
+   •  C02 total : 23 à 27 mmol/L
+   •  Hb02 : 95 à 100% (véritable satura=on en oxygène du pa=ent)
+   •  Contenu en 02 : 16 à 22 ml/dL (volume d’O2 contenu dans 100 ml de sang).
+
+Astuce : Pour s’assurer que le prélèvement soit bien artériel, outre la pulsa=lité de celui-ci et
+la couleur du sang évidemment,  il faut que l’équa=on suivante soit vériﬁée : C02 total =
+bicarbonates +/- 2 mmol (ou C02 total – bicarbonates)
+
+Vocabulaire médical associé :
+
+   •  Acidose Alcalose
+   •  Hypoxémie Hyperoxie
+   •  Hypocapnie Hypercapnie
+
+Rappel : L’hypoxémie est une diminu=on de la quan=té d’oxygène circulant dans le sang,
+l’hypoxie est une diminu=on de la quan=té d’oxygène délivrée aux =ssus, une hypoxémie
+entraîne donc une hypoxie.
+
+
+Acidose respiratoire
+L’acidose respiratoire est consécu=ve à une diminu=on d’élimina=on du C02 par les poumons,
+elle entraîne ainsi une augmenta=on de la PC02 appelée hypercapnie. Elle est généralement
+secondaire à une hypoven=la=on (intoxica=on médicamenteuse ou aMeinte neuromusculaire
+type Guillain-Barré par exemple) ou à une augmenta=on de l’espace mort alvéolaire
+(hypovolémie ou insuﬃsance cardiaque). Il existe des mécanismes compensateurs (système
+tampon) qui vont alors chercher à augmenter les bicarbonates pour limiter la baisse du pH :
+on parle alors d’acidose respiratoire compensée mais en situa=on aiguë, la compensa=on est
+quasi nulle (vous comprendrez pourquoi plus bas). L’hypercapnie entraîne une vasodilata=on
+voire un œdème cérébral en situa=on aiguë puis, provoque une perte progressive de la
+réponse ven=latoire au C02 (hypercapnie) en situa=on chronique. L’hypoxie provoque un état
+de choc par hypoxie =ssulaire avec acidose métabolique en situa=on aiguë et provoque une
+hypertension pulmonaire et une éléva=on de l’hémoglobine de manière chronique.
+
+Alcalose respiratoire
+L’alcalose respiratoire est consécu=ve à augmenta=on d’élimina=on du C02 par les poumons
+entraînant ainsi une diminu=on de la PC02 appelée hypocapnie. Elle est généralement
+secondaire à une hyperven=la=on, dont les causes peuvent être mul=ples (peur, hystérie,
+sepsis, crise d’asthme, al=tude, grossesse). Pour compenser,  il y a une augmenta=on de
+l’excré=on des bicarbonates au niveau rénal (mais avec une hypochlorémie).
+
+Acidose métabolique
+L’acidose métabolique est consécu=ve à une diminu=on des bicarbonates dans le plasma. Elle
+est généralement secondaire à une augmenta=on de l’acidité de l’organisme (acidocétose
+diabé=que ou hypoxie/hyperlactatémie sur un état de choc sep=que par exemple) ou à une
+fuite de bicarbonates (diarrhées, insuﬃsance rénale). Ainsi pour compenser, l’organisme fera
+diminuer la Pc02 par hyperven=la=on (d’où la nécessité de contrôler la fréquence respiratoire
+lors de la prise des paramètres vitaux).
+
+Alcalose métabolique
+L’alcalose métabolique est consécu=ve à une augmenta=on des bicarbonates.  Elle est
+généralement secondaire à une perte d’acides tels les vomissements ou diarrhées et/ou
+l’inges=on de bases (bicarbonates de soude). La compensa=on est limitée dans ceMe situa=on
+car une il faudrait provoquer une hypercapnie par hypoven=la=on.
+
+Il est évident qu’en situa=on réelle, des causes mul=ples peuvent interagir et donc créer des
+situa=ons mixtes ou complexes.
+
+On dis=ngue donc diﬀérentes situa=ons :
+
+   •  simples ou pures : Réponse respiratoire ou rénale isolée par systèmes tampons, il n’y
+      a jamais de compensa=on complète ;
+   •  mixtes :  Associa=on  de  deux  troubles  « similaires »  (acidose  respiratoire  et
+      métabolique par exemple) ;
+   •  complexes : Associa=on de deux troubles opposés (acidose métabolique et alcalose
+        respiratoire par exemple).
+
+Lors de ces troubles acido-basique, les systèmes de régulation sont de plusieurs ordres :
+
+   •  Immédiats par systèmes tampons (bicarbonates et protéines sanguines) ;
+   •  Rapides : de l’ordre de quelques minutes pour les troubles métaboliques avec
+       régula=on pulmonaire de l’élimina=on du C02 :
+   •  Retardés : de 12 à 24h pour les troubles respiratoires avec régula=on rénale qui ajuste
+        la réserve en base : Réabsorp=on rénale de bicarbonates dans le cas d’une acidose
+        respiratoire et fuite rénale de bicarbonates dans le cas d’une alcalose respiratoire.
+
+Les caractéris=ques des systèmes de régula=on/ compensa=on
+
+   •  Le stimulus de toute compensation est une altération du pH artériel, le but est la
+       correction de ce pH.
+   •  Un trouble métabolique déclenchera une compensation respiratoire rapide et un trouble
+        respiratoire déclenchera une compensation rénale lente.
+   •  Les mécanismes de compensation ne parviennent quasiment jamais à ramener le pH
+        artériel à 7.4 et donc il n’existe pas de surcompensation.
+   •  Ces systèmes de compensation nécessitent un poumon/rein sain et libre de répondre
+      au stimulus.
+
+Rela=on pH, kaliémie, chlorémie
+
+   •  Au niveau cellulaire, Le pH et la kaliémie ont une rela=on forte : Ions H+ et K+ se
+       disputent les mêmes places dans nos cellules, c’est pourquoi l’alcalose (diminu=on de
+     H+ dans la cellule et donc K+ prend sa place) est souvent hypokaliémique et à l’inverse
+        l’acidose hyperkaliémique.
+   •  Au niveau l’anse de Henlé, le rein réabsorbe le potassium en échange d’ions H+. En cas
+       d’acidose, le rein doit retenir plus de potassium pour excréter plus d’ions H+. A l’inverse
+      en cas d’hypokaliémie, il doit excréter des ions H+ pour récupérer des ions K+. C’est
+      pourquoi l’acidose est souvent hyperkaliémique et l’alcalose hypokaliémique.
+   •    Il y a également une rela=on entre chlore et bicarbonate, on a donc souvent une
+       alcalose hypochlorémique et une acidose hyperchlorémique, c’est surtout important
+      en cas d’alcalose, le manque de chlore entraîne une réabsorp=on de bicarbonates à
+        l’origine de l’alcalose.
+
+A noter que les β2-mimé=ques (Bricanyl®, Ventoline®) à fortes doses peuvent parfois
+provoquer  une  hyperlactatémie,  elle-même  responsable  d’une  acidose  (souvent
+métabolique).
+
+Traitement d’un trouble acido-basique
+   •  Le traitement principal est souvent celui de la cause (choc sep=que, acidocétose,
+       néphropathie, hypo ou hyperven=la=on...)
+   •  Adapta=on de la ven=la=on selon la situa=on : Hyperven=la=on (intuba=on ?)  si
+       acidose et contrôle ven=la=on/séda=on  si alcalose : Le poumon est le principal
+       régulateur de l’équilibre acido-basique.
+   •  Administra=on de bicarbonates lors d’une fuite de bicarbonates et non pour corriger
+      un pH, il faut traiter la cause et non la conséquence
+   •  Sou=en cardio-vasculaire dans tous les cas : Débit cardiaque = vecteur du transport de
+       l’02/C02 dans l’organisme.
+
+Attention :  Il y a souvent des troubles hydro-électrolytiques associés qu’il faudra corriger
+(dyskaliémie, dyschlorémie, déshydratation...) »2
+
+
+
+
+
+2 Mickael PERCHOC, Charles Groizard, Vincent Elmer, infirmier.com, cours acidobasique
+
+Capnographie et EtCO2
+
+
+La capnométrie correspond à la mesure de la concentra=on de CO2 dans les gaz respiratoires.
+Il  s’agit d’un monitorage non  invasif par branchement  sur  le  circuit de ven=la=on
+(généralement par ligne de prélèvement branchée au niveau du ﬁltre pa=ent).
+
+On appelle capnogramme la courbe du CO2.
+
+Valeurs de référence
+
+•  FetCO2 = 5 à 5,5%
+•  PetCO2 = 35 à 40 mmHg
+•  PaCO2 = 38 à 42 mmHg
+
+
+(Ortega, 2012) (Daniel Milhomme, 2017) (McKinley, 2014) (McKinley, Le système respiratoire,
+anatomie et physiologie une approche intégré, 2014) (Ozenne, 2012)
+
+   •  Le CO2 est un produit du métabolisme cellulaire qui est acheminé des cellules vers les
+        capillaires sanguins (Tarini 2014a) qui est acheminé des cellules vers les capillaires
+       sanguins.
+   •  Le CO2 est transporté dans le sang sous trois formes (mcKinley et al 2014) :
+   •  Dissous dans le plasma (environ 7%)
+   •   Lié à l’hémoglobine sous frome de carbhémoglobine ou HbCO2 (environ 23%)
+   •  Conver= en ions bicarbonates (HCO3) (environ 70%)
+   •  Le CO2 est acheminé au niveau du cœur droit par l’inetrmédiare des veines caves
+        inférieures et supérieures.  Il est ensuite par l’intermédiare du ventriucule droit au
+       niveau de la circula=on artérielle pulmonaire puis vers les capillaires pulmonaires.
+   •    Il passe ensuite à travers la menbrane alvéolocapillaire jusqu’aux alvéoles grâce aux
+       diﬀérences de pressions par=elles entre les capillaires et les alvéoles.
+   •    Il est ensuite éliminé dans l’atmosphère pendant l’expira=on.
+
+Source : perspective infirmière sept/oct 2017
+
+      Phase 1
+         Elle correspond à l’inspira=on et au début de l’expira=on alors que se produit la vidange de
+        l’espace mort anatomique (tableau 4)
+
+      Phase 2
+        L’expira=on entraine une augmenta=on importante de la concentra=on de CO2 en raison de la
+       vidange des alvéoles
+
+      Phase 3
+        Plateau  alvéolaire correspondant à  l’expira=on  d’air principalement  alvéolaire. En ﬁn
+        d’expira=on, la concentra=on en CO2 aMeint la valeur crête du CO2 expiré. C’est à la ﬁn de la
+       phase 3 que l’ETCO2 est mesuré et qu’elle apparait sur la capnométrie
+
+      Phase 4
+        L’inspira=on provoque une chute brutale de la courbe de CO2, en raison de quasi-absence de
+      CO2 dans l’atmosphère
+
+Source : perspective infirmière sept/oct 2017
+
+Varia#on taux de CO2
+
+
+
+
+
+     Source : perspective infirmière sept/ oct. 2017
+
+
+
+
+Le CO2 expiré dépend de :
+
+   •  Du métabolisme cellulaire  : le CO2 est l’un des produits du métabolisme oxyda=f
+        cellulaire (produc=on de CO2)
+   •  De la circula=on  : le CO2 est transporté par le sang des cellules vers le poumon
+       (transport de CO2)
+   •  De la ven=la=on : reﬂet direct de l’élimina=on pulmonaire (élimina=on de CO2)
+
+
+Indica#on de la mesure de la capnométrie
+En venBlaBon spontanée, indica=on principale au bloc opératoire :
+
+    •   Surveillance de la ven+la+on au masque
+    •  Détec+on des apnées
+    •  Apprécia+on d’une hypercapnie
+
+En venBlaBon mécanique, avec soit u=lisa=on d’un disposi=f supra glo•que (tube laryngé)
+ou une intuba=on orotrachéale:
+
+   •  Détecter une intuba=on œsophagienne signe tardif après au minimum 6 cycles
+        respiratoires
+   •  Op=miser la ven=la=on
+   •  Contrôler l’eﬃcacité d’une réanimaBon cardio-respiratoire objectif ETCO2> 20 mmHg
+   •  Détecter d’un débranchement ou d’une obstruction du circuit
+   •  Détecter des troubles métaboliques, circulatoires ou ventilatoires
+   •  Détecter une  hyperthermie  maligne,  une  embolie  pulmonaire,  gazeuse,
+       graisseuse
+
+
+
+
+
+Applica#on concrète pour les ISP en préhospitalier.
+
+   •  Absence de courbe  : intuba=on œsophagienne, extuba=on accidentelle, ligne de
+      prélèvement   non   branchée,   débranchement,    arrêt    cardio-respiratoire,
+      dysfonc=onnement du respirateur
+   •  DéformaBon de la courbe : intuba=on sélec=ve, pa=ent en ven=la=on spontanée,
+      bronchospasme, bronchite chronique
+   •  DiminuBon de la PetCO2  : hyperven=la=on, troubles métaboliques (hypothermie,
+      séda=on profonde), troubles de  la circula=on (diminu=on  du débit cardiaque,
+       hypovolémie,  hypotension   artérielle,  embolie),  troubles  de   la  ven=la=on
+      (bronchospasme, obstruc=on par=elle des voies aériennes), problème matériel (fuite,
+      obstruc=on des tuyaux), ACR (chute brutale), déplacement de la sonde d’intuba=on,
+      pneumothorax compressif, eﬀet espace mort (territoire pulmonaire bien ven=lé mais
+      mal perfusé)
+   •  AugmentaBon de  la PetCO2  : hypoven=la=on, troubles métaboliques (douleur,
+       hyperthermie, hyperthermie maligne), troubles de la circula=on (augmenta=on du
+       débit cardiaque), troubles de  la ven=la=on (insuﬃsance respiratoire, pathologie
+       obstruc=ve, dépression ven=latoire), lever de compression sur une personne avec un
+      syndrome d’écrasement, administra=on de bicarbonates de sodium.
+
+Source la revue des SAMU médecine d'urgence 2012
+
+
+
+Anatomie et physiologie cardiaque
+
+
+Anatomie
+
+Le système cardiovasculaire joue un rôle de :
+
+   •  DistribuBon aux cellules : nutriments (AA, AG, vitamines) et oxygène.
+   •  ÉliminaBon : déchets produits par les cellules Transport : O2, CO2, et hormones.
+   •  RégulaBon : température corporelle, pH sanguin, volume d’eau, sels minéraux
+
+
+       CŒUR = POMPE ALIMENTANT DEUX CIRCULATIONS EN SERIE
+
+
+
+
+
+Situa>on dans le thorax
+   •  Pyramide de base postérieure et de sommet antéro-gauche occupant le médias=n
+       antérieur
+   •  Organe intrathoracique soumis aux pressions locales
+   •  Entouré d’une séreuse inextensible : le péricarde
+
+Les trois tuniques du cœur
+   •   L’épicarde : feuillet viscéral du péricarde
+   •  Le myocarde : muscle à proprement parlé
+   •  L’endocarde : sorte d’endothélium qui tapisse les cavités cardiaques
+Les cavités du cœur
+4 cavités groupées 2 à 2 formant deux pompes aux physiologies diﬀérentes mais
+interdépendantes
+
+   •  Le « cœur droit » : OreilleMe droite et ventricule droit système à basse pression
+   •  Le « cœur gauche » : OreilleMe gauche et ventricule gauche système à haute pression
+Cavités gauches
+
+OreilleXe gauche :
+   •  En arrière en à gauche de l’oreilleMe droite reçoit les 4 veines pulmonaires séparée de
+       l’OD par le septum interauriculaire
+   •   Relié au ventricule par l’oriﬁce mitral sur lequel s’insère la valve mitrale
+Ventricule gauche:
+   •  Épais et musclé de forme conique à pointe antérieure gauche séparé́ du VD par le
+      septum interventriculaire.
+   •   Paroi interne con=ent les piliers de la valve mitrale (antérieur et postérieur)
+Cavité droite
+
+OreilleXe droite
+Allongée verticalement située en avant de l’OG
+
+   •  Reçoit les veines caves supérieures et inferieures (valve d’Eustachi)
+   •  Con=ent le nœud sinusal
+   •  Reçoit l’abouchement du sinus coronaire
+   •  Séparé du ventricule droit par l’oriﬁce tricuspide qui supporte la valve tricuspide
+
+Ventricule droit :
+Parois ﬁnes, accolé au VG, en avant et à droite situé en arrière du sternum
+
+   •  Composé d’une chambre d’admission et d’une chambre de chasse.
+   •  Séparé de l’artère pulmonaire par l’oriﬁce pulmonaire qui supporte la valve pulmonaire
+
+Système valvulaire
+
+Valve aor#que :
+3 valvules sigmoïdes en forme de nid de pigeon :
+
+   •  Sigmoïde non coronaire
+   •  Sigmoïde droit (os=um coronaire droit)
+   •  Sigmoïde gauche (os=um coronaire gauche)
+   •  Peut-être aMeinte de rétrécissement ou d’incon=nence (insuﬃsance).
+Valve mitrale :
+
+   •  2 feuillets : grande : antérieure et très mobile, petite postérieure et moins mobile
+        (rôle d’appui), maintenue par des cordages aux piliers « plantés» dans le
+      myocarde ventriculaire gauche.
+
+La valve tricuspide :
+
+   •  Sépare l’oreillette droite du ventricule droit
+   •  Comporte 3 feuillets
+   •  Comporte souvent une IT physiologique
+
+La valve sigmoïde pulmonaire :
+
+   •  Équivalent de la valve aortique entre le VD et l’artère pulmonaire
+
+Circula>on coronaire
+
+Deux artères coronaires entourent le cœur à la manière d’une «couronne»:
+
+•  La coronaire Droite (CD)
+
+   •  Le tronc commun coronaire gauche qui se divise rapidement en :
+       o  Interventriculaire antérieure (IVA)
+       o  Artère circonflexe (CX)
+       o  Naissance au-dessus des sigmoïdes aortiques
+
+Circula>on systémique
+
+Circulation à haute pression alimentée par le VG formée de quatre grandes catégories
+de vaisseaux :
+
+   •  Artères : principaux vaisseaux élastiques de distribution
+   •  Artérioles : régulation du débit sanguin paroi musculaire
+   •  Capillaires : principaux vaisseaux d’échange
+   •  Veines : transport du sang vers le cœur et stockage
+
+Les artères
+
+   •  Système de distribution depuis le cœur vers les zones d’échanges capillaires
+   •  Système transforme l’écoulement pulsé génèré par cœur en écoulement continu
+       (propriétés élastiques)
+   •  Parois de composition inhomogène et variable depuis les artères jusqu’aux
+       artérioles (augmentation de la musculeuse)
+
+Les artérioles
+
+   •  Diamètre plus petit = pénètre au cœur des tissus
+   •  Transport du sang vers les capillaires
+   •  Richement innervés et musclées
+   •  Réseau adaptatif et résistif
+   •  Régulation de la perfusion des organes par des sphincters pré-capillaires et la
+       vasomotricité́
+   •  Rôle central de l’endothélium
+
+Réseau veineux
+
+   •  Système capacitif
+   •  Contient la plus grande partie du volume sanguin
+   •  Détermine la précharge du VD
+   •  Son rôle est de ramener le sang au cœur
+   •  Système de valvules
+   •   Travail des muscles striés squelettiques
+
+Physiologie cardiaque
+
+Déﬁni>ons
+   •  Inotropisme : force de contrac=on intrinsèque des ﬁbres myocardiques
+   •  Pré-charge : force s’exerçant sur le myocarde avant une contrac=on (assimilé au
+
+       remplissage
+   •  Post-charge : force s’opposant à l’éjec=on du ventricule gauche
+
+
+La contrac>on myocardique
+   •  Le sarcomère est l'unité contrac=le élémentaire formé de ﬁlaments d'ac=ne et de
+
+      myosine disposés en myoﬁbrilles d’aspect caractéris=que.
+   •  Le cardiomyocyte con=ent un grand nombre de myoﬁbrilles composés de  la
+
+       juxtaposi=on de sarcomères.
+   •  Ces myoﬁbrilles confèrent au cardiomyocyte sa fonc=on contrac=le
+   •  Rôle central joué par les ions Ca++, Na+, Mg+, K+. Ils sont les ini=ateurs et assurent
+
+       l’eﬃcacité de la contrac=on cardiaque.
+
+La régula>on cardiaque
+Elle a pour objec=f d’assurer un débit sanguin et une pression de perfusion nécessaire à
+chaque organe.
+
+Les déterminants du débit cardiaque :
+
+
+                      𝑄𝑐= 𝑉𝐸𝑆∗𝐹𝑐
+
+VES correspond à la post-charge, l’Inotropisme, la pré-charge.
+
+Fc correspond à une régula=on par le système nerveux
+
+
+La fréquence cardiaque :
+   •  Fréquence propre de 70 bpm : organe automa=que
+   •  A l’état basal il existe un tonus parasympathique freinateur à 60 bpm
+   •  La régula=on se fait entre les systèmes sympathiques et parasympathiques
+   •  La réserve de fréquence cardiaque est de (220-âge) +/- 10%
+
+Les déterminants de la pré-charge :
+   •  Volémie
+   •  Le tonus veineux
+   •  La posi=on du corps
+   •  La pression intra-myocardique
+   •  La durée de la diastole
+   •  Les pressions intra-thoraciques
+   •  La systole auriculaire
+   •  La relaxa=on ventriculaire (phénomène ac=f)
+   •  La compliance ventriculaire
+
+L’inotropisme :
+C’est la capacité du myocarde à générer une pression elle dépend de :
+
+   •  Ca++ intracellulaire
+   •  Réserve énergé=que
+
+Elle augmente avec :
+
+   •  La s=mula=on sympathique
+   •  Les catécholamines
+
+Elle diminue avec :
+
+   •  Les béta bloquants
+   •  Le tonus parasympathique.
+
+La post-charge :
+Elle dépend :
+
+   •  Des RVS
+   •  La viscosité du sang
+   •   L’élas=cité de la paroi artérielle de l’aorte
+   •  L’onde de pouls réﬂéchie
+   •  La perméabilité de la valve aor=que
+   •   Elle diminue par les vasodilatateurs artériels
+
+La pression artérielle :
+         𝑃𝐴= 𝑄𝑐∗𝑅𝑉𝑆= (𝑉𝐸𝑆∗𝐹𝑐) ∗𝑅𝑉𝑆= (𝑉𝐸𝑆∗𝐹𝑐) ∗(8𝑙n                                                          𝜋𝑟!)
+Contrôle de la pression artérielle :
+   •  Système Rénine-Angiotensine-Aldostérone
+   •  Baroréﬂexe
+   •  Système Sympathique
+   •  Système Parasympathique
+
+Rupture de l’isthme aor,que
+
+
+Points essen=els
+
+   •  Les Ruptures Trauma=ques de l’Aorte (RTA) sont les lésions vasculaires les plus
+       fréquentes au cours des trauma=smes fermés du thorax.
+   •   Elles siègent principalement au niveau de l'isthme et procèdent d'un mécanisme de
+       décéléra=on.
+   •  15 % des pa=ents survivent.
+   •  Les lésions observées se répar=ssent en quatre grades de gravité croissante, la
+       déchirure in=male (grade 1) à la rupture complète (grade 4).
+   •  Le diagnos=c n'est jamais clinique.  Il doit être évoqué devant un élargissement du
+      médias=n sur la radiographie de thorax.
+   •  Le diagnos=c repose sur la tomodensitométrie corps en=er avec injec=on de produit
+      de contraste, laquelle doit être systéma=quement réalisée chez toute vic=me d'un
+      trauma=sme à haute ciné=que.
+   •  Les RTA de grade 1 relèvent d'une surveillance simple.
+   •  Les RTA nécessitant une prise en charge thérapeu=que relèvent d’un traitement
+       endovasculaire de première inten=on.
+
+Épidémiologie
+
+
+Les lésions de l’aorte, appelées Ruptures Trauma=ques de l’Aorte (RTA dans la suite de ce
+document), et plus par=culièrement de l’isthme aor=que, sont les lésions vasculaires les plus
+fréquentes au cours des trauma=smes fermés du thorax. Rare mais de morbidité élevée, la
+RTA survient dans des condi=ons de décéléra=on importante, dans moins de 1 % des accidents
+de la voie publique (AVP).
+
+    1.  Physiopathologie
+
+
+La majorité des auteurs s’accordent sur  le rôle essen=el de l’énergie ciné=que et  la
+décéléra=on brutale comme mécanisme principal des RTA, incriminant les accidents de la voie
+publique et les chutes d’une grande hauteur. S’agissant des accidents de la voie publique, le
+choc frontal semble être le mécanisme lésionnel principal.
+
+Les lésions observées se répar=ssent en quatre grades de gravité croissante (11) :
+
+   •  Grade 1 : déchirure in=male.
+   •  Grade 2 : hématome intramural.
+   •  Grade 3 : pseudoanévrysme aor=que.
+   •  Grade 4 : rupture.
+
+
+Les pa=ents arrivant en vie à l’hôpital ont le plus souvent une rupture incomplète non
+circonféren=elle limitée à la média et à l’in=ma (grades 1 et 2). La rupture est alors contenue
+par la force de l’adven=ce et la plèvre médias=nale.
+
+La lésion de l’adven=ce signe un RTA de haut grade (3 ou 4) et expose le pa=ent à un décès
+immédiat par choc hémorragique massif. Ces lésions sont fréquemment retrouvées à
+l’autopsie.
+
+    2.  Diagnos3c clinique
+
+
+Le diagnos=c de rupture trauma=que de l’isthme aor=que est rarement, pour ne pas dire
+jamais, clinique. Certains éléments de l’anamnèse permeMent toutefois de le suspecter.
+
+Parmi ces éléments ﬁgurent :
+
+   •   l’éjec=on d'un véhicule, la présence d’un passager décédé dans l’habitacle, la nécessité
+      de conduire des manœuvres de désincarcéra=on de plus de 20 minutes, des tonneaux
+        lors de l’accident, une vitesse du véhicule > 70 km/h, une déforma=on de la carrosserie
+      > 50 cm, une déforma=on vers l'intérieur de l'habitacle > 38 cm, un choc latéral, un
+       piéton renversé à une vitesse > 8 km/h, un accident de deux roues à une vitesse > 30
+      km/h.
+   •  La douleur thoracique peut être présente chez le pa=ent conscient. Elle est toutefois
+        très diﬃcile d’interpréta=on dans le cadre d’un trauma=sme thoracique.
+   •  La présence d’un hémothorax gauche doit faire évoquer ce diagnos=c. La découverte
+       d’une paraplégie sans aMeinte du massif rachidien suggère une ischémie médullaire et
+      donc une aMeinte vasculaire.
+   •  Enﬁn, la présence d’un syndrome de pseudo-coarcta=on posMrauma=que doit faire
+      évoquer ce diagnos=c. Ce syndrome, très rarement rencontré, associe une aboli=on
+      des pouls fémoraux, une hypertension artérielle aux membres supérieurs, un souﬄe
+       systolique précordial ou interscapulaire, une paraparésie ou une paraplégie et une
+       oligoanurie.
+
+3. Examens complémentaires
+
+   •  Radiographie thoracique
+   •  Tomodensitométrie corps en=er avec injec=on de produit de contraste
+   •  Aortographie
+   •  Échographie trans-oesophagienne (ETO)
+
+
+    4.  Traitement
+
+
+   •  Le traitement des RTA a fait d’immenses progrès grâce au développement de la
+       radiologie interven=onnelle.
+   •  Actuellement, il est admis que les RTA nécessitant une prise en charge thérapeu=que
+       relèvent d’un traitement endovasculaire de première inten=on.
+   •  Les RTA de grade 1 nécessitent une surveillance simple.
+
+
+    5.  Conclusion
+
+   •  La RTA est une pathologie rare mais grave. Elle survient dans un contexte de
+      trauma=sme à haute ciné=que avec décéléra=on importante, notamment les AVP avec
+      choc frontal.
+   •  L’isthme aor=que représente le principal site lésionnel.
+   •  Les  lésions mul=ples sont fréquentes. Le diagnos=c  est  fait au moyen de  la
+      tomodensitométrie corps en=er avec injec=on de produit de contraste qui doit être
+        réalisée chez tout pa=ent vic=me d’un trauma=sme sévère.
+   •  À l’excep=on des lésions in=males isolées (grade 1), le traitement repose sur une prise
+      en charge endovasculaire, qui réduit la mortalité, et les complica=ons ainsi que la
+      durée d’hospitalisa=on par rapport au traitement chirurgical. »3
+
+
+
+
+
+3  Lésions traumatiques de l’isthme aortique, Urgence 2014, SFAR/SFMU : Urgences Cardiovasculaires Graves, E. Atchade, R.
+Baumgarten, M. Raux, Chapitre 57 pages 1- 7
+
+6.  Anatomie de la veine de de l’artère
+
+
+
+
+
+    Source Alice Gentil Researchgate 1
+
+Les syndromes coronaires aigus
+
+Les Syndromes Coronaires aigus (S.C.A.) ont tous pour mécanisme une rupture de plaque avec
+forma=on dʼun « thrombus blanc » (caillot plaqueMaire),, mais ils se diﬀérencient selon le
+degré de souﬀrance myocardique qui en résulte apprécié sur :
+
+   •  La présence (ST +) ou non (ST -) d’un sus-décalage du segment ST sur l’ECG
+   •  L’augmenta=on du taux de troponine plasma=que (troponine posi=ve  ) ou non
+       (troponine néga=ve) et selon leur présenta=on clinique (type d’angor instable).
+
+S.C.A. ST - et Troponine néga>ve
+Aspect ECG : par déﬁni=on il n’y a pas de sus décalage du segment ST c’est à dire qu’il n’y a
+pas d’occlusion de l’artère coronaire responsable.
+
+Si le tracé est enregistré au moment de la crise douloureuse un sous- décalage du segment ST
+est le plus souvent enregistré. Ce sous-décalage peut persister après la crise ou laisser place à
+une simple ischémie (voire à un tracé normal…).
+
+Le taux de troponine : il est normal avec une absence de nécrose myocardique.
+
+Le journal de l’ A.DE.CA.D. N° 88 Septembre
+                                  2020
+
+
+
+
+Mécanisme : le thrombus plaqueMaire s’incorpore à la plaque et en assure la « répara=on »
+au prix dune augmenta=on brutale du degré de la sténose.
+
+PrésentaBon clinique : chez un pa=ent jusque-là asymptoma=que (ne souﬀrant pas d’angor
+stable) ce S.C.A. se traduit par un angor d’appari=on très récente et d’emblée sévère (la
+douleur angineuse apparaît pour des eﬀorts minimes), c’est ce qu’on appelle « angor de novo
+». Chez un pa=ent coronarien connu souﬀrant d’angor stable il se traduit par l’aggrava=on
+brutale de la symptomatologie : la douleur angineuse qui, jusque-là, n’apparaissait que pour
+des eﬀorts importants survient tout d’un coup pour des eﬀorts minimes (voire spontanément,
+au repos, si le rétrécissement artériel induit par la rupture est très important).
+
+S.C.A. ST – et Troponine + :
+Aspect ECG : il n’y a pas de sus-décalage du segment ST (cf. supra).
+
+Taux de troponine : il est augmenté, ce qui signiﬁe qu’il y a nécrose myocardique. Des cellules
+du muscle cardiaque ont été détruites et pourtant l’artère responsable n’est pas occluse
+puisqu’il n’y a pas de sus-décalage de ST. Par quel mécanisme ?
+
+Mécanisme  : le thrombus plaqueMaire se frac=onne et migre en périphérie du réseau
+coronaire (emboles plaqueMaires en aval de la rupture) obstruant les toutes pe=tes branches
+distales de ramiﬁca=on de l’artère où s’est produite la rupture. Ce phénomène embolique peut
+se produire de manière répétée. Les cellules myocardiques (peu nombreuses) irriguées par ces
+rameaux artériels meurent et libèrent, donc, de la troponine.
+
+Présenta=on clinique : soit angor « de novo » (cf. supra) mais le plus souvent cela se
+   manifeste par un angor « crescendo » ou « aggravé », les crises angineuses sont de plus en
+    plus fréquentes, Survenant pour des eﬀorts de moins en moins importants, durant de plus
+   en plus longtemps et devenant de moins en moins sensibles à la Trinitrine.
+
+
+
+
+
+                                                   Le journal de l’ A.DE.CA.D. N° 88 Septembre 2020     Le journal de l’ A.DE.CA.D. N° 88 Septembre
+     2020
+
+S.C.A. ST + et Troponine posi>ve :
+C’est la forme la plus grave de S.C.A. correspondant à l’infarctus myocardique « classique ».
+
+Aspect ECG : le segment ST est sus-décalé traduisant l’occlusion complète de l’artère au niveau
+de la rupture. Taux de troponine : il est augmenté de manière importante (d’autant plus que
+la nécrose est étendue).
+
+Mécanisme : l’agréga=on plaqueMaire responsable du « thrombus blanc », en ac=vant le
+processus de coagula=on (K.51) a conduit à la transforma=on du ﬁbrinogène (soluble et en
+circula=on dans le sang) en ﬁbrine (insoluble) qui s’organise en un réseau qui emprisonne dans
+s mailles les globules blancs et rouges cons=tuant un « thrombus rouge » qui en grossissant
+ﬁnit par obstruer totalement le vaisseau.
+
+Le journal de l’ A.DE.CA.D. N° 88 Septembre 2020
+
+PrésentaBon clinique : L’occlusion artérielle complète est responsable d’un tableau clinique
+par=culier.
+
+La douleur thoracique est le plus souvent d’appari=on brutale. Le plus souvent la nuit, au
+repos (mais parfois à l’occasion d’un eﬀort violent), en pleine poitrine, en arrière du sternum.
+
+IrradiaBons mulBples : maxillaire, bras gauche ou aux deux bras mais parfois aussi au dos ou
+au ventre.
+
+Douleur : intense ++; angoissante, constric=ve (broiement), de durée prolongée (plus de 30
+minutes) et non calmée par la Trinitrine sublinguale.
+
+ Il existe quelques variantes : . La douleur peut être
+
+   •  Uniquement dorsale (dans l’infarctus postéro-basal) .
+   •  Uniquement abdominale (dans l’infarctus postéroinférieur) .
+   •   Elle peut s’accompagner d’une sensa=on d’essouﬄement, de sueurs, de nausées, de
+      vomissements, d’un hoquet, d’éructa=ons incessantes, d’une agita=on.
+   •   Elle peut aussi être totalement absente notamment chez le diabé=que et le diagnos=c
+        n’est fait qu’à posteriori lors d’un ECG
+
+Cede douleur peut survenir chez un coronarien connu : Elle est, dans ce cas, du même type
+que la douleur d’angine de poitrine que le pa=ent connaît bien. Mais elle est beaucoup plus
+forte et dure beaucoup plus longtemps et la TNT ne la calme pas
+
+Elle peut être l’abouBssement d’un épisode d’angor instable classique comme nous l’avons
+décrit précédemment
+
+Elle peut survenir chez un pa=ent ignorant sa maladie coronaire, c’est le « coup de tonnerre
+dans le ciel serein.
+
+Introduction à l’obstétrique
+
+
+Physiologie de la femme enceinte
+
+Modiﬁca>ons respiratoires
+
+Varia#ons anatomiques :
+   •  Voies aériennes supérieures
+       o Œdème et hypertrophie des muqueuses
+       o  Hyper vascularisa=on
+   •  Thorax
+       o  Ascension diaphragme (utérus gravide)
+       o  Horizontalisa=on des côtes
+       o  Augmenta=on du diamètre du thorax
+
+
+Volume pulmonaire :
+   •  Ascension diaphragme
+   •  Utérus gravide
+   •  Augmenta=on du volume minute dès le début de la grossesse (maxi 70%)
+       o  Vt +40%
+       o  FR +10%
+   •  Bronchodilata=on par la progestérone
+
+Les échanges gazeux :
+   •  Diminu=on de la diﬀusion gazeuse
+       o  Anémie
+       o  Modiﬁca=ons barrière alvéolo-capillaire par œstrogènes
+   •  Hypocapnie par augmenta=on du Vm
+   •  Alcalose respiratoire (augmenta=on VO2)
+   •  Diminu=on des réserves d’O2
+
+Conséquences respiratoires :
+   •  Sensa=on de dyspnée
+   •   Atélectasie
+   •  Hypoxie
+   •  Libéra=on d’O2 facilitée à l’unité foeto-placentaire (sauf pathologie)
+   •  Normalisa=on en 6 à 8 semaines post-partum
+
+Modiﬁca>ons cardiovasculaires
+   •  Placenta = FAV
+   •  Baisse des RVS
+   •  Diminu=on postcharge VG : augmenta=on FC
+   •  Baisse RVS : augmenta=on rénine et aldostérone
+
+
+Les Résistance Vasculaire Systémique :
+   •  Abaissées dès le début de grossesse
+       o  Circula=on utérine
+       o  Hormones vasodilatatrices
+   •   Plus importante baisse = utérus, reins, peau
+       o  Diminu=on des chiﬀres de PA surtout diastolique
+
+
+Volume sanguin :
+   •  Augmenta=on du volume plasma=que (+45%)
+       o  Selon poids fœtal, parité, gémellarité
+   •  Volume sanguin augmenté
+
+Cœur :
+   •  Horizontalisa=on et rota=on à gauche du cœur = modiﬁca=ons ECG (ST, ESA, et ESV)
+   •  Souﬄe cardiaque systolique d’éjec=on fonc=onnel
+
+Débit cardiaque :
+   •  Augmenté dès 1ères semaines de grossesse
+   •  Augmenta=on VES (30%)
+   •  Augmenta=on FC (15%) par baisse tonus parasympathique
+   •  Augmenta=on de la contrac=lité
+
+
+Remodelage cardiaque :
+   •  Augmenta=on taille 4 cavités
+   •  Augmenta=on oreilleMes : arythmies, tachycardies atriales
+   •  Augmenta=on anneaux valvulaires
+   •  Augmenta=on de l’épaisseur des parois du VG
+   •  Consomma=on en O2 (VO2)
+       o  Augmenta=on après augmenta=on de VM et débit cardiaque
+   •  Augmenta=on du transport en O2
+       o  Dépasse éléva=on VO2
+       o  Diminu=on de la diﬀérence artério-veineuse en O2
+
+
+Compression cave :
+   •  Diminu=on du retour veineux
+       o  Diminu=on précharge droit
+       o  Diminu=on précharge gauche
+       o  Diminu=on débit cardiaque et PA
+   •  90% des femmes enceintes à terme en DD
+   •  Compression aor=que associée +/-
+   •  Conséquences variables sur le DC
+   •   Possible anomalie du rythme cardiaque fœtal
+   •  Bradycardie réﬂexe lors du DD
+   •  Dès le 2ème trimestre
+
+       o  Majora=on
+                §  Gros utérus (hydramnios, G.Gémellaire)
+
+                §   Si vasoplégie (ALR) : risque de collapsus
+
+Eﬀets de posture :
+   •  Compression VCI en DD
+   •  Œdème des MI
+   •  Développement circula=on collatérale : veines para vertébrales et épidurales
+   •  Compensa=on par augmenta=on du sympathique (vasoconstric=on)
+
+
+Débits périphériques :
+   •  Augmenta=on :
+
+       o  Du débit cutané (évacua=on surplus thermique)
+       o  Du débit rénal
+       o  Du débit mammaire
+
+Conséquences :
+   •  PA plus basse que d’habitude
+   •  Peu d’adapta=on à l’eﬀort
+   •  Risque de décompensa=on pathologie cardiaque
+   •  Préven=on de l’eﬀet posture
+
+       o   Tilt gauche (coussin sous fesse droite)
+
+Modiﬁca>ons diges>ves
+   •  RGO + fréquent
+   •  Baisse de tonus du SIO (progestérone)
+   •  Changement de posi=on de l’estomac
+   •  Ralen=ssement de la vidange gastrique mul=factorielle (progestérone, sécre=on de
+
+       gastrine par le placenta, compression)
+   •  Diminu=on de l’acidité T1 et T2 puis augmenta=on T3
+   •  Vidange gastrique ralen=e au cours du travail
+   •  Ralen=ssement transit
+       o  Progestérone
+       o  Compression par utérus
+
+Modiﬁca#ons hépa#ques et biliaires :
+   •  Pas de modiﬁca=ons débit sanguin hépa=que
+   •  Augmenta=on cholestérolémie et triglycéridémie
+   •  Augmenta=on du volume vésiculaire
+   •  Ralen=ssement de la vidange vésiculaire
+   •  Augmenta=on de la concentra=on de la bile
+       o  Lithiase vésiculaire fréquente
+       o  Pas de modiﬁca=ons du métabolisme hépa=que des médicaments
+
+
+Modiﬁca>ons hématologiques
+
+Coagula#on :
+   •  Hypercoagulabilité
+   •  Hypo pro=démie et diminu=on de la pression onco=que
+
+
+Modiﬁca>ons rénales et métaboliques
+
+Modiﬁca#ons rénales :
+   •  Dilata=on des uretères
+   •  Reﬂux vésico urétéral
+   •  Augmenta=on de la ﬁltra=on glomérulaire
+   •  Augmenta=on du débit rénal, diminu=on frac=on ﬁltra=on
+   •  Augmenta=on de la réabsorp=on et excré=on
+   •  Réten=on hydro-sodée : SRAA
+
+
+
+Modiﬁca#ons métaboliques :
+   •  Pancréas :
+       o  Hyperinsulinisme
+       o  Résistance insuline
+       o  Intolérance au jeun (augmenta=on des besoins métaboliques)
+   •  Gain poids au cours de la grossesse 12kg
+
+o  Augmenta=on taille utérus et contenu
+       o  Augmenta=on volume sanguin
+       o  Augmenta=on du volume des liquides inters==els
+       o  En moyenne 1 kg/mois les 6 premiers mois, puis 2 kg/mois => total de 12 kg
+   •  Augmenta=on de la dépense énergé=que
+
+       o  Métabolisme placenta et fœtus
+       o  Augmenta=on métabolisme coeur, respiratoire, …
+       o  Augmenta=on métabolisme mammaire et utérin
+
+Conséquences :
+   •  Stase urinaire et infec=on plus fréquentes
+   •  Baisse de la créa=némie de 44-64 mmol
+   •  Glycosurie
+   •   Prise de poids surtout hydrique
+   •  Augmenta=on de la pression oncon=que plama=que : favorise les transsudats
+   •  Diminu=on de la ﬁxa=on protéique des médicaments (augmenta=on de la frac=on
+
+        libre)
+       o  Eﬀets et toxicité augmentée +++
+
+
+Modiﬁca>ons de l’appareil locomoteur
+   •  Augmenta=on de la laxité ar=culaire
+   •  Augmenta=on de la lordose cervicale et lombaire
+
+
+Le placenta
+
+Perfusion placentaire :
+   •  10 à 12% du débit sanguin maternel
+   •  Absence d’autorégulaBon
+   •  Débit = (PA utérine-PV utérine)/RV utérines
+   •  Réduc=on du débit :
+       o  Baisse de la PA utérine (compression VCI, bloc sympathique, hypovolémie,
+             hémorragie)
+
+o  Augmenta=on de la PV utérine (CU, hypertonie utérine, Vasalva)
+       o  Augmenta=on RV utérines (HTA, et α-mimé=que…)
+   •  Artères spiralées
+
+Conséquences :
+   •  Varia=on des pressions de perfusion = modiﬁca=on des échanges fœtaux
+       o  Limiter les baisses de PA
+
+Pharmacologie
+   •  Modiﬁca=on de la biodisponibilité des médicaments par acidité gastrique (Acides
+
+      moins absorbés, bases plus absorbées)
+   •  Modiﬁca=on de l’absorp=on intes=nale
+   •  Augmenta=on du volume de distribu=on des médicaments
+   •  Augmenta=on de la frac=on libre des médicaments liés à l’albumine
+   •  Fixa=on compé==ve des hormones sur les protéines
+   •  Accéléra=on de la clairance des médicaments à frac=on libre augmentée
+   •  Diminu=on des pseudo-cholinestérases de 20%
+
+Synthèse
+   •   Cardiovasculaire :
+
+       o  Débit cardiaque augmenté
+       o  Syndrome de compression cave
+       o  Augmenta=on de la consomma=on d’O2
+   •   Respiratoire :
+       o  Augmenta=on de VM
+       o  Diminu=on de la CRF et du VR
+       o  Hypocapnie
+   •  Diges=f :
+       o  Stase gastrique
+       o  Retard à la vidange
+       o RGO
+       o  Risque de lithiase biliaire
+       o  Cons=pa=on
+
+•  Rénal :
+       o  Augmenta=on du DFG
+       o  Excré=on augmentée
+       o  Dilata=on et reﬂux urétéral
+
+
+   •  Métabolique :
+       o  Prise de poids (12Kg)
+       o  Hyperinsulinisme et insulinorésistnace
+       o  Augmenta=on de synthèse des hormones
+       o  Hypocalcémie
+       o  Hypoalbuminémie
+       o  Hémodilu=on
+   •  Hématologie :
+       o  Anémie
+       o  Hyperleucocytose à PNN
+       o  Thrombopénie
+       o  Hypercoagulabilité
+   •  Augmenta=on du volume plasma=que (45%)
+   •  Neurologique :
+       o  Tolérance à la douleur
+       o  Séda=on
+   •  Hyper laxité ligamentaire
+   •  Pas d’autorégula=on du débit placentaire
+
+
+Conclusion
+   •  Modiﬁca=on de toutes les grandes fonc=ons pendant la grossesse
+   •  Respecter des règles simples préserve la sécurité materno fœtale
+
+Pré-éclampsie et éclampsie
+
+Introduc>on
+   •  HTA = 5 à 10% des grossesses
+   •  Pathologie grave dans 2 à 3% des cas
+   •   Principale cause de morbidité et de mortalité maternelle et fœtale du  fait des
+
+      complica=ons
+
+
+Complica>ons
+   •  Maternelles :
+
+       o  Éclampsie
+       o  Troubles de la coagula=on
+       o  Hémorragie cérébrale
+       o Œdème pulmonaire
+       o  Insuﬃsance rénale aiguë
+   •  Maternofœtale :
+
+       o  DPPNI (décollement prématuré du placenta normalement inséré
+       o  HRP (hématome rétro-placentaire)
+   •  Fœtale :
+       o  Retard de croissance in-utéro
+       o  Souﬀrance fœtale aiguë
+       o  Mort fœtale in-utéro
+       o  Prématurité
+
+
+L’HTA chronique
+   •  HTA pré existante à la grossesse ou révélée par celle-ci avant 20 S.A.
+       o  Parfois améliorée par la grossesse
+       o  Ou compliquée d’une toxémie surajoutée
+
+L’HTA gravidique
+   •  Après 20 S.A.
+       o  PAS ≥ 140 mmHg
+       o  .et/ou PAD ≥ 90 mmHg
+       o  Isolée sans protéinurie (HTAG)
+       o  Associée à une protéinurie : pré éclampsie (P.E) disparaît en post partum
+
+
+Physiologie
+   •  Placenta=on normale
+       o  Vers 16 S.A.  : 2ème colonisa=on trophoblas=que des artères spiralées du
+           myomètre
+       o  Suppression du =ssu élas=que et musculaire des artères
+       o  Perte des récepteurs hormonaux et dilata=on passive
+       o  Augmenta=on du débit nécessaire au déroulement de la grossesse
+   •  Placenta=on anormale, du fait de l’invasion trophoblas=que absente ou incomplète
+       o  Réduc=on du ﬂux placentaire par défaut du remodelage vasculaire utérin
+       o  Hypoxie placentaire (ischémie)
+       o  Dysfonc=onnement de l’endothélium maternel  lié à diverses substances
+               libérées par le placenta dans la circula=on
+
+•  Ischémie placentaire
+     o  Diminu=on  de  la  Prostacycline  et  kthromboxane  (vasoconstric=on  et
+         agréga=on plaqueMaire).
+     o  kde radicaux libres
+     o  ksensibilité aux hormones vasopressives
+     o k de la coagula=on
+•  Conséquences :
+     o  Absence de vasodilata=on et augmenta=on de la perméabilité vasculaire (HTA
+      m volémie)
+     o  AMeinte rénale : m ﬂux sanguin rénal m ﬁltra=on glomérulaire
+     o  Troubles de l’hémostase : µ thromboses
+
+Aspect clinique
+
+HTA chronique :
+   •  1 à 3% des grossesses
+   •  HTA connue avant la grossesse ou révélée par celle-ci avant 20 S.A
+   •  Peut se normaliser en début de grossesse
+   •  Risque de pré-éclampsie surajoutée
+
+
+HTA gravidique :
+   •  Après 20 S.A.
+   •  PAS ≥ 140 mmHg et/ou PAD ≥ 90 mmHg
+   •   Isolée, sans protéinurie
+   •  Peut se compliquer
+
+La pré-éclampsie
+   •  HTAG associée à :
+
+       o  Protéinurie ≥ 0,3g/24h
+       o  Œdèmes
+       o m plaqueMes < 150 G/L
+       o  Hyperuricémie > 350 µmol/l
+
+La menace d’éclampsie
+   •  Physiopathologie :
+       o  Vasoconstric=on artérielle généralisée intense
+       o  Perte de l’autorégula=on du FSC
+   •  HTA : ≥ 160/110
+
+       o  AMen=on PAD ≥ 120mmHg
+   •   Protéinurie : > 2g/24h
+   •  Créa=nine : > 100µmol/l
+   •  PlaqueMes : < 100 G/L
+
+Les signes de gravité :
+   •  Douleurs épigastriques – nausées – vomissements
+   •  Céphalées persistantes - k ROT (reﬂexe ostéo tendineux)
+   •  Troubles visuels – acouphènes
+   •   Oligurie
+   • k ASAT ALAT
+   •  Hémolyse
+   •  Urgence thérapeu=que
+       o  Réduc=on (et non normalisa=on) des chiﬀres tensionnels
+       o m risque cérébral maternel
+       o  Maintenir ﬂux sanguin utéro-placentaire
+
+Hellp syndrome
+   •  Forme de pré-éclampsie sévère
+
+       o  Souvent associée à HTAG
+       o   Parfois isolé
+   •   Critères biologiques
+       o  Hémolyse
+       o  Éléva=on des enzymes hépa=ques
+       o  Thrombopénie
+   •  Complica=ons
+
+       o   Éclampsie
+       o  Hémorragie
+
+
+Hemolysis Elevated Liver enzymes Low Platelets
+
+Remarque
+Les traitements médicaux de l’HTAG ou de la P.E. sont moins u=les que les interven=ons
+obstétricales
+
+   •  Formes modérées d’HTAG
+       o  Pas de mise en évidence d’une molécule plus eﬃcace qu’une autre
+   •   P.E. : la poussée hypertensive est une urgence thérapeu=que
+
+o  AMen=on : PAD ≥ 110mmgHg
+       o  Intérêt du traitement
+                §  Pour la mère
+
+                §  Pour passer un cap avant extrac=on fœtale (matura=on pulmonaire
+                      fœtale-rééquilibrer la mère)
+
+La crise d’éclampsie
+   •  Convulsions ou trouble de la conscience au cours d’une P.E.
+       o  2,2% des décès maternels
+       o  50% avant la 30ème S.A.
+       o  30% en post partum
+   •  Urgence thérapeu=que
+
+
+TTT de la crise :
+   •  An=-HTA pousse-seringue
+   •  MgSO4 :
+       o  2 à 4g PSE sur 15 min
+       o  2 à 4 g/h en entre=en
+   •  DIAZEPAM : 10 mg IVL
+   •  CLONAZEPAM : 1mg/h
+   •  Traitement obstétrical
+
+OAP :
+   •  3% des pré-éclampsies
+       o  Mécanismes discutés
+       o  Post-partum 70-80% des cas
+   •  (hypo albuminémie-  remplissage –  mobilisa=on  retardée du  LEC,  IR,  trouble
+
+       perméabilité capillaire)
+       o  Complica=on avec mortalité : 11% des cas
+       o  Traitement urgent +++ monitoring
+       o  Place du FUROSEMIDE dans expansion plasma=que
+
+Le post-partum
+   •  HTA CHRONIQUE :
+       o  Con=nuer le traitement en cours ou restaurer le traitement antérieur
+   •   H.T.A.G. :
+       o  Maintenir jusqu’à normalisa=on de la T.A. et souvent arrêt du traitement avant
+                 la sor=e.
+   •  PRE-ECLAMPSIE :
+       o  Main=en P.S.E. pendant 48h puis relais per os souvent par bloqueur calcique
+       o  Surveillance des signes de gravité pendant au moins 5 jours.
+       o  Neuro protec=on
+       o  Préven=on T.E.
+   •   4) BILAN VASCULO RENAL :
+       o  entre 3 et 6 mois après l’accouchement
+
+Conclusion
+   •  Améliora=on de la prise en charge anténatale
+   •  Progrès dans les traitements médicamenteux an=hypertenseurs
+   •  HTA maligne
+   •  Préven=on
+   •   Prise en charge clinique/consulta=on
+   •   Surveillance
+   •  HTA chronique : avis préconcep=onnel
+   •  Traitement préven=f ? Aspirine ?
+   •  Place des an=oxydants ?
+
+L’embolie amnio,que
+
+Déﬁni>on
+       •  Passage de liquide amnio=que dans la circula=on maternelle
+       •  Complica=on drama=que de survenue brutale pendant  le  travail ou après
+
+          l’accouchement
+       •  Mortalité élevée : 10% des décès d’origine obstétricale
+
+
+Complica>ons
+       •  Détresse cardio-respiratoire
+       •  Coma
+       •  Troubles de l’hémostase : CIVD
+
+
+Le liquide amnio>que
+       •  Avant 20 SA = ultra ﬁltrat du sérum maternel
+       •  Après 20 SA = liquide hypotonique contenant des squames, du duvet fœtal, de la
+
+          mucine, du vernix, des prostaglandines, voire du méconium.
+
+
+Physiopathologie
+       •  Passage pathologique :
+          o  Reten=ssement hémodynamique :
+          o  HTAP
+          o ↑ Résistances vasculaires pulmonaires
+          o  Défaillance VG
+       •  Théorie immunologique
+       •  Rôle du mécanisme de la CIVD
+
+Circonstance de survenue
+   •  Pendant le travail ou tout de suite après l’accouchement
+   •  Au cours de la césarienne
+   •  Au moment de la rupture des membranes spontanée ou ar=ﬁcielle (rare avant)
+   •  Lors de gestes intra-amnio=ques
+   • Þ > 30 ans - Þ mul=pares
+   • Þ grossesse gémellaire
+
+
+La clinique
+
+Les prodromes :
+   •  Inconstants et brefs
+   •  Dyspnée cyanose toux sèche
+   •  Douleur thoracique
+   •  Agita=on céphalées
+   •  Nausées-vomissements
+
+
+Les signes :
+   •  Détresse respiratoire aigue
+   •  Insuﬃsance circulatoire aiguë
+   •  Convulsions – Coma
+   •  Hémorragie
+   •  SFA
+
+
+Diagnos>c diﬀéren>el
+   •  Hémorragie
+   •  Eclampsie
+   •  Embolie pulmonaire
+   •  Pneumopathie d’inhala=on
+
+Traitement
+       •  Intuba=on trachéale-ven=la=on assistée
+       •  MCE-CEC-ECMO
+       •  Remplissage vasculaire
+       •  Séda=on et neuroprotec=on
+       •  Correc=on des troubles de l’hémostase
+       •  Extrac=on fœtale
+
+Diagnos>c posi>f
+   •  Prélèvements à la recherche de cellules amnio=ques
+   •  Lavage trachéo-bronchique
+   •  Tryptasémie
+
+
+Conclusion
+   •  L’embolie amnio=que est rare mais reste une pathologie gravissime de mauvais
+
+      pronos=c tant pour la mère que pour l’enfant
+   •  La physiopathologie est incertaine
+   •  L’embolie amnio=que ne peut être ni prévue ni prévenue
+   •    Il est important d’essayer de faire le diagnos=c par des prélèvements biologiques
+
+       appropriés voire une autopsie en cas de décès
+
+L’hémorragie du post-partum
+
+Déﬁni>on
+   •  Hémorragie d’origine utérine
+   •  Perte de sang > 500 ml
+   •  Hémorragie grave > 1000 ml
+   •  Dans les 24 heures post-partum
+
+Physiologie de la délivrance
+Expulsion hors des voies génitales des annexes fœtales : placenta et membranes.
+
+    1.  Le décollement placentaire (CU et cons=tu=on de l’hématome retro placentaire
+
+       physiologique.)
+
+    2.  La migra=on et l’expulsion du placenta
+    3.  L’hémostase utérine (rétrac=on utérine et fermeture de la plaie placentaire.)
+
+
+Pathologie de la délivrance
+   •  Trouble dynamique utérine
+       o  Iner=e
+       o  Hypertonie
+   •  Anomalies du placenta
+       o  Inser=on
+       o  Morphologie
+       o  Localisa=on
+   •  Erreurs techniques
+       o  Délivrance dirigée tardive
+       o  Trac=on sur cordon
+       o  Expression utérine avant décollement
+
+É>ologie
+   •  Avant la délivrance (10% des cas) :
+       o  Décollement incomplet
+                §  Adhérence anormale
+                §  Inser=on anormale
+
+                §  Incarcéra=on
+   •  Après la délivrance (90% des cas)
+       o  Iner=e utérine : défaut de rétrac=on utérine qui vient perturber le mécanisme
+              physiologique de l’hémostase.
+       o  Iner=e utérine secondaire à la réten=on d’un cotylédon placentaire ou de
+           membranes
+       o  Iner=e utérine primi=ve : seul l’utérus est en cause
+
+Facteurs prédisposants
+
+Antérieurs :
+   •  Antécédents d’hémorragie de la délivrance
+   •  Mul=parité
+   •  Obésité maternelle
+   •  Surdisten=on utérine (gros fœtus, hydramnios, grossesses mul=ples)
+   •  Hématome rétro placentaire
+   •  Placenta prævia
+
+Liés à l’accouchement :
+   •  Accouchement long
+   •  Dystocie dynamique et ou mécanique
+   •  Phase ac=ve du travail longue > 8 heures ou très courte ou hyperkiné=que
+   •  Césarienne en urgence
+   •  Extrac=on instrumentale diﬃcile
+   •  Halogénés
+   •  β mimé=ques
+
+
+Lésion génitales trauma>ques :
+   •  Rupture utérine
+   •  Déchirure du col
+   •  Déchirure vaginale
+   •  Déchirure vulvaire et périnéale
+
+
+Troubles de l’hémostase :
+   •  Hématome rétro placentaire
+   •  MFIU
+   •  Chorioamnio=te
+   •  Embolie amnio=que
+
+Diagnos>c de l’HPP
+   •  Pas toujours évident
+   •  Saignement vaginal souvent sous-es=mé parfois non extériorisé
+   •   Circonscrit dans utérus
+   •  Retro placentaire
+   •  Hémorragie péritonéale (rupture de l’utérus)
+   •  Thrombus par=es molles (vagin, pelvis)
+   •  Avant l’expulsion du placenta : réten=on (utérus mou dépourvu de contrac=lité et
+
+       perçu très haut dans l’abdomen)
+   •  Après l’expulsion du placenta : tableau d’iner=e utérine
+   •  Sur hémodynamique= trop tard
+
+       o  On rentre dans les complica=ons
+       o  « Course contre la montre »
+
+
+Les complica>ons
+   •  Choc hypovolémique
+   •  Syndrome de déﬁbrina=on :
+       o  CIVD et /ou ﬁbrinolyse dûe à la perte de facteurs de la coagula=on lors de
+              l’hémorragie, surtout î ﬁbrinogène
+   •  AMeinte rénale :
+       o  Oligoanurie  puis  aMeinte  rénale  secondaire  avec  néphropathie  tubulo
+               inters==elle aiguë voire nécrose cor=cale si l’état de choc se prolonge et/ou la
+
+              coagulopathie est majeure
+
+Introduction à la psychiatrie
+
+1 les psychoses
+
+La psychose se caractérise par une perte de contact avec la réalité. Une personne qui ne peut
+pas faire la diﬀérence entre ce qui est vrai et ce qui ne l'est pas vit un épisode psycho=que. Un
+premier épisode psycho=que est souvent eﬀrayant, déroutant et bouleversant, surtout parce
+que c'est une expérience inhabituelle.
+
+La psychose La psychose apparaît généralement vers la ﬁn de l'adolescence ou au début de la
+vingtaine. Environ trois personnes sur 100 connaissent un épisode psycho=que au moins une
+fois dans leur vie. La psychose frappe autant les hommes que les femmes de toutes les cultures
+et groupes socio-économiques.
+
+
+La psychose peut être l'un des symptômes d'un certain nombre de maladies mentales telles
+que :
+
+   •  Schizophrénie : les symptômes psycho=ques durent au moins six mois et perturbent
+       considérablement la capacité de la personne de fonc=onner.
+   •  Trouble schizophréniforme : la personne a des symptômes psycho=ques qui durent
+      moins de six mois.
+   •  Trouble bipolaire : les symptômes psycho=ques de ce type de maladie perturbent
+      davantage l'humeur que les pensées
+   •  Trouble schizo-aﬀec=f :  la personne a des symptômes de schizophrénie et un
+      dérèglement de l'humeur qui peuvent se manifester en même temps ou en alternance.
+   •  Dépression psycho=que : la personne  fait une grave dépression accompagnée de
+      symptômes psycho=ques, sans la phase maniaque caractéris=que du trouble bipolaire.
+   •  Psychose due aux drogues : la consomma=on de drogues, telles que la marijuana, la
+       cocaïne, le LSD, les amphétamines et l'alcool, peut parfois entraîner des symptômes
+      psycho=ques
+   •  Psychose organique : des symptômes psycho=ques peuvent survenir à la suite d'une
+      maladie physique ou d'une blessure à la tête.
+   •  Psychose réac=onnelle brève : en général, la durée de la psychose réac=onnelle brève
+      ne dépasse pas un mois ; la maladie est déclenchée par un événement très stressant,
+     comme la mort d'un être cher.
+   •  Trouble délirant : la personne aMeinte de ce type de psychose croit réellement en des
+       choses qui n'existent pas…
+   •   État de stress post-trauma=que : les symptômes de l'état de stress posMrauma=que
+       durent habituellement plus d'un mois et apparaissent à la suite d'un événement très
+       trauma=sant. La personne aMeinte a parfois des ﬂash-backs ou des hallucina=ons.
+
+Signes et symptômes
+La psychose aﬀecte les pensées, les émo=ons et le comportement. Ses symptômes diﬀèrent
+d'une personne à une autre et peuvent varier avec le temps. La psychose peut apparaître
+subitement ou se développer très graduellement.
+
+
+Les symptômes de la psychose sont souvent classiﬁés en symptômes dits « posi=fs » et «
+néga=fs ».
+
+Les symptômes « posi=fs » désignent ceux qui viennent « s’ajouter » ou traves=r les fonc=ons
+mentales habituelles. Ce sont entre autres :
+
+   •   les idées délirantes (croyances enracinées et fausses sans rapport avec la réalité ni avec
+        la culture de la personne);
+   •   les hallucina=ons (la personne entend, voit, goûte, sent ou ressent des choses qui en
+        réalité n'existent pas);
+   •   la désorganisa=on de la pensée et du discours, en plus d'une perturba=on du
+      comportement. Ainsi, on peut observer par exemple que la personne saute du coq à
+        l’âne, a de la diﬃculté à se concentrer ou de suivre une conversa=on, est incapable
+       d'accomplir des tâches quo=diennes.
+
+Les symptômes « néga=fs » de la schizophrénie renvoient à une diminu=on ou une perte de la
+capacité habituelle à accomplir des tâches. Ceux-là incluent :
+
+   •   la tendance à perdre l'expressivité émo=onnelle et corporelle;
+   •  l'amenuisement de la parole et de la ﬂuidité verbale;
+   •   la diﬃculté à fournir des idées et des pensées;
+   •   la diminu=on de la capacité à entreprendre des tâches;
+   •   la tendance à se replier sur soi, de restreindre les ac=vités de socialisa=on ainsi que le
+     manque de mo=va=on.
+
+Autres symptômes possibles:
+
+   •   les symptômes cogni=fs comme la diﬃculté d'être aMen=f, de se concentrer et de faire
+       appel à la mémoire;
+   •   les changements d'humeur;
+   •   les pensées suicidaires ou se rapportant à la mort;
+   •   l'abus de substances;
+   •   les troubles du sommeil.
+
+2 Les névroses
+
+NÉVROSE ET ANXIÉTÉ
+La névrose est une perturba=on de l’ensemble de la personnalité plus marquée au niveau de
+l’aﬀec=vité
+
+A  l’origine de toutes  les névroses maladies, se trouve un phénomène psychologique
+fondamental: l’anxiété
+
+Modèles psychanaly=ques
+
+   •  Les conﬂits intra-psychiques sont à l’origine de l’angoisse
+   •  Symptômes ont un sens et expriment un mode de résolu=on pathologique de ces
+       conﬂits
+
+
+NÉVROSE ET PSYCHANALYSE
+CeMe angoisse peut, chez certains pa=ents, être pathologique et être à l’origine d’une névrose:
+
+   •  névrose d’angoisse si l’angoisse est libre et ﬂoMante
+   •  névrose phobique si l’angoisse est déplacée sur des objets ou des situa=ons
+   •  névrose hystérique si l’angoisse est déplacée sur le corps
+   •  névrose obsessionnelle si l’angoisse est déplacée sur des contenus psychiques
+
+ANXIÉTÉ NORMALE, ANXIÉTÉ PATHOLOGIQUE
+L’anxiété est une émo=on ressen=e par tous les individus
+
+L’anxiété normale est une réponse adaptée à une situa=on menaçante
+
+Elle a une fonc=on d’adapta=on
+
+Anxiété pathologique: réponse inappropriée à un s=mulus donné par son intensité ou sa durée
+ainsi que par la souﬀrance et le dysfonc=onnement qu’elle entraîne
+
+L’anxiété peut être le symptôme central d’un authen=que trouble anxieux, les troubles anxieux
+étant nombreux et qualita=vement diﬀérents
+
+
+ANXIÉTÉ OU PEUR
+Peur: associée à un objet par=culier, signal d’alerte physiologique, informant d’un danger
+imminent et préparant l’individu concerné à répondre à une menace extérieure objec=ve
+
+Anxiété: réponse à une menace vague, imprécise et mal déﬁnie
+
+« L’anxiété est une peur sans objet »
+
+ANXIÉTÉ CHRONIQUE
+Manifesta=ons  psychiques:  hypervigilance, aMente  anxieuse, rumina=ons  pessimistes,
+distrac=bilité
+
+Manifesta=ons soma=ques:  hyperexcitabilité,  hyperesthésie,  tension  motrice,  troubles
+neurovégéta=fs
+
+Durée > 6 mois
+
+
+SYMPTÔMES DE BASE DE L’ANXIÉTÉ
+Plusieurs dimensions
+
+   •  Les émo=ons: sen=ment pénible d’aMente ou appréhension d’un danger imminent
+   •  Les pensées: cogni=ons prenant la forme d’images, an=cipa=ons de scénarios à venir,
+       obsessions
+   •  Le comportement:  le plus souvent évitement d’une situa=on,  fuite, agita=on,
+       compulsions, conduites contra-phobiques
+   •  Signes d’accompagnement: physiologiques, rela=onnels
+CLASSIFICATION DES TROUBLES ANXIEUX
+Les aMaques de panique
+
+   •  Trouble panique: peur de la survenue d’une aMaque de panique
+   •  Trouble phobique: agoraphobie, sociale, spéciﬁque
+   •  Trouble obsessionnel compulsif: peur de ses pensées et de son propre comportement
+       qui seraient dangereux
+   •  Trouble anxieux généralisé: appréhension excessive des évènements néga=fs risquant
+      de survenir
+   •   Etat de stress post-trauma=que: angoisse  liée à des souvenirs envahissants de
+      trauma=smes
+
+ETIOLOGIE DES TROUBLES ANXIEUX
+Le plus souvent inconnue
+
+Composante géné=que importante
+
+Evènements trauma=ques précoces
+
+Explica=on psychanaly=que: conﬂits inconscients, refoulement, déplacement
+
+Explica=on cogni=vo-comportementale: vulnérabilité, renforcement, exposi=on
+
+Explica=on neuro-biologique: hypersensibilté de l’amygdale et l’hippocampe
+
+LES ATTAQUES DE PANIQUES
+Crise d’angoisse aigue à début brutal durant 15 à 30 minutes, avec un sen=ment de panique
+lié à la perte de contrôle
+
+Déclenchée ou spontanée
+
+Parfois présentes dans des troubles anxieux chroniques mais parfois uniques et isolées
+
+Physiologiques
+
+   •   Cardio-vasculaires: tachycardie, vasodilata=on
+   •   Sensoriels: étourdissement,  tbles de  l’équilibre, paresthésie, dépersonnalisa=on,
+       déréalisa=on
+   •   Respiratoires: blocage, hyperven=la=on, gêne thoracique, étranglement
+   •  Neuro-végéta=fs: sueurs, nausées, bouﬀées de chaleur, gêne gastrique, douleur abdo,
+      tremblement, fébrilité
+
+Craintes
+
+   •  perte de contrôle
+   •  devenir fou
+   •  mourir
+
+Comportement
+
+   •  sidéra=on
+   •  agita=on
+   •   fuite
+   •  demande d’aide
+   •   prise de produits
+
+LE TROUBLE PANIQUE
+AMaques de panique récurrentes et inaMendues
+
+Au moins une des aMaques de panique s’est accompagnée pendant un mois de l’un des
+symptômes suivants
+
+   •   Crainte persistante d’avoir d’autres aMaques de panique
+   •  Préoccupa=ons autour des implica=ons possibles des aMaques de panique (perdre le
+       contrôle, faire une crise cardiaque, devenir fou)
+
+Anxiété an=cipatoire: « la peur d’avoir peur »
+
+Pas de facteur déclenchant
+
+Absence d’angoisse inter-cri=que
+
+Développement dans un deuxième temps de peur dans les situa=ons où risquent de survenir
+des crises entraînant une agoraphobie
+
+LE TROUBLE PHOBIQUE
+En font par=e: l’agoraphobie, la phobie spéciﬁque, la phobie sociale
+
+Phobie: crainte angoissante déclenchée par la présence d’un objet, d’une situa=on ou d’ne
+ac=vité n’ayant pas de caractère objec=vement dangereux
+
+Angoisse disparaît l’évic=on de l’objet
+
+LE TROUBLE ANXIEUX GÉNÉRALISÉ (TAG)
+Anxiété et soucis excessifs survenant la plupart du temps durant au moins 6 mois concernant
+un certain nombre d’évènements ou d’ac=vités
+
+Indépendante  d’une  crainte  obsédante,  une  situa=on  phobogène,  une  pathologie
+psychiatrique sous-jacente
+
+Diﬃculté à contrôler ceMe préoccupa=on
+
+Associé à au moins 3 des symptômes suivants: agita=on ou sensa=on d’être survolté ou à bout,
+fa=gabilité, diﬃcultés de concentra=on, irritabilité, tension musculaire, perturba=ons du
+sommeil
+
+Anxiété an=cipatoire
+
+ETAT DE STRESS POST-TRAUMATIQUE
+Survenue de symptômes caractéris=ques dans les suites de l’exposi=on à un facteur de stress
+trauma=que extrême
+
+Fait de revivre de manière persistante l’évènement trauma=que (syndrome de répé==on)
+
+Évitement persistant des s=muli associés au trauma=sme
+
+Symptômes persistants d’ac=va=on neuro-végéta=ve
+
+CONVERSIONS HYSTÉRIQUES
+Inhibi=on fonc=onnelle évoquant le plus souvent un tableau neurologique
+
+Non expliquée par une cause organique
+
+Aﬀecte la vie de rela=on (parole, motricité)
+
+Non consciente
+
+Évolu=on ﬂuctuante selon le contexte aﬀec=f
+
+Symptomatologie d’expression soma=que
+
+   •  manifesta=ons paroxys=ques: crises convulsives, syncopales (pseudo-coma)
+   •  manifesta=ons durables: paralysies généralisées ou segmentaires, troubles de la
+        sensiblité, algies
+
+Symptomatologie d’expression psychique
+
+   •  amnésie
+   •  inhibi=on intellectuelle
+   •  dissocia=on, confusion
+   •  pathologies psychiatriques
+   •  personnalités mul=ples (rares)
+
+LES CONVERSIONS SOMATIQUES
+La conversion n’est pas une simula=on
+
+Son déclenchement étant involontaire et inconscient
+
+
+L’EPISODE DEPRESSIF
+
+Les troubles dépressifs, également regroupés sous le terme de « dépression », sont des
+troubles mentaux courants  qui touchent toutes  les  catégories de popula=on.  Ils se
+caractérisent par une tristesse persistante ou par une perte durable de la capacité à éprouver
+de l’intérêt ou du plaisir pour les ac=vités qui en procuraient auparavant. Il faut dis=nguer la
+dépression des changements d’humeur ordinaires et des sen=ments que peut inspirer la vie
+quo=dienne. En cas d’épisode dépressif, l’humeur dépressive est présente la plus grande par=e
+de la journée et se manifeste presque quo=diennement pendant au moins deux semaines. Les
+personnes dépressives peuvent souﬀrir de troubles du sommeil et de ﬂuctua=ons de leur
+appé=t.  Elles peuvent également avoir une faible es=me d’elles-mêmes ou des idées
+suicidaires et se sen=r désespérées face à l’avenir. La fa=gue et les diﬃcultés de concentra=on
+sont également des symptômes fréquents.
+
+On es=me que 280 millions de personnes, dont 5 % des adultes, ont souﬀert de dépression en
+2019. Le trouble dépressif touche davantage les femmes que les hommes. Dans le monde, plus
+de 10 % des femmes enceintes et des femmes qui viennent d’accoucher souﬀrent de
+dépression.
+
+La dépression peut avoir une incidence sur tous les aspects de la vie, y compris les résultats
+scolaires,  la produc=vité au  travail et  les rela=ons avec  la  famille,  les amis  et, plus
+généralement, l’entourage.
+
+Le risque de suicide est plus élevé chez les personnes dépressives. Des études révèlent en
+outre un lien étroit entre la dépression et la santé physique, notamment les maladies
+cardiovasculaires, le cancer, le diabète et les aﬀec=ons respiratoires.
+
+3 les états limites
+
+Le trouble de la personnalité́ borderline se caractérise par une hyperémo=vité́ et une
+hypersensibilité́.
+
+Pour poser le diagnos=c, il faut notamment que 5 des 9 critères ci-dessous soient présents.
+
+   •  Une humeur très instable et très réac=ve à ce qu’il se passe autour de vous.
+   •  Cela peut se traduire par des crises émo=onnelles intenses qui durent quelques heures
+      à quelques jours (avec par exemple des aMaques de panique, une importante
+          irritabilité́ ou une douleur morale intense).
+   •  Des moments de grande colère ou une diﬃculté́ à contrôler votre colère.
+   •  Une répé==on d’idées suicidaires, de comportements suicidaires ou d’automu=la=ons.
+   •  Une impulsivité́ dans des comportements qui peuvent être risqués voire dangereux
+      pour vous (comme consommer des drogues, vous alcooliser massivement, vous meMre
+      en danger sur le plan sexuel, conduire dangereusement, faire des crises de boulimie,
+      ou faire des dépenses excessives).
+   •  Un sen=ment chronique de vide et d’ennui.
+   •  Une peur d’être abandonné(e) par votre entourage et une grande
+   •   sensibilité́ à la percep=on d’une sépara=on ou d’un rejet.
+   •  Des rela=ons instables avec une alternance entre l’idéalisa=on et la dévalorisa=on des
+       personnes.
+   •  Une image de vous qui change souvent. Cela peut aussi être vos valeurs, vos projets ou
+       vos fréquenta=ons qui changent souvent.
+   •  Des épisodes limités dans  le temps d’idées de persécu=on ou de symptômes
+       dissocia=fs (avec par exemple l’impression de ne plus être vous-même ou de ne plus
+       être rée(le)). Ces épisodes sur- viennent principalement dans des moments de stress.
+   •  Pour poser le diagnos=c, ces critères doivent être présents de façon durable et depuis
+        le début de l’âge adulte.
+   •  Le diagnos=c doit être posé par un professionnel de santé.
+
+QUELLE  EST L’EVOLUTION DU TROUBLE DE LA PERSONNALITÉ
+BORDERLINE ?
+Des études évaluent des personnes qui sont en psychothérapie sur plusieurs années. Elles
+retrouvent qu’après quelques années :
+
+   •  un nombre important de symptômes diminuent avec le temps et la grande majorité́
+      des personnes n’ont plus le nombre suﬃsant de critères pour déﬁnir le trouble ;
+   •  un nombre important de personnes ont un bon fonc=onnement professionnel et
+        social.
+
+Il existe un risque de suicide. La gravité du trouble est diﬀérente en fonc=on des personnes.
+Certaines personnes ont des symptômes très sévères, une vie très instable sur le plan
+rela=onnel et professionnel, et sont très souvent hospitalisées. D’autres personnes ont une vie
+rela=vement stable. D’autres personnes se situent entre ces deux extrêmes.
+
+Le mot borderline veut dire « à la limite ».  Il a été u=lisé car le trouble était, à l’origine,
+considéré́ comme « à la limite » entre la névrose et la psychose. On sait maintenant que c’est
+une maladie clairement déﬁnie. Vous entendrez aussi parler d’état limite.
+
+
+C’est un trouble fréquent qui touche 1 à 2 % de la popula=on. Le diagnos=c est plus souvent
+fait chez les femmes.
+Beaucoup de personnes souﬀrant d’un trouble de la personnalité́ borderline ont, à un moment
+de leur vie, une maladie psychique associée (comme un trouble dépressif, un trouble bipolaire,
+un trouble anxieux, un état de stress post-trauma=que, des troubles du comportement
+alimentaire, une dépendance à  l’alcool ou à des drogues, ou un autre trouble de  la
+personnalité́).
+
+Les causes ne sont pas bien connues.
+
+Le trouble serait le résultat de la combinaison de facteurs qui s’addi=onnent pour favoriser le
+trouble :
+
+   •  une  prédisposi=on géné=que  et des  facteurs  biologiques   : on  retrouve une
+      augmenta=on de la réac=vité́ de l’amygdale (une zone du cerveau impliquée dans les
+      émo=ons) et des modiﬁca=ons au niveau des neurotransmeMeurs cérébraux.
+   •  des évènements de vie diﬃciles ou des évènements trauma=sants (qui sont diﬀérents
+       d’une personne à l’autre avec par exemple : de la maltraitance physique ou sexuelle,
+      des négligences, la perte d’un parent dans l’enfance).
+
+4 Evalua,on du risque suicidaire
+
+Pour évaluer le risque suicidaire, on u=lise le RUD : Risque Urgence Dangerosité , il permet de
+déterminer si le risque est faible , moyen ou élevé et l’orienta=on à donner à la prise en charge.
+
+
+Risque : ATCD ( passages à l’acte  , maladie mentale  , maladie chronique…), tempérament
+impulsif , rigidité, violences , structures rela=onnelles , addic=ons , ATCD familiaux (suicides,
+maladies mentales , addic=ons), situa=on sociale , isolement …
+
+Urgence :
+
+   •   Probabilité et de l’imminence d’un passage à l’acte Moment du passage à l’acte déterminé
+       Envisage de meMre son plan à exécu=on très bientôt
+   •   Faible : pense au suicide, pas de scénario précis, simple ﬂashs
+   •  Moyen : scénario envisagé, mais reporté
+   •   Élevé : planiﬁca=on claire, passage à l’acte prévu pour les jours à venir
+   •  Dangerosité : recherche du niveau d’élabora=on du scénario, niveau de  létalité,
+      moyens à  disposi=on, niveau  d’impulsivité, niveau de souﬀrance, étayage de
+       l’entourage
+
+
+5 Conduites et principes de base
+
+La diﬃculté de la psychiatrie est qu’il n’y a pas de protocole établi ou de conduite à tenir stricte.
+Il y a autant de manifesta=ons de maladie qu’il y a de malades.
+
+
+On re=ent dans les grandes lignes quelques principes de PEC :
+
+Toujours faire ce qu’on dit et dire ce qu’on fait / demander le consentement du pa=ent
+
+Poser des ques=ons directes sans craindre les mots : « vous avez envie de mourir ? » (Dire
+ceMe phrase ne fera pas passer le pa=ent à l’acte mais au contraire lèvera le tabou de la
+discussion)
+
+Ne pas faire de fausses promesses
+
+Ne pas forcer le lien (ne pas hésiter à passer la main)
+
+Observer les changements de comportements
+
+Écouter ac=vement le pa=ent sans adhérer pour autant au délire : « je comprends que ce que
+vous voyez ou entendez puisse vous angoisser »
+
+Avoir une a•tude calme et posée, une voix calme et posée
+
+Face à une personne agitée ne pas hésiter à décrire ce que l’on voit pour apaiser la situa=on :
+« je vois que vous faites les cents pas en permanence, ce n’est pas simple pour vous parler,
+peut-on s’assoir pour discuter ? »
+
+Négocia=on ferme avec choix psychiatrique : « vous allez prendre un TTT, vous le souhaitez
+par la bouche ou je vous fais une injec=on ? »
+
+           Pharmacologie
+
+
+La pharmacocinéBque, décrite parfois comme l'ac=on de l'organisme sur un médicament, se
+réfère au devenir du médicament, depuis son entrée jusqu'à sa sor=e de l'organisme,
+l'évolu=on en fonc=on du temps de son absorp=on, sa biodisponibilité, sa distribu=on, son
+métabolisme, et son excré=on
+
+
+La biodisponibilité (F) d’un médicament est déﬁnie comme la frac=on de la dose administrée
+ou du principe ac=f libéré par la forme pharmaceu=que qui parvient sous forme inchangée
+dans la circula=on sanguine systémique et la vitesse à laquelle se réalise ce processus. Elle
+pourra être modiﬁée par des facteurs aﬀectant l’absorp=on diges=ve ou l’eﬀet de premier
+passage hépa=que.
+
+
+La demi-vie d'élimina=on (t1/2) est déﬁnie comme le temps nécessaire à la diminu=on de 50%
+de  la concentra=on plasma=que.  C'est un indicateur de  la durée de persistance du
+médicament dans l’organisme ; elle pourra être aﬀectée par des modiﬁca=ons de clairance ou
+de volume de distribu=on.
+
+Clonazépam / RivotrilÒ                Diazépam / ValiumÒ           Midazolam / HypnovelÒ
+     Classe                                                      Benzodiazépine
+   Indica=on                          Hypno=que / Amnésiant / Séda=f / An=convulsivant / Myorelaxant
+   Élimina=on       Rénale                                  Rénale, dégrada=on hépa=que           Rénale
+    ½ vie         20 à 60 h                           30 à 40 h (adulte)                     90 min à 180 min
+                                                    14 à 20 h (enfant)
+  Délai d’ac=on      Immédiat (intra veineux)                  IR : 10min                                 IV : 3min
+                                             PO : 4h                           IM : 20 à 60 min
+                                                                 IV : 30 à 60 min
+ Durée d’ac=on     3h                                   10-30 min pour la narcose               10-20 min pour la narcose
+                                                    1 à 3h pour la séda=on                 1 à 2h pour la séda=on
+Contre-indica=on                                          •  Insuﬃsance respiratoire sévère.
+                                                 •  Insuﬃsance hépa=que sévère, aigüe ou chronique,
+                                                        •  Syndrome des apnées du sommeil.
+                                                              •  Allaitement maternel
+                                                       •   Hypersensibilité aux benzodiazépine
+  Présenta=on      Ampoule de 1 mg/1mL livrée avec une  Ampoule  solu=on  injectable  de  10  Ampoules de
+                  ampoule de solvant (1 mL d’eau pour  mg/2mL.                            5 mg/5mL
+                   prépara=on injectable)
+
+      Respi                                    Dépression respiratoire, hypersécré=on bronchique, apnée
+Cardio-vasculaire          Tachycardie / Arythmie / Hypotension artérielle / Bradycardie / Insuﬃsance cardiaque / Thrombophlébite
+     SNC           Somnolence / Amnésie rétrograde / trouble de l’élocu=on / trouble de la vigilance
+  Autres eﬀets                                 Faiblesse musculaire, nausée, cons=pa=on, incon=nence urinaire
+    An=dote                                                     Flumazénil (Anexate®)
+
+MorphineÒ                   OramorphÒ                 Chlorhydrate de KétamineÒ
+     Classe                          Opiacé agoniste récepteur mù (µ)pur                             An=- NMDA
+   Indica=on                          Ges=on de la douleur sévère                               Brûlé, état de choc, antalgie
+   Élimina=on                                      Rénale                                              Rénale
+    ½ vie                     2 à 3H                          2 à 3H                         3H
+  Délai d’ac=on            15min (PIC à 30min)               15min (PIC à 20 min)                    15 à 60s
+ Durée d’ac=on                 4H                          4H                          5 à 10 min
+Contre-indica=on                      InsuDisance respiratoire décompensée                              Epilepsie,    HTIC,     lésion
+                            InsuDisance hépatocellulaire sévère (avec encéphalopathie)                   occulaire,        glaucome,
+                            Traumatisme crânien, hypertension intracrânienne, épilepsie non           coronaropathie,  HTA   (RA,
+                                 contrôlée, association buprénorphine, nalbuphine, pentazocine            HTAP),  femme   enceinte,
+                                                                                                      éclampsie,   troubles    psy,
+                                                                                                  toxicomanie
+  Présenta=on           Ampoules de 10 mg/1mL          Présentation Solution buvable 20          Ampoule 50mg/5ml
+                                                            mg/ml
+
+      Respi            Dépresseur respiratoire, bradypnée avec volume inspiratoire important     Bronchodilatateur, conserva=on des
+                                                                                              réﬂexes de toux et de déglu==on
+Cardio-vasculaire                              Bradycardie, Hypotension                        Chronotrope +, augmenta=on PA de
+                                                                                    30%, augmenta=on débit cardiaque
+     SNC                     Analgésie, Somnolence, Euphorie, angoisse, hallucina=on             Eﬀets dissocia=f, hypersécré=on
+                                                                                                                            salivaire, épileptogène
+  Autres eﬀets             Nausée, vomissement, prurit, céphalée, cons=pa=on, myosis           Augmenta=on Pression Intra-
+                                                                                                             oculaire, hypertonie musculaire
+    An=dote             Naloxone (Narcan Ò) 0,1mg soit 2ml toute les 5min concentra=on
+                                    0,05mg/ml (1Amp dans 7ml NaCl)
+
+Flumazénil / AnexateÒ              Naloxone / NarcanÒ
+     Classe              Antagoniste benzodiazépine              Antagoniste Opiacé
+   Indica=on            Surdosage benzodiazépine               Surdosage opiacé
+   Élimina=on                     Rénale                             Rénale
+    ½ vie
+  Délai d’ac=on             1 à 3 min (pic 5min)                    1 à 2 min
+ Durée d’ac=on                 30 min                        20 à 30 min
+Contre-indica=on                    Hypersensibilité                       Hypersensibilité
+  Présenta=on            Ampoule 1mg/10ml               Ampoule 0,4mg/1ml
+      Respi
+Cardio-vasculaire
+     SNC
+  Autres eﬀets
+    An=dote
+
+Bétaméthasone / CélesteneÒ        Méthylprednisolone / SolumedrolÒ      Kétoprofène / ProfenidÒ
+     Classe               Glucocor+coïde, an+ inﬂammatoire        Cor+coïde, an+-inﬂammatoire stéroïdien       An+ inﬂammatoire non
+                                          stéroïdien                                                                              stéroïdien
+   Indica=on            Anti-inﬂammatoire, dyspnée laryngée        Choc anaphylac+que, œdème laryngé,        Douleur de type spas+que
+                                                                                     laryngite chez l’enfant                Douleur rhuma+smale
+   Élimina=on                        Rénale                          Hépa+que et rénale                         Rénale
+    ½ vie                        5H                                  3h30                            1 à 2 H
+  Délai d’ac=on                 Quelques minutes                          30 min à 2H                         30 min
+ Durée d’ac=on                     Jusqu’à 7 jours                             4 à 6H                             4 H
+Contre-indica=on                        Hypersensibilité                   Maladie virale en évolu+on, sepsis     Allergie aux AINS ou à l’aspirine
+                                                                 non contrôlé et non traité          Ulcère gastroduodénal en
+                                                                                                                            évolution, femme enceinte,
+                                                                                                           asthme,enfant de moins de 15
+                                                                                                               ans
+  Présenta=on               Ampoule de 4 mg/1mL.                 Lyophilisat à recons+tuer 120mg/2ml       Flacon de poudre à diluer de
+                       Flacon de 30 mL contenant 15 mg (0,05%,                                                 100 mg.
+                                    soit 1mL=0,5mg=40gouttes)
+      Respi                                                                                                            Crise d’asthme, bronchospasme
+Cardio-vasculaire                                     Troubles du rythme cardiaque, HTA, insuﬃsance cardiaque
+     SNC                    Troubles neuropsychiques.             Céphalée, amnésie, convulsions (rare)          Céphalée, somnolence,
+                                   Troubles oculaires                                                              confusion, paresthésie (rare)
+  Autres eﬀets                    Troubles digestifs.                  Troubles diges+fs (ulcère, perfora+on         Troubles diges+fs (ulcère,
+                                    Troubles cutanés                             diges+ve…)                     perfora+on diges+ve…)
+    An=dote
+
+Epinéphrine / AdrénalineÒ                Nitroglycérine / NaBsprayÒ          Dinitrate d’isosorbine
+                                                                                                  RisordanÒ
+     Classe                     Sympathomimétique                                             Dérivé nitré
+   Indica=on        ACR, tous les états de choc et collapsus de gravité   Insuﬃsance cardiaque aiguë, crise angineuse, œdème aigue pulmonaire,
+                                 majeure, asthme aigu grave                              syndrome coronarien aigue
+   Élimina=on                           Rénale                                                   Rénale
+    ½ vie                          2 à 3 min                                 5 min                          65 min
+  Délai d’ac=on                          30s                                       30s                              30s
+ Durée d’ac=on                       5 min                                10 à 30 min                      30 à 60 min
+Contre-indica=on    Aucune contre-indication en situation de détresse         Hypersensibilité aux dérivés nitrés, hypertension intracrânienne,
+                                                    vitale                                   hypotension artérielle, collapsus, hypovolémie
+  Présenta=on                Ampoules de 5 mg/5mL              Spray - 0,3 mg par dose (existe également   Solution injectable, ampoules
+                             Ampoules de 1 mg/1mL                      à 0,15 mg par dose)             de 10 mg/10mL (1mg/mL)
+      Respi                  Bronchodilatateur dose dépendante
+Cardio-vasculaire     Chronotrope/bathmotrope/inotrope/dromotrope                 Hypotension, syncope, bouﬀée de chaleur
+                                  dose dépendante
+     SNC                   Céphalée, hémorragie cérébrale                                      Céphalée
+  Autres eﬀets                                                                Érythème cutané, nausée, vomissement
+    An=dote
+
+Acétylsalicylate de lysine / AspégicÒ            Ticagrélor / BriliqueÒ            Héparine non fracBonnée
+     Classe            An+ inﬂammatoire, an+-agrégant              An+-agrégant plaquedaire                   An+coagulant
+                                plaquedaire, antalgique
+   Indica=on            Traitement de courte durée pour les          Prévention des événements athéro-          Prévention et traitement des
+                           douleurs intenses, traitement des        thrombotiques chez les adultes ayant un         complications thrombo-
+                      rhumatismes inflammatoires, traitement           syndrome coronarien aigu           emboliques, syndrome coronarien
+                        symptomatique de la fièvre lorsque                                                              aigu, embolie pulmonaire
+                          l’administration orale n’est pas réalisable
+                  SCA ST+ et non ST+ (effet antiagrégant
+                                         plaquettaire).
+   Élimina=on                        Rénale                             Hépa+que                             Rénale
+    ½ vie                        3 à 9H                                 7 H                             90 min
+  Délai d’ac=on                    10 min                               30 min                         Quelques minutes
+ Durée d’ac=on                    4 à 6 H                               2 à 8H                           4H
+Contre-indica=on                          Allergie.                     Hypersensibilité, Saignement pathologique      Hypersensibilité à l’héparine.
+                       Dernier trimestre de la grossesse sauf rares      en cours, antécédent d’hémorragie                 Hémorragie.
+                         indications cardiologiques et obstétricales.                 intracrânienne                 Antécédents de thrombopénie
+                               Ulcère gastro-duodénal.                                                            induite par l’héparine de type 1 ou 2
+                         Tout syndrome hémorragique acquis ou
+                                        congénital
+  Présenta=on       Flacon de poudre à 500 mg ou 1 g avec une          Comprimé dosé à 90mg            Ampoules de 5 000 UI/1mL et
+                     ampoule de solvant de 5mL d’eau pour                                            ampoules de 25 000 UI/5mL
+                                  préparation injectable
+      Respi              Bronchospasme, asthme, œdème        Dyspnée (très fréquent), hémorragie du       Asthme, tachypnée, cyanose
+                           pulmonaire non cardiogénique                     tractus respiratoire
+Cardio-vasculaire                      Vascularite                           Hypotension, syncope
+     SNC              Céphalée, hémorragie intracrânienne        Céphalée, hémorragie intracrânienne       Hématome spinal (très rare)
+  Autres eﬀets          Hémorragie, ecchymose, perfora+on      Hémorragie, ecchymose, nausée, diarrhée      Hémorragie, thrombopénie
+                                      diges+ve
+    An=dote                                                                                                     Sulfate de protamine
+
+Sulfate de Salbutamol / VentolineÒ    Bromure d’ipratropium / AtroventÒ           MEOPA
+     Classe                     Béta 2 mimé+que               An+cholinergique (parasympatholy+que)       Halogéné, gaz d’anesthésie
+   Indica=on        Asthme aigue grave ou poussée de BPCO    Asthme aigu et grave, poussée de BPCO       Tout soin source de douleur
+   Élimina=on                        Rénale                                   Rénale                            Pulmonaire
+    ½ vie                           2,7 à 5,5 H                               2 H                              3 min
+  Délai d’ac=on                 Quelques minutes                           3 min                             3 min
+ Durée d’ac=on                    4 à 6 H                               4 à 6 H                   10 min après arrêt inhala+on
+Contre-indica=on                   Hypersensibilité                              Hypersensibilité                 Pneumothorax, accident de
+                                                                                                      plongée < 24H, chirurgie oculaire,
+                                                                                                                        état de choc nécessitant
+                                                                                                                         l’adjonction d’O2, occlusion,
+                                                                                                                       distension abdominale
+  Présenta=on       Solu+on pour inhala+on 2,5 mg/2,5mL (1  Adulte : unidoses de 0,5 mg/2mL              Obus 5L pression 170 bars
+                  mg/mL)                                   Enfant : unidoses de 0,25 mg/1mL
+
+      Respi          Œdème pulmonaire (peu fréquent)               Bronchospasme, toux                 Dépression respiratoire
+Cardio-vasculaire         Tachycardie, ischémie myocardique,          Tachycardie, ﬁbrilla+on, palpita+on
+                           palpita+on, dysfonc+on diastolique
+     SNC                Tremblement (très fréquent)                       Céphalée                  Somnolence, séda+on excessive,
+                                                                                                                        convulsion, céphalée
+  Autres eﬀets            Augmenta+on de la glycémie         Projec+on oculaire : mydriase, aggrava+on  Ne pas exposer à une température
+                                                                        possible d’un glaucome à angle fermé                inférieure à 0°C
+    An=dote
+
+Ondansétron / ZophrenÒ          Acétaminophène / ParacétamolÒ                 Exacyl
+     Classe             Antagoniste des récepteurs 5-HT3 à la         Antalgique Niveau 1, an+pyré+que           An+ ﬁbrinoly+que
+                                      sérotonine
+   Indica=on          Prévention des nausées et vomissement           Douleur légère à modérée             Traumatologie hémorragique
+                                   post opératoire                                                       uniquement la 1ère heure
+                                                                                                                Accident hémorragique
+   Élimina=on                  Rénale et diges+ve                             Rénale                               Rénale
+    ½ vie                        3 à 6 H                               1 à 4 H                             3 H
+  Délai d’ac=on                    15 min                              5 à 15 min                       Quelques minutes
+ Durée d’ac=on                     12 H                                4 à 6 H                            4 à 6 H
+Contre-indica=on                   Hypersensibilité                       Insuffisance hépatocellulaire,             Hypersensibilité, hémorragie
+                                                                                     hypersensibilité                       digestive haute (varice
+                                                                                                         œsophagienne)
+  Présenta=on          Ampoules de 4 mg/2mL (2 mg/mL)       Solution pour perfusion intraveineuse à 10         Ampoule 500mg/5ml
+                                                  mg/mL
+      Respi                                                        Bronchospasme (rare)
+Cardio-vasculaire        Bouﬀée de chaleur, bradycardie,                  Malaise, hypotension                  Hypotension, malaise,
+                                   hypotension                                                                thrombophlébite
+     SNC              Céphalée, syndrome extra pyramidal,        Somnolence, tremblement, céphalée                Convulsion
+                            syndrome du QT long
+  Autres eﬀets                     Hoquet                             Dose toxique
+                                                                              Adulte 7,5G
+                                                                             Enfant 140mg/kg
+    An=dote                                        N Acétylcystéine
+
+Amiodarone / CordaroneÒ
+     Classe                  An+ arythmique
+   Indica=on        Trouble du rythme, fibrillation ventriculaire
+   Élimina=on
+    ½ vie                     20 à 100 jours
+  Délai d’ac=on
+ Durée d’ac=on
+Contre-indica=on          Hypersensibilité, bradycardie, BAV
+  Présenta=on              Ampoule 150mg / 3ml
+      Respi            Bronchospasme, détresse respiratoire
+                                        aiguë
+Cardio-vasculaire              Bradycardie, hypotension
+     SNC             Hypertension intracrânienne, céphalée
+  Autres eﬀets
+    An=dote
+
+Bibliographie
+
+
+(s.d.). Récupéré sur lexi patho, site des pathologies médiccales.
+
+Anetshésie & Réanima=on volume7 issue 4. (juin 2021). 270-278.
+
+CLUD, h. d. (2016). ﬁche de bon usage et recommanda3on buvable CLUD 49. toulouse.
+
+Daniel Milhomme, D. B. (2017). la capnographie Ou3l de surveillance clinique de l’état
+respiratoire (Vol. 14). perspec=ve inﬁrmière .
+
+le, j. (s.d.). revue générale de la pharmacologie.
+
+McKinley, M. V. (2014). Le système respiratoire, anatomie et physiologie une approche intégré.
+montréal: Chenelière Éduca=on.
+
+McKinley, M. V. (2014). Les liquides, les électrolytes et l’équilibre acidobasique Anatomie et
+physiologie, une approche intégré. Chenelière Éduca=on.
+
+médicale, s. d. (s.d.).
+
+Mickael Perchoc, C. g. (2023, aout). cours acido basique. Récupéré sur inﬁrmier.com.
+
+Nahon, m. (2008). ACSOS chapitre 29 ﬁche comprendre. collège des enseignants de medecin
+intensive réanima=on.
+
+O Mimoz, P.  I. (1997). conférence d'actualisa3on 1997 p 587-98 le syndrome d'embolie
+graisseuse, service d'anesthésie-réanima3on chirugicale, hôpital de Bicêtre. bicêtre.
+
+Ortega, R. C. (2012). « Monitoring ven3la3on with capnography n°19 (Vol. vol 367 ). new
+england of journal.
+
+Ozenne,  J. C. (2012). physiologie et technique de la capnographie. la revue des samu
+médecines d'urgence 2012.
+
+Pharma D, M. B.-I. (2022). Skaggs School of Pharmacy and Pharmaceu3cal Sciences. Université
+of Califonia San Diego.
+
+Picquard, L. (2022, mai 24). l'hémostase une incroyable mosaïque de réac3on ordonnée.
+Récupéré sur actusoin.
+
+Piquard, L. (2019, mai). L’hémostase, une incroyable mosaïque de réac3ons ordonnées !
+Récupéré sur actusoin.
+
+Procter, L. D. (2022). MD. Viriginia, Commonweatlth University School of medecine.
+
+Romain Jouﬀroy, I. P. (2017, janvier 7). Récupéré sur urgence online SMUR Necker .
+
+soluté balancés et non balancés: ce que l'anesthésiste réanimateur doit savoir. (s.d.).
+
+sylvain. (s.d.).
+
+Tortora, G. e. (2007). Principes d’anatomie et de physiologie. Saint Laurent: Édi=ons du
+Renouveau pédagogique.
+
+Vigier, S. (2022). Dessin anatomique du squele^e humain et détail d'un os long. Récupéré sur
+Reserahgate.
+
+Keller, G (2011). Anatomie du cœur et des vaisseaux, cours école IADE HCL, Hôpital
+cardiologique
+
+Association pour le Développement de la Cardiologie à Douarnenez, Kalon Le journal de l’
+A.DE.CA.D. N° 88 Septembre 2020, J-F. HOUËL
+
+
+ Sources psychiatrie : www.camh.ca www.ﬁches-ide.fr www.who.int www.chu-toulouse.fr

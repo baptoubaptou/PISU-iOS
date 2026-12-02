@@ -1,0 +1,2818 @@
+{
+  "vvp|adult": {
+    "drugs": [
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      }
+    ],
+    "note": "VVP de sécurité. Chez l’enfant : un seul essai ; après échec, anticipation par patch EMLA sur le dos des deux mains (source).",
+    "links": [],
+    "sourcePages": [
+      17
+    ],
+    "sourceLevel": 3
+  },
+  "racs|adult": {
+    "drugs": [],
+    "note": "Aucune posologie chiffrée propre à cette fiche. Se reporter aux protocoles associés selon le contexte : aucun médicament ACR n’est reconduit automatiquement.",
+    "links": [
+      "hemorragique",
+      "thoracique"
+    ],
+    "sourcePages": [
+      22
+    ],
+    "sourceLevel": 3
+  },
+  "respiratoire|adult": {
+    "drugs": [
+      {
+        "id": "ipratropium",
+        "title": "Ipratropium",
+        "rules": [
+          {
+            "label": "Aérosol",
+            "kind": "fixed",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "Inhalation"
+          }
+        ]
+      },
+      {
+        "id": "salbutamol",
+        "title": "Salbutamol",
+        "rules": [
+          {
+            "label": "Aérosol",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "Inhalation"
+          }
+        ],
+        "note": "Renouveler uniquement le salbutamol selon la branche et l’évolution ; maximum 3 aérosols au total."
+      },
+      {
+        "id": "methylprednisolone",
+        "title": "Méthylprednisolone",
+        "rules": [
+          {
+            "label": "Branche corticoïde IV",
+            "kind": "perkg",
+            "value": 1,
+            "unit": "mg",
+            "cap": 120,
+            "route": "IVDL",
+            "concentration": 10
+          }
+        ],
+        "note": "Préparation source : 120 mg dans 12 mL de NaCl 0,9 %, soit 10 mg/mL."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          },
+          {
+            "label": "Branche sans asthme avec expectorations mousseuses · très lent",
+            "kind": "fixed",
+            "value": 100,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      },
+      {
+        "id": "isosorbide",
+        "title": "Dinitrate d’isosorbide · Risordan",
+        "rules": [
+          {
+            "label": "Branche expectorations mousseuses · PAS > 110 mmHg · toutes les 5 min",
+            "value": 3,
+            "kind": "fixed",
+            "unit": "mg",
+            "route": "IVD"
+          }
+        ],
+        "cumulativeCap": 10
+      },
+      {
+        "id": "trinitrine",
+        "title": "Trinitrine · Natispray",
+        "rules": [
+          {
+            "label": "Échec VVP · PAS > 110 mmHg · 1 bouffée",
+            "value": 0.3,
+            "kind": "fixed",
+            "unit": "mg",
+            "route": "Sublinguale"
+          }
+        ]
+      }
+    ],
+    "note": "Asthme traité / sifflements : vérifier les critères et la branche du PDF. Chez l’adulte, la branche sans asthme avec expectorations mousseuses indique NaCl 0,9 % 100 mL très lent, ECG et PMU ; ce volume n’est pas à additionner au garde-veine de l’autre branche.",
+    "links": [],
+    "sourcePages": [
+      24,
+      25
+    ],
+    "sourceLevel": 3
+  },
+  "hemorragique|adult": {
+    "drugs": [
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP initiale",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ]
+      },
+      {
+        "id": "isofundine",
+        "title": "Isofundine",
+        "rules": [
+          {
+            "label": "PAS sous objectif · deuxième VVP / renouvellement",
+            "kind": "fixed",
+            "value": 500,
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ],
+        "cumulativeCap": 1500,
+        "note": "Maximum 1,5 L d’Isofundine au total ; renouveler uniquement selon les objectifs hémodynamiques."
+      },
+      {
+        "id": "tranexamique",
+        "title": "Acide tranexamique",
+        "rules": [
+          {
+            "label": "Si indication",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mg",
+            "route": "IVL",
+            "minutes": 10,
+            "dilutionVolume": 100
+          }
+        ],
+        "note": "Adulte : support NaCl 0,9 % 100 mL sur 10 min. "
+      }
+    ],
+    "note": "Renouvellements et objectifs tensionnels : suivre le protocole.",
+    "links": [],
+    "sourcePages": [
+      26,
+      27
+    ],
+    "sourceLevel": 3
+  },
+  "damage-control|adult": {
+    "drugs": [
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP initiale",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ]
+      },
+      {
+        "id": "isofundine",
+        "title": "Isofundine",
+        "rules": [
+          {
+            "label": "PAS sous objectif · deuxième VVP / renouvellement",
+            "kind": "fixed",
+            "value": 500,
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ],
+        "cumulativeCap": 1500,
+        "note": "Maximum 1,5 L d’Isofundine au total ; renouveler uniquement selon les objectifs hémodynamiques."
+      },
+      {
+        "id": "tranexamique",
+        "title": "Acide tranexamique",
+        "rules": [
+          {
+            "label": "Si indication",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mg",
+            "route": "IVL",
+            "minutes": 10,
+            "dilutionVolume": 100
+          }
+        ],
+        "note": "Adulte : support NaCl 0,9 % 100 mL sur 10 min. "
+      },
+      {
+        "id": "morphine",
+        "title": "Morphine · garrot",
+        "rules": [
+          {
+            "label": "Si pose de garrot",
+            "kind": "fixed",
+            "value": 10,
+            "unit": "mg",
+            "route": "SC"
+          }
+        ]
+      }
+    ],
+    "note": "Maîtriser l’hémorragie et suivre les objectifs tensionnels. Les cartes décrivent des situations successives ou alternatives, pas une administration simultanée. La page damage control porte « niveau 1-2 » : ne pas étendre les habilitations depuis cette calculette.",
+    "links": [],
+    "sourcePages": [
+      28,
+      29
+    ],
+    "sourceLevel": 3
+  },
+  "anaphylactique|adult": {
+    "drugs": [
+      {
+        "id": "adrenaline",
+        "title": "Adrénaline",
+        "rules": [
+          {
+            "label": "A ou B / C critique",
+            "kind": "perkg",
+            "value": 0.01,
+            "unit": "mg",
+            "cap": 0.5,
+            "route": "IM",
+            "note": "Renouvelable une seule fois à 10 min si les critères persistent. Inclure les injections SP/ASUP : maximum deux au total."
+          },
+          {
+            "label": "Dégradation respiratoire · après PMU",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "Aérosol",
+            "note": "5 mg dans 10 mL sur 15 min."
+          }
+        ],
+        "note": "Les voies IM et aérosol répondent à des branches différentes ; ne pas intervertir les préparations. Réinjection IM sous conditions de PAS/FC et/ou DRA précisées dans le PDF."
+      },
+      {
+        "id": "ipratropium",
+        "title": "Ipratropium",
+        "rules": [
+          {
+            "label": "Aérosol",
+            "kind": "fixed",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "Inhalation"
+          }
+        ]
+      },
+      {
+        "id": "salbutamol",
+        "title": "Salbutamol",
+        "rules": [
+          {
+            "label": "Aérosol",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "Inhalation"
+          }
+        ],
+        "note": "Renouveler uniquement le salbutamol selon la branche et l’évolution ; maximum 3 aérosols au total."
+      },
+      {
+        "id": "methylprednisolone",
+        "title": "Méthylprednisolone",
+        "rules": [
+          {
+            "label": "Branche corticoïde IV",
+            "kind": "perkg",
+            "value": 1,
+            "unit": "mg",
+            "cap": 120,
+            "route": "IVDL",
+            "concentration": 10
+          }
+        ],
+        "note": "Préparation source : 120 mg dans 12 mL de NaCl 0,9 %, soit 10 mg/mL."
+      },
+      {
+        "id": "prednisone",
+        "title": "Solupred",
+        "rules": [
+          {
+            "label": "E critique · PO",
+            "kind": "perkg",
+            "value": 1,
+            "unit": "mg",
+            "cap": 120,
+            "route": "PO"
+          }
+        ]
+      },
+      {
+        "id": "cetirizine",
+        "title": "Cétirizine",
+        "rules": [
+          {
+            "label": "E critique · PO",
+            "kind": "fixed",
+            "value": 10,
+            "unit": "mg",
+            "route": "PO",
+            "note": "1 comprimé."
+          }
+        ]
+      },
+      {
+        "id": "dexchlorpheniramine",
+        "title": "Dexchlorphéniramine · Polaramine",
+        "rules": [
+          {
+            "label": "Branche IV · pas d’antihistaminique déjà donné",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "IVDL",
+            "concentration": 5,
+            "note": "1 ampoule de 1 mL selon le document."
+          }
+        ]
+      },
+      {
+        "id": "isofundine",
+        "title": "Isofundine",
+        "rules": [
+          {
+            "label": "C critique · objectifs PAS selon contexte",
+            "kind": "fixed",
+            "value": 500,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ],
+        "note": "Débit à adapter aux objectifs du protocole ; aucun débit chiffré déduit."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      }
+    ],
+    "note": "Corticoïde PO ou IV et antihistaminique : respecter les alternatives et les traitements déjà donnés. Adrénaline aérosol uniquement dans la branche après PMU ; aucune PMU déduite automatiquement.",
+    "links": [],
+    "sourcePages": [
+      30,
+      31
+    ],
+    "sourceLevel": 3
+  },
+  "purpura|adult": {
+    "drugs": [
+      {
+        "id": "ceftriaxone",
+        "title": "Ceftriaxone",
+        "rules": [
+          {
+            "label": "VVp disponible",
+            "kind": "perkg",
+            "value": 100,
+            "unit": "mg",
+            "cap": 2000,
+            "route": "IVL",
+            "dilutionVolume": 100
+          },
+          {
+            "label": "Échec VVP · kit SDMIS",
+            "kind": "perkg",
+            "value": 100,
+            "unit": "mg",
+            "cap": 2000,
+            "route": "IM"
+          }
+        ],
+        "note": "IV ou IM : voies alternatives. Concentration du kit et durée IV non chiffrées ici ; ne pas les déduire."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      },
+      {
+        "id": "isofundine",
+        "title": "Isofundine",
+        "rules": [
+          {
+            "label": "C critique · remplissage selon objectifs",
+            "kind": "fixed",
+            "value": 500,
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ]
+      }
+    ],
+    "note": "PMU par le médecin régulateur indiquée dans la branche du protocole.",
+    "links": [],
+    "sourcePages": [
+      32,
+      33
+    ],
+    "sourceLevel": 3
+  },
+  "conscience|adult": {
+    "drugs": [
+      {
+        "id": "paracetamol",
+        "title": "Paracétamol",
+        "rules": [
+          {
+            "label": "Température > 38,5 °C · voie orale",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mg",
+            "route": "PO"
+          },
+          {
+            "label": "Température > 38,5 °C · VVP disponible",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mg",
+            "route": "IV",
+            "minutes": 10
+          }
+        ],
+        "note": "Interdit dans un contexte de coup de chaleur."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "Branche glycémie HI",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mL",
+            "minutes": 60,
+            "flow": true
+          }
+        ]
+      }
+    ],
+    "note": "Les autres causes renvoient aux protocoles associés : aucune administration automatique sur le seul trouble de conscience.",
+    "links": [
+      "hypoglycemie",
+      "convulsions",
+      "opioides",
+      "fumees",
+      "agitation"
+    ],
+    "sourcePages": [
+      35
+    ],
+    "sourceLevel": 3
+  },
+  "fumees|adult": {
+    "drugs": [
+      {
+        "id": "ipratropium",
+        "title": "Ipratropium",
+        "rules": [
+          {
+            "label": "Aérosol",
+            "kind": "fixed",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "Inhalation"
+          }
+        ]
+      },
+      {
+        "id": "salbutamol",
+        "title": "Salbutamol",
+        "rules": [
+          {
+            "label": "Aérosol",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "Inhalation"
+          }
+        ],
+        "note": "Renouveler uniquement le salbutamol selon la branche et l’évolution ; maximum 3 aérosols au total."
+      },
+      {
+        "id": "methylprednisolone",
+        "title": "Méthylprednisolone",
+        "rules": [
+          {
+            "label": "Branche corticoïde IV",
+            "kind": "perkg",
+            "value": 1,
+            "unit": "mg",
+            "cap": 120,
+            "route": "IVDL",
+            "concentration": 10
+          }
+        ],
+        "note": "Préparation source : 120 mg dans 12 mL de NaCl 0,9 %, soit 10 mg/mL."
+      },
+      {
+        "id": "hydroxocobalamine",
+        "title": "Hydroxocobalamine · Cyanokit",
+        "rules": [
+          {
+            "label": "D critique / DCA sans autre étiologie · si disponible",
+            "kind": "fixed",
+            "value": 5000,
+            "unit": "mg",
+            "route": "IVL",
+            "minutes": 15
+          }
+        ],
+        "note": "Renouvelable une fois si besoin. Concentration de référence de la fiche pharmacologique : 5 g/200 mL, soit 25 mg/mL ; confirmer la préparation avant conversion."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      }
+    ],
+    "note": "En cas d’ACR dans les fumées : utiliser la calculette ACR. Son schéma Cyanokit est différent ; ne pas appliquer ici la dose d’ACR.",
+    "links": [
+      "acr"
+    ],
+    "sourcePages": [
+      42,
+      43
+    ],
+    "sourceLevel": 3
+  },
+  "opioides|adult": {
+    "drugs": [
+      {
+        "id": "naloxone",
+        "title": "Naloxone",
+        "rules": [
+          {
+            "label": "Titration · toutes les 2 min",
+            "kind": "fixed",
+            "value": 0.1,
+            "unit": "mg",
+            "route": "IVD",
+            "concentration": 0.05
+          },
+          {
+            "label": "Naloxone nasale · Nyxoïd — Si échec VVP · si non déjà fait par SP",
+            "kind": "text",
+            "value": null,
+            "unit": "mg",
+            "route": "Nasale",
+            "note": "Utilisation selon le dispositif disponible et le protocole ; dose du spray non chiffrée dans cette fiche."
+          }
+        ],
+        "cumulativeCap": 2,
+        "note": "Préparation : 1 ampoule de 1 mL + 7 mL = 0,05 mg/mL. Objectif : réveil et/ou FR > 10. Maximum 2 mg au total."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      }
+    ],
+    "note": "PMU par médecin régulateur indiquée dans ce protocole ; se référer au protocole spécifique après antalgie pour l’exception prévue.",
+    "links": [],
+    "sourcePages": [
+      44,
+      45
+    ],
+    "sourceLevel": 3
+  },
+  "convulsions|adult": {
+    "drugs": [
+      {
+        "id": "clonazepam",
+        "title": "Clonazépam · Rivotril",
+        "rules": [
+          {
+            "label": "Première injection",
+            "kind": "fixed",
+            "value": 1,
+            "unit": "mg",
+            "route": "IVDL",
+            "note": "1 ampoule de 1 mg diluée avec 1 ampoule de solvant ; en 1 à 2 min minimum."
+          },
+          {
+            "label": "Persistance des convulsions à 5 min",
+            "kind": "fixed",
+            "value": 1,
+            "unit": "mg",
+            "route": "IVDL",
+            "note": "Renouveler selon le même schéma ; pas de concentration finale déduite de la mention 1 mg/mL de l’ampoule."
+          }
+        ]
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      },
+      {
+        "id": "midazolam",
+        "title": "Midazolam",
+        "rules": [
+          {
+            "label": "Échec VVP",
+            "value": 10,
+            "kind": "fixed",
+            "unit": "mg",
+            "route": "IM"
+          }
+        ]
+      }
+    ],
+    "note": "Arrêter / réévaluer si B ou D critique selon les critères du protocole. Les renouvellements ne sont pas automatiques.",
+    "links": [],
+    "sourcePages": [
+      46,
+      47
+    ],
+    "sourceLevel": 3
+  },
+  "douleur-non-traumatique|adult": {
+    "drugs": [
+      {
+        "id": "paracetamol",
+        "title": "Paracétamol",
+        "rules": [
+          {
+            "label": "PO · si déglutition possible",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mg",
+            "route": "PO",
+            "note": "Sauf si déjà pris dans les 6 heures précédentes ; minimum 4 h entre deux prises."
+          },
+          {
+            "label": "IV · poids < 50 kg",
+            "kind": "perkg",
+            "value": 15,
+            "unit": "mg",
+            "route": "IVL",
+            "weightLt": 50
+          },
+          {
+            "label": "IV · poids ≥ 50 kg",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mg",
+            "route": "IVL",
+            "weightGte": 50
+          }
+        ],
+        "note": "Ne pas cumuler les voies PO et IV pour une même prise ; vérifier les doses déjà données. IV uniquement si non donné PO / par SP, selon la branche."
+      },
+      {
+        "id": "morphine",
+        "title": "Morphine",
+        "rules": [
+          {
+            "label": "EVA > 60",
+            "kind": "perkg",
+            "value": 0.05,
+            "unit": "mg",
+            "route": "IVDL"
+          }
+        ],
+        "cumulativeCap": 20,
+        "note": "Maximum 20 mg au total. Le reliquat ne peut être calculé qu’après saisie de la quantité déjà administrée."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      },
+      {
+        "id": "phloroglucinol",
+        "title": "Phloroglucinol · Spasfon",
+        "rules": [
+          {
+            "label": "Douleur spastique ou colique",
+            "kind": "fixed",
+            "value": 80,
+            "unit": "mg",
+            "route": "IVL"
+          }
+        ]
+      },
+      {
+        "id": "ketoprofene",
+        "title": "Kétoprofène",
+        "rules": [
+          {
+            "label": "Douleur spastique ou colique · absence de CI",
+            "kind": "perkg",
+            "value": 1,
+            "unit": "mg",
+            "cap": 100,
+            "route": "IVL"
+          }
+        ]
+      }
+    ],
+    "note": "Les voies et paliers antalgiques ne sont pas à additionner automatiquement. Les traitements déjà donnés doivent être pris en compte.",
+    "links": [
+      "opioides"
+    ],
+    "sourcePages": [
+      48,
+      49
+    ],
+    "sourceLevel": 3
+  },
+  "douleur-traumatique|adult": {
+    "drugs": [
+      {
+        "id": "paracetamol",
+        "title": "Paracétamol",
+        "rules": [
+          {
+            "label": "PO · si déglutition possible",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mg",
+            "route": "PO",
+            "note": "Sauf si déjà pris dans les 6 heures précédentes ; minimum 4 h entre deux prises."
+          },
+          {
+            "label": "IV · poids < 50 kg",
+            "kind": "perkg",
+            "value": 15,
+            "unit": "mg",
+            "route": "IVL",
+            "weightLt": 50
+          },
+          {
+            "label": "IV · poids ≥ 50 kg",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mg",
+            "route": "IVL",
+            "weightGte": 50
+          }
+        ],
+        "note": "Ne pas cumuler les voies PO et IV pour une même prise ; vérifier les doses déjà données. IV uniquement si non donné PO / par SP, selon la branche."
+      },
+      {
+        "id": "morphine",
+        "title": "Morphine",
+        "rules": [
+          {
+            "label": "Branche avec plafond total 10 mg",
+            "value": 0.05,
+            "kind": "perkg",
+            "unit": "mg",
+            "route": "IVD",
+            "cumulativeCap": 10
+          },
+          {
+            "label": "Branche associée · EVA > 60 · plafond total 20 mg",
+            "value": 0.05,
+            "kind": "perkg",
+            "unit": "mg",
+            "route": "IVD",
+            "cumulativeCap": 20
+          }
+        ],
+        "note": "Branches alternatives : saisir le cumul réellement administré ; les plafonds 10 et 20 mg ne s’additionnent pas."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      },
+      {
+        "id": "meopa",
+        "title": "MEOPA",
+        "rules": [
+          {
+            "label": "Antalgie selon branche",
+            "kind": "text",
+            "value": null,
+            "unit": "mg",
+            "route": "Inhalation",
+            "note": "Enfant : tout âge selon protocole. Adulte : si Penthrox non donné par SP. Arrêt si inefficace après 10 min, à l’arrêt des gestes, perte de contact ou après 1 h (schéma adulte)."
+          }
+        ]
+      },
+      {
+        "id": "ketamine",
+        "title": "Kétamine",
+        "rules": [
+          {
+            "label": "Brûlure, fracture ou mobilisation complexe · branche avec midazolam",
+            "value": 0.25,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 50,
+            "note": " Voie et conditions : vérifier la branche du PDF."
+          },
+          {
+            "label": "EVA > 30 · branche kétamine seule",
+            "value": 0.25,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 50,
+            "note": " Voie et conditions : vérifier la branche du PDF."
+          }
+        ]
+      },
+      {
+        "id": "midazolam",
+        "title": "Midazolam",
+        "rules": [
+          {
+            "label": "Branche kétamine + midazolam · âge ≤ 60 ans",
+            "value": 0.02,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 2,
+            "ageLte": 720
+          },
+          {
+            "label": "Branche kétamine + midazolam · âge > 60 ans · demi-dose",
+            "value": 0.01,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 1,
+            "ageGt": 720
+          }
+        ],
+        "note": "Surveillance permanente de la fréquence respiratoire ; BAVU et oxygène à proximité immédiate."
+      }
+    ],
+    "note": "Les voies et paliers antalgiques ne sont pas à additionner automatiquement. Les traitements déjà donnés doivent être pris en compte.",
+    "links": [
+      "opioides"
+    ],
+    "sourcePages": [
+      50,
+      51
+    ],
+    "sourceLevel": 3
+  },
+  "brulure|adult": {
+    "drugs": [
+      {
+        "id": "isofundine",
+        "title": "Isofundine",
+        "rules": [
+          {
+            "label": "SB > 10 % · première heure",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mL",
+            "minutes": 60,
+            "flow": true,
+            "scbGt": 10
+          }
+        ]
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "SB ≤ 10 % · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false,
+            "scbLte": 10
+          }
+        ]
+      }
+    ],
+    "note": "Le calcul n’infère pas la gravité. Chez l’enfant, la source écrit « moins de 1 an » et « plus de 1 an » : la borne exacte à 1 an est à faire préciser. Le remplissage C critique dépend de l’hémodynamique.",
+    "links": [
+      "hemorragique",
+      "fumees",
+      "douleur-traumatique"
+    ],
+    "sourcePages": [
+      54,
+      55
+    ],
+    "sourceLevel": 3
+  },
+  "vvp|child": {
+    "drugs": [
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 100,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      },
+      {
+        "id": "emla",
+        "title": "Lidocaïne + prilocaïne · EMLA",
+        "rules": [
+          {
+            "label": "Après échec du seul essai VVP",
+            "kind": "text",
+            "value": null,
+            "unit": "mg",
+            "note": "Patch EMLA sur le dos des deux mains, selon le document."
+          }
+        ]
+      }
+    ],
+    "note": "VVP de sécurité. Chez l’enfant : un seul essai ; après échec, anticipation par patch EMLA sur le dos des deux mains (source).",
+    "links": [],
+    "sourcePages": [
+      17
+    ],
+    "sourceLevel": 3
+  },
+  "racs|child": {
+    "drugs": [],
+    "note": "Aucune posologie chiffrée propre à cette fiche. Se reporter aux protocoles associés selon le contexte : aucun médicament ACR n’est reconduit automatiquement.",
+    "links": [
+      "hemorragique"
+    ],
+    "sourcePages": [
+      66
+    ],
+    "sourceLevel": 3
+  },
+  "respiratoire|child": {
+    "drugs": [
+      {
+        "id": "ipratropium",
+        "title": "Ipratropium",
+        "rules": [
+          {
+            "label": "Poids < 20 kg",
+            "kind": "fixed",
+            "value": 0.25,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightLt": 20
+          },
+          {
+            "label": "Poids ≥ 20 kg",
+            "kind": "fixed",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightGte": 20
+          }
+        ]
+      },
+      {
+        "id": "salbutamol",
+        "title": "Salbutamol",
+        "rules": [
+          {
+            "label": "Poids < 20 kg",
+            "kind": "fixed",
+            "value": 2.5,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightLt": 20
+          },
+          {
+            "label": "Poids ≥ 20 kg",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightGte": 20
+          }
+        ],
+        "note": "Renouveler uniquement le salbutamol selon la branche et l’évolution ; maximum 3 aérosols au total."
+      },
+      {
+        "id": "betamethasone",
+        "title": "Bétaméthasone · Célestène",
+        "rules": [
+          {
+            "label": "Poids ≤ 10 kg · PO",
+            "kind": "perkg",
+            "value": 0.4,
+            "unit": "mg",
+            "route": "PO",
+            "weightLte": 10,
+            "formula": "2 mg / 5 kg"
+          }
+        ],
+        "note": "Comprimés : aucune fraction pratique ni présentation ajoutée au calcul."
+      },
+      {
+        "id": "prednisone",
+        "title": "Solupred",
+        "rules": [
+          {
+            "label": "Poids > 10 kg · PO",
+            "kind": "perkg",
+            "value": 2,
+            "unit": "mg",
+            "route": "PO",
+            "weightGt": 10,
+            "cap": 120
+          }
+        ],
+        "note": "Le document associe Solupred à « prednisone » dans son index ; la DCI doit être vérifiée avec la spécialité utilisée."
+      }
+    ],
+    "note": "Asthme traité / sifflements : vérifier les critères et la branche du PDF. Chez l’adulte, la branche sans asthme avec expectorations mousseuses indique NaCl 0,9 % 100 mL très lent, ECG et PMU ; ce volume n’est pas à additionner au garde-veine de l’autre branche.",
+    "links": [],
+    "sourcePages": [
+      68,
+      69
+    ],
+    "sourceLevel": 3
+  },
+  "hemorragique|child": {
+    "drugs": [
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "Remplissage initial",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mL",
+            "minutes": 20,
+            "flow": true
+          },
+          {
+            "label": "Si pression sous objectif · deuxième VVP",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mL",
+            "minutes": 20,
+            "flow": true
+          }
+        ],
+        "note": "Renouvellement selon objectifs hémodynamiques ; pas de plafond ajouté depuis un autre protocole."
+      },
+      {
+        "id": "tranexamique",
+        "title": "Acide tranexamique",
+        "rules": [
+          {
+            "label": "Si indication",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mg",
+            "route": "IV",
+            "minutes": 10,
+            "cap": 1000
+          }
+        ],
+        "note": "Adulte : support NaCl 0,9 % 100 mL sur 10 min. "
+      }
+    ],
+    "note": "Renouvellements et objectifs tensionnels : suivre le protocole.",
+    "links": [],
+    "sourcePages": [
+      72,
+      73
+    ],
+    "sourceLevel": 3
+  },
+  "damage-control|child": {
+    "drugs": [
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "Remplissage initial",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mL",
+            "minutes": 20,
+            "flow": true
+          },
+          {
+            "label": "Si pression sous objectif · deuxième VVP",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mL",
+            "minutes": 20,
+            "flow": true
+          }
+        ],
+        "note": "Renouvellement selon objectifs hémodynamiques ; pas de plafond ajouté depuis un autre protocole."
+      },
+      {
+        "id": "tranexamique",
+        "title": "Acide tranexamique",
+        "rules": [
+          {
+            "label": "Si indication",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mg",
+            "route": "IV",
+            "minutes": 10,
+            "dilutionVolume": 100
+          }
+        ],
+        "note": "Adulte : support NaCl 0,9 % 100 mL sur 10 min. Le protocole pédiatrique damage control ne mentionne pas de plafond pour cette dose."
+      },
+      {
+        "id": "morphine",
+        "title": "Morphine · garrot",
+        "rules": [
+          {
+            "label": "Si pose de garrot · Oramorph",
+            "kind": "perkg",
+            "value": 0.2,
+            "unit": "mg",
+            "route": "PO",
+            "cap": 12
+          }
+        ]
+      }
+    ],
+    "note": "Maîtriser l’hémorragie et suivre les objectifs tensionnels. Les cartes décrivent des situations successives ou alternatives, pas une administration simultanée. La page damage control porte « niveau 1-2 » : ne pas étendre les habilitations depuis cette calculette.",
+    "links": [],
+    "sourcePages": [
+      74,
+      75
+    ],
+    "sourceLevel": 3
+  },
+  "anaphylactique|child": {
+    "drugs": [
+      {
+        "id": "adrenaline",
+        "title": "Adrénaline",
+        "rules": [
+          {
+            "label": "A ou B / C critique",
+            "kind": "perkg",
+            "value": 0.01,
+            "unit": "mg",
+            "cap": 0.5,
+            "route": "IM",
+            "note": "Renouvelable une seule fois à 10 min si les critères persistent. Inclure les injections SP/ASUP : maximum deux au total."
+          },
+          {
+            "label": "Dégradation respiratoire · après PMU",
+            "kind": "fixed",
+            "value": 1,
+            "unit": "mg",
+            "route": "Aérosol",
+            "weightLte": 5,
+            "note": "1 mg dans 5 mL de SSI."
+          },
+          {
+            "label": "Dégradation respiratoire · après PMU · poids > 5 kg",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "Aérosol",
+            "weightGt": 5,
+            "note": "5 mg dans 10 mL de SSI."
+          }
+        ],
+        "note": "Les voies IM et aérosol répondent à des branches différentes ; ne pas intervertir les préparations. Réinjection IM sous conditions de PAS/FC et/ou DRA précisées dans le PDF."
+      },
+      {
+        "id": "ipratropium",
+        "title": "Ipratropium",
+        "rules": [
+          {
+            "label": "Poids < 20 kg",
+            "kind": "fixed",
+            "value": 0.25,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightLt": 20
+          },
+          {
+            "label": "Poids ≥ 20 kg",
+            "kind": "fixed",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightGte": 20
+          }
+        ]
+      },
+      {
+        "id": "salbutamol",
+        "title": "Salbutamol",
+        "rules": [
+          {
+            "label": "Poids < 20 kg",
+            "kind": "fixed",
+            "value": 2.5,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightLt": 20
+          },
+          {
+            "label": "Poids ≥ 20 kg",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightGte": 20
+          }
+        ],
+        "note": "Renouveler uniquement le salbutamol selon la branche et l’évolution ; maximum 3 aérosols au total."
+      },
+      {
+        "id": "methylprednisolone",
+        "title": "Méthylprednisolone",
+        "rules": [
+          {
+            "label": "Branche corticoïde IV",
+            "kind": "perkg",
+            "value": 2,
+            "unit": "mg",
+            "cap": 120,
+            "route": "IVDL",
+            "concentration": 10
+          }
+        ],
+        "note": "Préparation source : 120 mg dans 12 mL de NaCl 0,9 %, soit 10 mg/mL."
+      },
+      {
+        "id": "betamethasone",
+        "title": "Bétaméthasone · Célestène",
+        "rules": [
+          {
+            "label": "Poids ≤ 10 kg · PO",
+            "kind": "perkg",
+            "value": 0.4,
+            "unit": "mg",
+            "route": "PO",
+            "weightLte": 10,
+            "formula": "2 mg / 5 kg"
+          }
+        ],
+        "note": "Comprimés : aucune fraction pratique ni présentation ajoutée au calcul."
+      },
+      {
+        "id": "prednisone",
+        "title": "Solupred",
+        "rules": [
+          {
+            "label": "Poids > 10 kg · PO",
+            "kind": "perkg",
+            "value": 2,
+            "unit": "mg",
+            "route": "PO",
+            "weightGt": 10
+          }
+        ],
+        "note": "Le document associe Solupred à « prednisone » dans son index ; la DCI doit être vérifiée avec la spécialité utilisée."
+      },
+      {
+        "id": "desloratadine",
+        "title": "Desloratadine",
+        "rules": [
+          {
+            "label": "1 à 5 ans",
+            "kind": "fixed",
+            "value": 1.25,
+            "unit": "mg",
+            "route": "PO",
+            "concentration": 0.5,
+            "ageGte": 12,
+            "ageLt": 72
+          },
+          {
+            "label": "6 à 11 ans",
+            "kind": "fixed",
+            "value": 2.5,
+            "unit": "mg",
+            "route": "PO",
+            "concentration": 0.5,
+            "ageGte": 72,
+            "ageLt": 144
+          },
+          {
+            "label": "Plus de 11 ans",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "PO",
+            "concentration": 0.5,
+            "ageGte": 144
+          }
+        ],
+        "note": "Sirop 0,5 mg/mL : respectivement 2,5 / 5 / 10 mL. Pas de schéma fourni avant 1 an."
+      },
+      {
+        "id": "dexchlorpheniramine",
+        "title": "Dexchlorphéniramine · Polaramine",
+        "rules": [
+          {
+            "label": "Âge > 30 mois · pas d’antihistaminique déjà donné",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "IVDL",
+            "concentration": 5,
+            "ageGt": 30
+          }
+        ]
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "C critique · selon objectifs adaptés à l’âge",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ]
+      }
+    ],
+    "note": "Corticoïde PO ou IV et antihistaminique : respecter les alternatives et les traitements déjà donnés. Adrénaline aérosol uniquement dans la branche après PMU ; aucune PMU déduite automatiquement.",
+    "links": [],
+    "sourcePages": [
+      76,
+      77
+    ],
+    "sourceLevel": 3
+  },
+  "purpura|child": {
+    "drugs": [
+      {
+        "id": "ceftriaxone",
+        "title": "Ceftriaxone",
+        "rules": [
+          {
+            "label": "VVp disponible",
+            "kind": "perkg",
+            "value": 50,
+            "unit": "mg",
+            "cap": 2000,
+            "route": "IVL"
+          },
+          {
+            "label": "Échec VVP · kit SDMIS",
+            "kind": "perkg",
+            "value": 50,
+            "unit": "mg",
+            "cap": 2000,
+            "route": "IM"
+          }
+        ],
+        "note": "IV ou IM : voies alternatives. Concentration du kit et durée IV non chiffrées ici ; ne pas les déduire."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 100,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          },
+          {
+            "label": "NaCl 0,9 % — C critique · remplissage selon objectifs",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ],
+        "note": ""
+      }
+    ],
+    "note": "PMU par le médecin régulateur indiquée dans la branche du protocole.",
+    "links": [],
+    "sourcePages": [
+      78,
+      79
+    ],
+    "sourceLevel": 3
+  },
+  "conscience|child": {
+    "drugs": [
+      {
+        "id": "paracetamol",
+        "title": "Paracétamol",
+        "rules": [
+          {
+            "label": "Fièvre · suppositoire",
+            "kind": "perkg",
+            "value": 15,
+            "unit": "mg",
+            "route": "IR"
+          },
+          {
+            "label": "Fièvre · IV · poids ≤ 10 kg",
+            "kind": "perkg",
+            "value": 7.5,
+            "unit": "mg",
+            "route": "IV",
+            "minutes": 15,
+            "weightLte": 10
+          },
+          {
+            "label": "Fièvre · IV · poids > 10 kg",
+            "kind": "perkg",
+            "value": 15,
+            "unit": "mg",
+            "route": "IV",
+            "minutes": 15,
+            "weightGt": 10
+          },
+          {
+            "label": "Fièvre · sirop PO disponible",
+            "kind": "text",
+            "value": null,
+            "unit": "mg",
+            "route": "PO",
+            "note": "Dose-poids selon la présentation ; aucune concentration ni conversion ajoutée."
+          }
+        ],
+        "note": "Alternatives IR / PO / IV ; ne pas cumuler. Interdit dans un contexte de coup de chaleur."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "Branche glycémie HI",
+            "kind": "perkg",
+            "value": 10,
+            "unit": "mL",
+            "minutes": 60,
+            "flow": true
+          }
+        ]
+      }
+    ],
+    "note": "Les autres causes renvoient aux protocoles associés : aucune administration automatique sur le seul trouble de conscience.",
+    "links": [
+      "hypoglycemie",
+      "convulsions",
+      "opioides",
+      "fumees"
+    ],
+    "sourcePages": [
+      80
+    ],
+    "sourceLevel": 3
+  },
+  "fumees|child": {
+    "drugs": [
+      {
+        "id": "ipratropium",
+        "title": "Ipratropium",
+        "rules": [
+          {
+            "label": "Poids < 20 kg",
+            "kind": "fixed",
+            "value": 0.25,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightLt": 20
+          },
+          {
+            "label": "Poids ≥ 20 kg",
+            "kind": "fixed",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightGte": 20
+          }
+        ]
+      },
+      {
+        "id": "salbutamol",
+        "title": "Salbutamol",
+        "rules": [
+          {
+            "label": "Poids < 20 kg",
+            "kind": "fixed",
+            "value": 2.5,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightLt": 20
+          },
+          {
+            "label": "Poids ≥ 20 kg",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "Inhalation",
+            "weightGte": 20
+          }
+        ],
+        "note": "Renouveler uniquement le salbutamol selon la branche et l’évolution ; maximum 3 aérosols au total."
+      },
+      {
+        "id": "betamethasone",
+        "title": "Bétaméthasone · Célestène",
+        "rules": [
+          {
+            "label": "Poids ≤ 10 kg · PO",
+            "kind": "perkg",
+            "value": 0.4,
+            "unit": "mg",
+            "route": "PO",
+            "weightLte": 10,
+            "formula": "2 mg / 5 kg"
+          }
+        ],
+        "note": "Comprimés : aucune fraction pratique ni présentation ajoutée au calcul."
+      },
+      {
+        "id": "prednisone",
+        "title": "Solupred",
+        "rules": [
+          {
+            "label": "Alternative PO · si corticothérapie non donnée par les parents",
+            "kind": "perkg",
+            "value": 2,
+            "unit": "mg",
+            "route": "PO",
+            "cap": 120
+          }
+        ],
+        "note": "Le document associe Solupred à « prednisone » dans son index ; la DCI doit être vérifiée avec la spécialité utilisée."
+      },
+      {
+        "id": "hydroxocobalamine",
+        "title": "Hydroxocobalamine · Cyanokit",
+        "rules": [
+          {
+            "label": "D critique / DCA sans autre étiologie · si disponible",
+            "kind": "perkg",
+            "value": 70,
+            "unit": "mg",
+            "cap": 5000,
+            "route": "IVL",
+            "minutes": 15
+          }
+        ],
+        "note": "Renouvelable une fois si besoin. Concentration de référence de la fiche pharmacologique : 5 g/200 mL, soit 25 mg/mL ; confirmer la préparation avant conversion."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 100,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      }
+    ],
+    "note": "En cas d’ACR dans les fumées : utiliser la calculette ACR. Son schéma Cyanokit est différent ; ne pas appliquer ici la dose d’ACR.",
+    "links": [
+      "acr"
+    ],
+    "sourcePages": [
+      86,
+      87
+    ],
+    "sourceLevel": 3
+  },
+  "opioides|child": {
+    "drugs": [
+      {
+        "id": "naloxone",
+        "title": "Naloxone",
+        "rules": [
+          {
+            "label": "Titration · toutes les 2 min",
+            "kind": "fixed",
+            "value": 0.1,
+            "unit": "mg",
+            "route": "IVD",
+            "concentration": 0.05,
+            "weightGte": 5
+          },
+          {
+            "label": "Poids < 5 kg · toutes les 2 min",
+            "kind": "fixed",
+            "value": 0.05,
+            "unit": "mg",
+            "route": "IVD",
+            "concentration": 0.05,
+            "weightLt": 5
+          },
+          {
+            "label": "Naloxone nasale · Nyxoïd — Si échec VVP · si non déjà fait par SP",
+            "kind": "text",
+            "value": null,
+            "unit": "mg",
+            "route": "Nasale",
+            "note": "Utilisation selon le dispositif disponible et le protocole ; dose du spray non chiffrée dans cette fiche."
+          }
+        ],
+        "cumulativeCap": 2,
+        "note": "Préparation : 1 ampoule de 1 mL + 7 mL = 0,05 mg/mL. Objectif : réveil et/ou FR > 10. Maximum 2 mg au total."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 100,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      }
+    ],
+    "note": "PMU par médecin régulateur indiquée dans ce protocole ; se référer au protocole spécifique après antalgie pour l’exception prévue.",
+    "links": [],
+    "sourcePages": [
+      81
+    ],
+    "sourceLevel": 3
+  },
+  "convulsions|child": {
+    "drugs": [
+      {
+        "id": "diazepam",
+        "title": "Diazépam",
+        "rules": [
+          {
+            "label": "Si non donné par l’entourage",
+            "kind": "perkg",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "IR",
+            "cap": 10
+          },
+          {
+            "label": "Persistance à 10 min · échec VVP ou âge < 1 an",
+            "kind": "perkg",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "IR",
+            "cap": 10
+          }
+        ],
+        "note": "Tenir compte du diazépam ou midazolam donné par l’entourage. Renouvellement uniquement dans la branche correspondante."
+      },
+      {
+        "id": "clonazepam",
+        "title": "Clonazépam · Rivotril",
+        "rules": [
+          {
+            "label": "Persistance à 10 min · VVP · à partir de 1 an",
+            "kind": "fixed",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "IVDL",
+            "ageGte": 12,
+            "note": "En 1 à 2 min ; dilution source : 1 mg dans une ampoule de 1 mL. Concentration finale à confirmer."
+          }
+        ]
+      },
+      {
+        "id": "flumazenil",
+        "title": "Flumazénil · Anexate",
+        "rules": [
+          {
+            "label": "Surdosage benzodiazépines · appel régulateur obligatoire",
+            "kind": "perkg",
+            "value": 0.01,
+            "unit": "mg",
+            "route": "IV",
+            "note": "Injection toutes les minutes jusqu’au réveil et/ou ventilation efficace. Le document écrit 0,01 mg/kg/min, maximum 2 mg."
+          }
+        ],
+        "cumulativeCap": 2
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 100,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      }
+    ],
+    "note": "Arrêter / réévaluer si B ou D critique selon les critères du protocole. Les renouvellements ne sont pas automatiques.",
+    "links": [],
+    "sourcePages": [
+      84,
+      85
+    ],
+    "sourceLevel": 3
+  },
+  "douleur-non-traumatique|child": {
+    "drugs": [
+      {
+        "id": "paracetamol",
+        "title": "Paracétamol",
+        "rules": [
+          {
+            "label": "Poids < 10 kg",
+            "kind": "perkg",
+            "value": 7.5,
+            "unit": "mg",
+            "route": "IR / PO / IVL",
+            "weightLt": 10
+          },
+          {
+            "label": "Poids ≥ 10 kg",
+            "kind": "perkg",
+            "value": 15,
+            "unit": "mg",
+            "route": "IR / PO / IVL",
+            "cap": 1000,
+            "weightGte": 10
+          }
+        ],
+        "note": "Vérifier les doses déjà données et les intervalles du protocole ; les voies ne constituent pas des doses à additionner."
+      },
+      {
+        "id": "morphine",
+        "title": "Morphine",
+        "rules": [
+          {
+            "label": "Première injection · EVA > 60 · hors dysménorrhées",
+            "kind": "perkg",
+            "value": 0.05,
+            "unit": "mg",
+            "route": "IVDL",
+            "ageGt": 36
+          },
+          {
+            "label": "Injections suivantes · âge > 3 ans",
+            "kind": "perkg",
+            "value": 0.025,
+            "unit": "mg",
+            "route": "IVDL",
+            "ageGt": 36
+          },
+          {
+            "label": "Morphine orale · Oramorph — Première dose · EVA > 60",
+            "kind": "perkg",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "PO",
+            "ageGt": 36
+          },
+          {
+            "label": "Morphine orale · Oramorph — Si besoin à 30 min · deuxième dose",
+            "kind": "perkg",
+            "value": 0.2,
+            "unit": "mg",
+            "route": "PO",
+            "ageGt": 36
+          }
+        ],
+        "note": "Maximum 3 injections au total. Ce calcul ne comptabilise pas les injections réalisées. Branche alternative à la voie IV. Le protocole enfant non traumatique ne précise pas de plafond pour ces deux doses ; aucun plafond d’un autre protocole n’est ajouté."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 100,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      },
+      {
+        "id": "phloroglucinol",
+        "title": "Phloroglucinol · Spasfon",
+        "rules": [
+          {
+            "label": "Douleur spastique ou colique",
+            "kind": "fixed",
+            "value": 80,
+            "unit": "mg",
+            "route": "PO"
+          }
+        ]
+      }
+    ],
+    "note": "Les voies et paliers antalgiques ne sont pas à additionner automatiquement. Les traitements déjà donnés doivent être pris en compte. Protocole non traumatique enfant : réservé à l’enfant de plus de 3 ans.",
+    "links": [
+      "opioides-antalgie"
+    ],
+    "sourcePages": [
+      90
+    ],
+    "sourceLevel": 3
+  },
+  "douleur-traumatique|child": {
+    "drugs": [
+      {
+        "id": "paracetamol",
+        "title": "Paracétamol",
+        "rules": [
+          {
+            "label": "Poids < 10 kg",
+            "kind": "perkg",
+            "value": 7.5,
+            "unit": "mg",
+            "route": "IR / PO / IVL",
+            "weightLt": 10
+          },
+          {
+            "label": "Poids ≥ 10 kg",
+            "kind": "perkg",
+            "value": 15,
+            "unit": "mg",
+            "route": "IR / PO / IVL",
+            "cap": 1000,
+            "weightGte": 10
+          }
+        ],
+        "note": "Vérifier les doses déjà données et les intervalles du protocole ; les voies ne constituent pas des doses à additionner."
+      },
+      {
+        "id": "morphine",
+        "title": "Morphine",
+        "rules": [
+          {
+            "label": "Première injection · EVA > 60 · âge ≥ 1 an",
+            "kind": "perkg",
+            "value": 0.05,
+            "unit": "mg",
+            "route": "IVDL",
+            "ageGte": 12
+          },
+          {
+            "label": "Injections suivantes · âge > 3 ans",
+            "kind": "perkg",
+            "value": 0.025,
+            "unit": "mg",
+            "route": "IVDL",
+            "ageGt": 36
+          },
+          {
+            "label": "Morphine orale · Oramorph — Première dose · EVA > 60",
+            "kind": "perkg",
+            "value": 0.5,
+            "unit": "mg",
+            "route": "PO",
+            "cap": 30,
+            "ageGte": 12
+          },
+          {
+            "label": "Morphine orale · Oramorph — Si besoin à 30 min · deuxième dose",
+            "kind": "perkg",
+            "value": 0.2,
+            "unit": "mg",
+            "route": "PO",
+            "cap": 12,
+            "ageGte": 12
+          },
+          {
+            "label": "Branche faible dose · selon PDF / PMU",
+            "value": 0.025,
+            "kind": "perkg",
+            "unit": "mg",
+            "route": "IVDL",
+            "ageGte": 12,
+            "note": "Maximum 3 injections au total."
+          }
+        ],
+        "note": "Maximum 3 injections au total. Ce calcul ne comptabilise pas les injections réalisées. Branche alternative à la voie IV. Après échec de VVP ou DIVA > 4."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 100,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      },
+      {
+        "id": "meopa",
+        "title": "MEOPA",
+        "rules": [
+          {
+            "label": "Antalgie selon branche",
+            "kind": "text",
+            "value": null,
+            "unit": "mg",
+            "route": "Inhalation",
+            "note": "Enfant : tout âge selon protocole. Adulte : si Penthrox non donné par SP. Arrêt si inefficace après 10 min, à l’arrêt des gestes, perte de contact ou après 1 h (schéma adulte)."
+          }
+        ]
+      },
+      {
+        "id": "nalbuphine",
+        "title": "Nalbuphine",
+        "rules": [
+          {
+            "label": "Âge < 1 an · après PMU",
+            "kind": "perkg",
+            "value": 0.4,
+            "unit": "mg",
+            "route": "IR",
+            "ageLt": 12
+          }
+        ]
+      },
+      {
+        "id": "ketamine",
+        "title": "Kétamine",
+        "rules": [
+          {
+            "label": "Après PMU · âge ≥ 1 an · Brûlure, fracture ou mobilisation complexe · branche avec midazolam",
+            "value": 0.25,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 50,
+            "ageGte": 12,
+            "note": " Voie et conditions : vérifier la branche du PDF."
+          },
+          {
+            "label": "Après PMU · âge ≥ 1 an · EVA > 30 · branche kétamine seule",
+            "value": 0.25,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 50,
+            "ageGte": 12,
+            "note": " Voie et conditions : vérifier la branche du PDF."
+          }
+        ]
+      },
+      {
+        "id": "midazolam",
+        "title": "Midazolam",
+        "rules": [
+          {
+            "label": "Après PMU · âge ≥ 1 an · branche kétamine + midazolam",
+            "value": 0.01,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 2,
+            "ageGte": 12
+          }
+        ],
+        "note": "Surveillance permanente de la fréquence respiratoire ; BAVU et oxygène à proximité immédiate."
+      }
+    ],
+    "note": "Les voies et paliers antalgiques ne sont pas à additionner automatiquement. Les traitements déjà donnés doivent être pris en compte.",
+    "links": [
+      "opioides-antalgie"
+    ],
+    "sourcePages": [
+      88,
+      89
+    ],
+    "sourceLevel": 3
+  },
+  "brulure|child": {
+    "drugs": [
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "Âge < 1 an et SB > 10 % · première heure",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mL",
+            "minutes": 60,
+            "flow": true,
+            "ageLt": 12,
+            "scbGt": 10
+          },
+          {
+            "label": "Âge > 1 an et SB > 20 % · première heure",
+            "kind": "perkg",
+            "value": 20,
+            "unit": "mL",
+            "minutes": 60,
+            "flow": true,
+            "ageGt": 12,
+            "scbGt": 20
+          },
+          {
+            "label": "C critique · deuxième VVP · selon objectifs",
+            "kind": "perkg",
+            "value": 10,
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ]
+      }
+    ],
+    "note": "Le calcul n’infère pas la gravité. Chez l’enfant, la source écrit « moins de 1 an » et « plus de 1 an » : la borne exacte à 1 an est à faire préciser. Le remplissage C critique dépend de l’hémodynamique.",
+    "links": [
+      "hemorragique",
+      "fumees",
+      "douleur-traumatique"
+    ],
+    "sourcePages": [
+      92,
+      93
+    ],
+    "sourceLevel": 3
+  },
+  "agitation|adult": {
+    "drugs": [
+      {
+        "id": "lorazepam",
+        "title": "Lorazépam",
+        "rules": [
+          {
+            "label": "Victime compliante",
+            "kind": "fixed",
+            "value": 2.5,
+            "unit": "mg",
+            "route": "PO",
+            "note": "1 comprimé."
+          }
+        ]
+      },
+      {
+        "id": "diazepam",
+        "title": "Diazépam",
+        "rules": [
+          {
+            "label": "Victime non compliante",
+            "kind": "perkg",
+            "value": 0.2,
+            "unit": "mg",
+            "route": "IM",
+            "cap": 20,
+            "note": "Privilégier cuisse ou quart supéro-externe de la fesse."
+          }
+        ]
+      }
+    ],
+    "note": "Arrêter et suivre le protocole surdosage benzodiazépines si B/D critique.",
+    "links": [
+      "benzodiazepines"
+    ],
+    "sourcePages": [
+      38,
+      39
+    ],
+    "sourceLevel": 3
+  },
+  "benzodiazepines|adult": {
+    "drugs": [
+      {
+        "id": "flumazenil",
+        "title": "Flumazénil · Anexate",
+        "rules": [
+          {
+            "label": "Première injection",
+            "kind": "fixed",
+            "value": 0.3,
+            "unit": "mg",
+            "route": "IVD",
+            "concentration": 0.1
+          },
+          {
+            "label": "Puis jusqu’au réveil",
+            "kind": "fixed",
+            "value": 0.1,
+            "unit": "mg",
+            "route": "IVD",
+            "concentration": 0.1,
+            "note": "1 mL toutes les minutes selon la source ; titration, pas une perfusion continue."
+          }
+        ]
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      }
+    ],
+    "note": "Uniquement dans le contexte d’entrée du protocole ; vérifier les contre-indications du flumazénil.",
+    "links": [],
+    "sourcePages": [
+      40,
+      41
+    ],
+    "sourceLevel": 3
+  },
+  "thoracique|adult": {
+    "drugs": [
+      {
+        "id": "morphine",
+        "title": "Morphine",
+        "rules": [
+          {
+            "label": "EVA > 60",
+            "kind": "perkg",
+            "value": 0.05,
+            "unit": "mg",
+            "route": "IVDL"
+          }
+        ],
+        "cumulativeCap": 20,
+        "note": "Maximum 20 mg au total. Le reliquat ne peut être calculé qu’après saisie de la quantité déjà administrée."
+      },
+      {
+        "id": "aspirine",
+        "title": "Acétylsalicylate de lysine · Aspégic",
+        "rules": [
+          {
+            "label": "Bilan critique · douleur avérée et FDRCV",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mg",
+            "route": "IVL"
+          },
+          {
+            "label": "Bilan non critique · après PMU",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mg",
+            "route": "IVL"
+          }
+        ]
+      },
+      {
+        "id": "ticagrelor",
+        "title": "Ticagrélor · Brilique",
+        "rules": [
+          {
+            "label": "Après PMU",
+            "kind": "fixed",
+            "value": 180,
+            "unit": "mg",
+            "route": "PO",
+            "note": "2 comprimés de 90 mg."
+          }
+        ]
+      },
+      {
+        "id": "heparine",
+        "title": "Héparine",
+        "rules": [
+          {
+            "label": "Après PMU",
+            "kind": "perkg",
+            "value": 60,
+            "unit": "UI",
+            "cap": 4000,
+            "route": "IVD"
+          }
+        ]
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      }
+    ],
+    "note": "Le calcul d’héparine reste exprimé en UI. L’intitulé « mg » du tableau pharmacologique n’est pas utilisé pour convertir. Respecter la PMU et les branches critique / non critique.",
+    "links": [],
+    "sourcePages": [
+      52,
+      53
+    ],
+    "sourceLevel": 3
+  },
+  "obstetrique|adult": {
+    "drugs": [
+      {
+        "id": "meopa",
+        "title": "MEOPA",
+        "rules": [
+          {
+            "label": "Accouchement · pendant la contraction",
+            "kind": "text",
+            "value": null,
+            "unit": "mg",
+            "route": "Inhalation",
+            "note": "Arrêter en dehors de la contraction."
+          }
+        ]
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "VVP · garde-veine / débit lent",
+            "kind": "fixed",
+            "value": 250,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ]
+      },
+      {
+        "id": "tranexamique",
+        "title": "Acide tranexamique",
+        "rules": [
+          {
+            "label": "Hémorragie post-partum > 500 mL",
+            "kind": "fixed",
+            "value": 1000,
+            "unit": "mg",
+            "route": "IVL",
+            "minutes": 10,
+            "dilutionVolume": 100
+          }
+        ],
+        "note": "1 g dans 100 mL sur 10 min. NE PAS REFAIRE l’acide tranexamique lors du renvoi vers le protocole de choc hypovolémique."
+      },
+      {
+        "id": "isofundine",
+        "title": "Isofundine",
+        "rules": [
+          {
+            "label": "Hémorragie post-partum · remplissage",
+            "kind": "fixed",
+            "value": 500,
+            "unit": "mL",
+            "minutes": null,
+            "flow": false
+          }
+        ],
+        "note": "Durée non chiffrée ici ; ne pas déduire un débit à partir du seul volume."
+      }
+    ],
+    "note": "Renfort médical et mesures obstétricales du protocole indispensables ; les cartes distinguent accouchement et hémorragie post-partum.",
+    "links": [
+      "hemorragique"
+    ],
+    "sourcePages": [
+      56,
+      57,
+      58,
+      59
+    ],
+    "sourceLevel": 3
+  },
+  "nausees|adult": {
+    "drugs": [
+      {
+        "id": "ondansetron",
+        "title": "Ondansétron · Zophren",
+        "rules": [
+          {
+            "label": "Nausées / vomissements",
+            "kind": "perkg",
+            "value": 0.1,
+            "unit": "mg",
+            "cap": 8,
+            "route": "IVL",
+            "minutes": 0.5
+          }
+        ]
+      }
+    ],
+    "note": "",
+    "links": [],
+    "sourcePages": [
+      60,
+      61
+    ],
+    "sourceLevel": 3
+  },
+  "laryngee|child": {
+    "drugs": [
+      {
+        "id": "adrenaline",
+        "title": "Adrénaline",
+        "rules": [
+          {
+            "label": "Après PMU · poids ≤ 5 kg",
+            "kind": "fixed",
+            "value": 1,
+            "unit": "mg",
+            "route": "Aérosol",
+            "weightLte": 5,
+            "note": "Dans 5 mL SSI."
+          },
+          {
+            "label": "Après PMU · poids > 5 kg",
+            "kind": "fixed",
+            "value": 5,
+            "unit": "mg",
+            "route": "Aérosol",
+            "weightGt": 5,
+            "note": "Dans 10 mL SSI."
+          }
+        ]
+      },
+      {
+        "id": "paracetamol",
+        "title": "Paracétamol",
+        "rules": [
+          {
+            "label": "Poids < 10 kg",
+            "kind": "perkg",
+            "value": 7.5,
+            "unit": "mg",
+            "route": "IR ou PO",
+            "weightLt": 10
+          },
+          {
+            "label": "Poids ≥ 10 kg",
+            "kind": "perkg",
+            "value": 15,
+            "unit": "mg",
+            "route": "IR ou PO",
+            "weightGte": 10
+          }
+        ],
+        "note": "Vérifier les doses déjà données et les intervalles du protocole ; les voies ne constituent pas des doses à additionner."
+      },
+      {
+        "id": "betamethasone",
+        "title": "Bétaméthasone · Célestène",
+        "rules": [
+          {
+            "label": "Poids ≤ 10 kg · PO",
+            "kind": "perkg",
+            "value": 0.4,
+            "unit": "mg",
+            "route": "PO",
+            "weightLte": 10,
+            "formula": "2 mg / 5 kg"
+          }
+        ],
+        "note": "Comprimés : aucune fraction pratique ni présentation ajoutée au calcul."
+      },
+      {
+        "id": "prednisone",
+        "title": "Solupred",
+        "rules": [
+          {
+            "label": "Poids > 10 kg · PO",
+            "kind": "perkg",
+            "value": 2,
+            "unit": "mg",
+            "route": "PO",
+            "weightGt": 10
+          }
+        ],
+        "note": "Le document associe Solupred à « prednisone » dans son index ; la DCI doit être vérifiée avec la spécialité utilisée."
+      }
+    ],
+    "note": "Paracétamol si température > 38,5 °C. En cas de suspicion d’épiglottite : pas de corticoïdes ni de mobilisation active ; pas d’abaisse-langue. Le protocole ne chiffre pas de plafond de Solupred dans cette fiche ; aucun plafond d’une autre fiche n’est ajouté.",
+    "links": [],
+    "sourcePages": [
+      70,
+      71
+    ],
+    "sourceLevel": 3
+  },
+  "opioides-antalgie|child": {
+    "drugs": [
+      {
+        "id": "naloxone",
+        "title": "Naloxone",
+        "rules": [
+          {
+            "label": "Poids ≥ 5 kg · toutes les 2 min",
+            "kind": "fixed",
+            "value": 0.1,
+            "unit": "mg",
+            "route": "IVD",
+            "concentration": 0.05,
+            "weightGte": 5
+          },
+          {
+            "label": "Poids < 5 kg · toutes les 2 min",
+            "kind": "fixed",
+            "value": 0.05,
+            "unit": "mg",
+            "route": "IVD",
+            "concentration": 0.05,
+            "weightLt": 5
+          }
+        ],
+        "cumulativeCap": 2,
+        "note": "Après protocole douleur. Préparation : 1 mL + 7 mL NaCl 0,9 % = 0,05 mg/mL. Objectif réveil et/ou FR > 10 ; maximum 2 mg au total."
+      }
+    ],
+    "note": "",
+    "links": [],
+    "sourcePages": [
+      91
+    ],
+    "sourceLevel": 3
+  },
+  "hypoglycemie|adult": {
+    "drugs": [
+      {
+        "id": "glucose30",
+        "title": "Glucose 30 % · G30 %",
+        "rules": [
+          {
+            "label": "Déglutition impossible · IVDL",
+            "value": 20,
+            "kind": "fixed",
+            "unit": "mL",
+            "cap": 20,
+            "route": "IVDL"
+          }
+        ]
+      },
+      {
+        "id": "glucose5",
+        "title": "Glucose 5 % · G5 %",
+        "rules": [
+          {
+            "label": "Garde-veine / débit lent",
+            "value": 250,
+            "kind": "fixed",
+            "unit": "mL"
+          }
+        ]
+      }
+    ],
+    "note": "Branche parentérale : vérifier la déglutition et les contrôles glycémiques dans le PDF.",
+    "links": [],
+    "sourcePages": [
+      36,
+      37
+    ],
+    "sourceLevel": 3
+  },
+  "hypoglycemie|child": {
+    "drugs": [
+      {
+        "id": "glucose30",
+        "title": "Glucose 30 % · G30 %",
+        "rules": [
+          {
+            "label": "Déglutition impossible · IVDL",
+            "value": 1.5,
+            "kind": "perkg",
+            "unit": "mL",
+            "cap": 20,
+            "route": "IVDL"
+          }
+        ]
+      },
+      {
+        "id": "glucose10",
+        "title": "Glucose 10 % · G10 %",
+        "rules": [
+          {
+            "label": "Sur une heure",
+            "value": 5,
+            "kind": "perkg",
+            "unit": "mL",
+            "minutes": 60
+          }
+        ]
+      }
+    ],
+    "note": "Branche parentérale : vérifier la déglutition et les contrôles glycémiques dans le PDF.",
+    "links": [],
+    "sourcePages": [
+      82,
+      83
+    ],
+    "sourceLevel": 3
+  },
+  "acr|adult": {
+    "drugs": [
+      {
+        "id": "adrenaline",
+        "title": "Adrénaline",
+        "rules": [
+          {
+            "label": "Choc non conseillé · dès que possible ; puis toutes les deux analyses si absence de tracé et pouls",
+            "value": 1,
+            "kind": "fixed",
+            "unit": "mg",
+            "cap": 1,
+            "route": "IVD"
+          },
+          {
+            "label": "Choc conseillé · 3e et 5e choc ; puis toutes les 4 min si persistance des CEE",
+            "value": 1,
+            "kind": "fixed",
+            "unit": "mg",
+            "cap": 1,
+            "route": "IVD"
+          }
+        ]
+      },
+      {
+        "id": "amiodarone",
+        "title": "Amiodarone · Cordarone",
+        "rules": [
+          {
+            "label": "3e choc",
+            "value": 300,
+            "kind": "fixed",
+            "unit": "mg",
+            "cap": 300,
+            "route": "IVD"
+          },
+          {
+            "label": "5e choc",
+            "value": 150,
+            "kind": "fixed",
+            "unit": "mg",
+            "cap": 150,
+            "route": "IVD"
+          }
+        ],
+        "note": "Deux premiers CEE : préparer les seringues sans injection. Adulte : ne pas déduire un volume final de la seule taille de seringue."
+      },
+      {
+        "id": "hydroxocobalamine",
+        "title": "Hydroxocobalamine · Cyanokit",
+        "rules": [
+          {
+            "label": "ACR dans un contexte d’intoxication aux fumées",
+            "value": 10000,
+            "kind": "fixed",
+            "unit": "mg",
+            "cap": 10000,
+            "route": "IVL",
+            "minutes": 15
+          }
+        ],
+        "note": "Le volume et le débit nécessitent la concentration réellement préparée."
+      },
+      {
+        "id": "isofundine",
+        "title": "Isofundine",
+        "rules": [
+          {
+            "label": "ACR traumatique · 2e VVP · sur 10 min",
+            "value": 500,
+            "kind": "fixed",
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ]
+      }
+    ],
+    "note": "Situations alternatives selon le PDF. Aucune administration automatique.",
+    "links": [],
+    "sourcePages": [
+      20,
+      21
+    ],
+    "sourceLevel": 3
+  },
+  "acr|child": {
+    "drugs": [
+      {
+        "id": "adrenaline",
+        "title": "Adrénaline",
+        "rules": [
+          {
+            "label": "Choc non conseillé · dès que possible ; puis toutes les deux analyses si absence de tracé et pouls",
+            "value": 0.01,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 1,
+            "route": "IVD",
+            "concentration": 0.1
+          },
+          {
+            "label": "Choc conseillé · 3e et 5e choc ; puis toutes les 4 min si persistance des CEE",
+            "value": 0.01,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 1,
+            "route": "IVD",
+            "concentration": 0.1
+          }
+        ]
+      },
+      {
+        "id": "amiodarone",
+        "title": "Amiodarone · Cordarone",
+        "rules": [
+          {
+            "label": "3e choc",
+            "value": 5,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 300,
+            "route": "IVD",
+            "concentration": 10
+          },
+          {
+            "label": "5e choc",
+            "value": 5,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 150,
+            "route": "IVD",
+            "concentration": 10
+          }
+        ],
+        "note": "Deux premiers CEE : préparer les seringues sans injection. Adulte : ne pas déduire un volume final de la seule taille de seringue."
+      },
+      {
+        "id": "hydroxocobalamine",
+        "title": "Hydroxocobalamine · Cyanokit",
+        "rules": [
+          {
+            "label": "ACR dans un contexte d’intoxication aux fumées",
+            "value": 140,
+            "kind": "perkg",
+            "unit": "mg",
+            "cap": 10000,
+            "route": "IVL",
+            "minutes": 15
+          }
+        ],
+        "note": "Le volume et le débit nécessitent la concentration réellement préparée."
+      },
+      {
+        "id": "nacl",
+        "title": "NaCl 0,9 %",
+        "rules": [
+          {
+            "label": "ACR traumatique · 2e VVP · sur 10 min",
+            "value": 20,
+            "kind": "perkg",
+            "unit": "mL",
+            "minutes": 10,
+            "flow": true
+          }
+        ]
+      }
+    ],
+    "note": "Situations alternatives selon le PDF. Aucune administration automatique.",
+    "links": [],
+    "sourcePages": [
+      64,
+      65
+    ],
+    "sourceLevel": 3
+  }
+}
